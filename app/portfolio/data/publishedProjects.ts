@@ -138,4 +138,34 @@ export const PUBLISHED_PROJECTS: readonly PublishedProject[] = [
     ],
     isFlagship: true,
   },
+  {
+    slug: 'big-door-villas-diani',
+    name: 'Big Door Villas by KJ',
+    sector: 'Bespoke Gated Villa & Penthouse Hospitality',
+    url: 'https://www.bigdoorvillas.co.ke/',
+    tagline: 'Luxury 6-Suite Gated Estate Platform, 3-Step Multi-Room /reserve Engine, Verified Google Business Profile & 4-Channel Social Ecosystem',
+    description:
+      'Complete digital launch for Big Door Villas by KJ in Diani Beach: a quiet-luxury 6-suite gated estate website (featuring the 120m² Royal Penthouse photographic tour at /penthouse and full 12-guest estate buyouts), a custom 3-step /reserve engine with multi-room smart allocation and live dual-currency rate calculation, a verified Google Business Profile (-4.308, 39.569), 65 color-graded Geo-SEO WebP images, and a 4-channel social media ecosystem (Facebook, Instagram, TikTok, YouTube).',
+    context:
+      'Situated ~1km inland in Diani Beach, Big Door Villas by KJ needed to launch its flagship 120m² Royal Penthouse and 6-suite gated sanctuary without losing margins to third-party OTAs. Goldfish Marketing positioned the property as Diani’s 100% private gated garden-estate retreat with a 24/7 dedicated private chef, courtyard lap pool, and VIP Ukunda airport/shuttle transfers—solving inland-distance objections upfront.',
+    evidence:
+      'Delivered live production website (www.bigdoorvillas.co.ke) with Global CDN & 256-bit SSL, 3-step /reserve booking engine (party sizing, dual-month calendar, multi-room allocation, dual-currency sidebar, flight/dietary intake, instant folio reference & WhatsApp dispatch, Pesapal API-ready), verified Google Business Profile, GA4 + Google Search Console + Bing Webmaster + XML Image Sitemap, 65 Geo-SEO curated WebP images, and 4 branded social channels linked into the site footer.',
+    tags: [
+      '3-Step /reserve Engine',
+      '6-Suite Buyout Logic',
+      '120m² Royal Penthouse',
+      'Dual-Currency Calc',
+      'Google Business Profile',
+      '4-Channel Social Setup',
+      'GA4 + GSC + Image Sitemap',
+      '65 Geo-SEO Images',
+    ],
+    metrics: [
+      { value: '6 Suites / 12 Guests', label: 'Individual & Full-Estate Buyout Engine' },
+      { value: '3-Step /reserve', label: 'Dual-Currency & Folio Allocation' },
+      { value: 'Verified GBP', label: 'Diani Local Maps (-4.308, 39.569)' },
+      { value: '4 Socials + 65 WebP', label: 'FB, IG, TikTok, YT & Geo-SEO Assets' },
+    ],
+    isFlagship: true,
+  },
 ] as const;

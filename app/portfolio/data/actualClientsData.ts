@@ -57,6 +57,33 @@ export const ACTUAL_CLIENTS: ActualClientProject[] = [
     badgeLabel: '4 Properties • 65+ Units',
   },
   {
+    id: 'big-door-villas',
+    name: 'Big Door Villas by KJ',
+    domain: 'bigdoorvillas.co.ke',
+    liveUrl: 'https://www.bigdoorvillas.co.ke/',
+    sector: 'Bespoke Gated Villa & Penthouse Hospitality',
+    sectorSlug: 'hospitality-stays',
+    location: 'Diani Beach • Kwale County, Kenya',
+    tagline: '6-suite private gated estate & 120m² Royal Penthouse with a 3-step multi-room /reserve engine, dual-currency rate calculator, verified Google Business Profile, and 4-channel social ecosystem.',
+    brandColors: {
+      primary: '#C8A96A',
+      bgTint: 'rgba(200, 169, 106, 0.08)',
+      borderTint: 'rgba(200, 169, 106, 0.25)',
+    },
+    metrics: {
+      value: '6 Suites • 3-Step Engine',
+      label: 'Website, Verified GBP & 4-Channel Social Ecosystem',
+    },
+    deliverables: [
+      'Custom luxury 6-suite estate website (bigdoorvillas.co.ke), 120m² Royal Penthouse tour (/penthouse), and 3-step /reserve engine with multi-room allocation, dual-currency pricing, and 12-guest full-estate buyouts',
+      'Verified Google Business Profile (-4.308, 39.569), XML Image Sitemap, GA4, Google Search Console, Bing Webmaster Tools, and 65 color-graded Geo-SEO WebP images',
+      'Complete 4-channel social media brand setup & footer integration across Facebook, Instagram, TikTok, and YouTube',
+    ],
+    techStack: ['3-Step /reserve Engine', 'Dual-Currency Calculator', 'Google Business Profile', '4-Channel Social Setup', 'GA4 & Image Sitemap'],
+    caseStudySlug: 'big-door-villas-diani',
+    badgeLabel: '6 Suites • Royal Penthouse',
+  },
+  {
     id: 'all-kenya-safaris',
     name: 'All Kenya Safaris & Adventures',
     domain: 'allkenyasafaris.co.ke',
