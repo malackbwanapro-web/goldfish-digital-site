@@ -28,7 +28,7 @@ export default function FooterCloser({
       <div className="max-w-4xl mx-auto px-6 py-24 text-center relative z-10">
         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--bg-primary)]/50 text-[var(--accent-gold)] text-[11px] font-mono tracking-widest uppercase mb-6">
           <span className="w-2 h-2 rounded-full bg-[var(--accent-gold)] animate-pulse" />
-          Strategic Growth Intake • Diani &amp; Kenya
+          Solving Problems. Delivering Outcomes. • Diani &amp; Kenya
         </div>
 
         <h2 className="text-h2 font-black tracking-tight mb-6 max-w-2xl mx-auto leading-tight">
@@ -64,7 +64,7 @@ export default function FooterCloser({
               </span>
             </Link>
             <p className="text-caption leading-relaxed mt-2">
-              A premium digital growth agency — we blend elite visual design, AI automation, and advanced visibility engineering to build brands that scale.
+              Using technology to solve problems and deliver desired outcomes for SMEs. Based in Diani Beach, Kwale County, working with businesses across Kenya.
             </p>
             {/* Social Icons */}
             {/* Social Icons - 48px Min Touch Target */}

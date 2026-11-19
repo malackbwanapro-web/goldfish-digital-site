@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     template: '%s | Goldfish Marketing',
   },
   description:
-    'Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency for growing SMEs & hospitality brands.',
+    'Using technology to solve problems and deliver desired outcomes for SMEs. Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency.',
   keywords: [
     'digital marketing agency Kenya',
     'web design agency Diani',
@@ -54,6 +54,7 @@ export const metadata: Metadata = {
     'Goldfish Marketing Diani',
     'Meta ads management Kenya',
     'WhatsApp automation SMEs',
+    'solving problems delivering outcomes',
   ],
   authors: [{ name: 'Goldfish Marketing', url: 'https://www.goldfishmarketing.co.ke' }],
   creator: 'Goldfish Marketing',
@@ -67,7 +68,7 @@ export const metadata: Metadata = {
     siteName: 'Goldfish Marketing',
     title: 'Digital Marketing, Web Design & AI Agency Kenya | Goldfish Marketing',
     description:
-      'Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency for growing SMEs & hospitality brands.',
+      'Using technology to solve problems and deliver desired outcomes for SMEs. Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency.',
     images: [
       {
         url: '/og-image.png',
@@ -81,7 +82,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Digital Marketing, Web Design & AI Agency Kenya | Goldfish Marketing',
     description:
-      'Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency for growing SMEs & hospitality brands.',
+      'Using technology to solve problems and deliver desired outcomes for SMEs. Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency.',
     images: ['/og-image.png'],
   },
   robots: {

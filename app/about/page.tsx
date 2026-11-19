@@ -276,13 +276,13 @@ export default function AboutPage() {
           <div className="flex items-center gap-2 mb-4">
             <span className="w-2.5 h-2.5 rounded-full bg-[var(--accent-gold)]" />
             <span className="text-[11px] font-mono uppercase tracking-wider font-bold text-[var(--accent-gold)]">
-              ABOUT GOLDFISH MARKETING
+              SOLVING PROBLEMS • DELIVERING OUTCOMES
             </span>
           </div>
 
           <h1 className="text-h1 font-black tracking-tight leading-tight mb-6">
             Digital Growth &amp; AI Systems.<br />
-            <span className="text-[var(--accent-gold)]">Engineered in Diani for Kenyan SMEs.</span>
+            <span className="text-[var(--accent-gold)]">Using technology to solve problems and deliver outcomes for SMEs.</span>
           </h1>
 
           <p className="text-body-lg text-[var(--text-muted)] max-w-2xl leading-relaxed font-light mb-8">
@@ -374,7 +374,7 @@ export default function AboutPage() {
               Either they were quoted millions by monolithic Nairobi agencies for enterprise bloat they didn’t need, or they paid freelance hobbyists for sluggish WordPress templates that took 8 seconds to load on Safaricom 4G and lost 60% of their mobile visitors before checkout.
             </p>
             <p>
-              We built Goldfish as the antidote: a high-discipline, coastal engineering studio that pairs <strong>European architectural speed</strong> with <strong>deep Kenyan market ground truth</strong>. We build with modern stacks (Next.js, edge caching, M-Pesa Daraja APIs, WhatsApp Cloud bots) calibrated specifically for SME economics.
+              We built Goldfish as the antidote: <strong>using technology to solve problems and deliver desired outcomes for SMEs</strong>. A high-discipline, coastal engineering studio that pairs <strong>European architectural speed</strong> with <strong>deep Kenyan market ground truth</strong>. We build with modern stacks (Next.js, edge caching, M-Pesa Daraja APIs, WhatsApp Cloud automation) calibrated specifically for SME economics.
             </p>
             <p className="text-sm font-semibold text-[var(--text-core)] pt-2 border-t border-[var(--border-subtle)]">
               If your current digital presence is an expense rather than your hardest-working revenue channel, let’s sit down and re-engineer it.

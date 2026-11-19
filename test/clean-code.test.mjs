@@ -21,6 +21,14 @@ test('Clean Code: SITE_CONFIG Invariants', () => {
   assert.strictEqual(SITE_CONFIG.PHONE_DISPLAY, '+254 711 404 755');
   assert.strictEqual(SITE_CONFIG.PRIMARY_NOTIFICATION_EMAIL, 'goldfishprojex@gmail.com');
   assert.strictEqual(SITE_CONFIG.BRAND_NAME, 'Goldfish Marketing');
+  assert.strictEqual(
+    SITE_CONFIG.TAGLINE,
+    'Using technology to solve problems and deliver desired outcomes for SMEs'
+  );
+  assert.strictEqual(
+    SITE_CONFIG.SHORT_TAGLINE,
+    'Solving problems. Delivering outcomes.'
+  );
   assert.ok(SITE_CONFIG.SITE_URL.startsWith('https://'));
 });
 

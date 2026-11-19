@@ -106,7 +106,7 @@ export default function Home() {
                 <span className="radar-ping-ring-delayed absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-50" />
                 <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500" />
               </span>
-              <span>Websites • Content • Social media | Diani, Kenya</span>
+              <span>Solving problems. Delivering outcomes. | Diani &amp; Nationwide</span>
             </div>
 
             <h1 className="text-h1 font-black leading-[1.12] tracking-tight mb-6">
@@ -114,7 +114,7 @@ export default function Home() {
             </h1>
 
             <p className="text-body-lg text-[var(--text-muted)] mb-4 leading-relaxed font-light max-w-2xl">
-              Websites for accommodation groups, tour operators, restaurants and service businesses—built around clear information and easy enquiries.
+              Websites for accommodation groups, tour operators, restaurants and service businesses—using technology to solve bottlenecks and deliver measurable commercial outcomes.
             </p>
             <p className="text-body text-[var(--text-muted)] mb-6 leading-relaxed max-w-2xl">
               Typical business website projects: <strong>KShs 50,000–80,000</strong>, depending on scope. Content, social management and ads are available separately.
@@ -184,7 +184,7 @@ export default function Home() {
                 </svg>
               ),
               label: 'Measurable Commercial ROI',
-              sub: 'Define useful measures for your business'
+              sub: 'Delivering outcomes that move your business forward'
             },
           ].map((item, i) => (
             <ScrollReveal key={i} delay={i * 0.08} className="flex flex-col items-center gap-1.5">

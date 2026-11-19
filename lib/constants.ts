@@ -6,7 +6,8 @@
 export const SITE_CONFIG = {
   BRAND_NAME: 'Goldfish Marketing',
   FOUNDER_NAME: 'Malack Bwana',
-  TAGLINE: 'Custom AI Systems & Enterprise Automation Infrastructure',
+  TAGLINE: 'Using technology to solve problems and deliver desired outcomes for SMEs',
+  SHORT_TAGLINE: 'Solving problems. Delivering outcomes.',
   SITE_URL: 'https://www.goldfishmarketing.co.ke',
 
   // Contact Invariants

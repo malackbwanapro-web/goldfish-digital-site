@@ -160,9 +160,9 @@ export default function DiagnosticTab({
           {/* Stepper Header */}
           <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
             <div>
-              <span className="text-eyebrow text-xs font-mono block mb-1">PROJECT DETAILS</span>
+              <span className="text-eyebrow text-xs font-mono block mb-1">PROBLEM &amp; SCOPE INTAKE</span>
               <h2 className="text-2xl font-black tracking-tight text-[var(--text-core)]">
-                Tell us about your project
+                Tell us the problem. We’ll engineer the outcome.
               </h2>
             </div>
             <div className="flex items-center gap-2">
