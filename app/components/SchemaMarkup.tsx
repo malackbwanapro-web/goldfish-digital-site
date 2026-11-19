@@ -13,7 +13,7 @@ export default function SchemaMarkup() {
         'url': SITE_CONFIG.SITE_URL,
         'logo': `${SITE_CONFIG.SITE_URL}/logo-light.svg`,
         'image': `${SITE_CONFIG.SITE_URL}/og-image.png`,
-        'description': 'Based in Diani, Kwale County. Digital marketing, high-converting web design, SEO, and AI automation for growing businesses across Kenya.',
+        'description': 'Based in Diani, Kwale County. Using technology to solve problems and deliver desired outcomes for SMEs through website development, AI systems and automation, branding, content creation, and SEO across Kenya.',
         'telephone': `+${SITE_CONFIG.WHATSAPP_NUMBER}`,
         'email': SITE_CONFIG.OFFICIAL_INFO_EMAIL,
         'priceRange': '$$$',
@@ -61,7 +61,7 @@ export default function SchemaMarkup() {
               '@type': 'Offer',
               'itemOffered': {
                 '@type': 'Service',
-                'name': 'Smart Web & App Ecosystems',
+                'name': 'Website Design & Development',
                 'url': 'https://www.goldfishmarketing.co.ke/services/smart-web-app-ecosystems'
               }
             },
@@ -69,7 +69,7 @@ export default function SchemaMarkup() {
               '@type': 'Offer',
               'itemOffered': {
                 '@type': 'Service',
-                'name': 'Advanced Visibility Engineering (SEO/GEO)',
+                'name': 'SEO & Search Visibility Engineering',
                 'url': 'https://www.goldfishmarketing.co.ke/services/advanced-visibility-engineering'
               }
             },
@@ -77,7 +77,7 @@ export default function SchemaMarkup() {
               '@type': 'Offer',
               'itemOffered': {
                 '@type': 'Service',
-                'name': 'AI Automation for SMEs',
+                'name': 'AI Systems & Automation for SMEs',
                 'url': 'https://www.goldfishmarketing.co.ke/services/ai-automation-sme'
               }
             },
@@ -85,7 +85,7 @@ export default function SchemaMarkup() {
               '@type': 'Offer',
               'itemOffered': {
                 '@type': 'Service',
-                'name': 'Brand Identity & Content Creation',
+                'name': 'Branding & Content Creation',
                 'url': 'https://www.goldfishmarketing.co.ke/services/brand-identity-content-creation'
               }
             },
@@ -93,7 +93,7 @@ export default function SchemaMarkup() {
               '@type': 'Offer',
               'itemOffered': {
                 '@type': 'Service',
-                'name': 'Digital Presence & Paid Growth Management',
+                'name': 'Social Media & Paid Growth Management',
                 'url': 'https://www.goldfishmarketing.co.ke/services/digital-presence-paid-growth-management'
               }
             },
@@ -108,12 +108,13 @@ export default function SchemaMarkup() {
           ]
         },
         'knowsAbout': [
-          'Enterprise AI Automation',
-          'Hospitality Booking Engine Development',
-          'Next.js Web Applications',
+          'Website Development',
+          'AI Systems and Automation',
+          'Content Creation',
+          'Branding and Visual Identity',
           'Search Engine Optimization (SEO)',
           'Generative Engine Optimization (GEO)',
-          'KDPA 2019 Compliance',
+          'Hospitality Booking Engine Development',
           'M-Pesa Payment Gateways',
           'WhatsApp AI Workflows'
         ]

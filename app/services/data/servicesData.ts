@@ -56,7 +56,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     slug: "smart-web-app-ecosystems",
     title: "Website Design & Development",
     titleH1: "Website design and development for businesses across Kenya",
-    metaTitle: "Website Design & Development in Kenya | Goldfish Marketing",
+    metaTitle: "Website Development & Design in Kenya | Goldfish Marketing",
     metaDescription: "Website design for businesses across Kenya. Based in Diani, Goldfish works directly with you on scope, content and enquiries. Typical projects KShs 50,000–80,000.",
     hookLine: "Typical business website projects: KShs 50,000–80,000, depending on scope.",
     description: "Help customers understand your business and take the next step. Goldfish Marketing builds websites for accommodation groups, tour operators, restaurants and service businesses, with clear information and straightforward enquiry journeys.\n\nBased in Diani, we work with clients across Kenya through remote collaboration and agreed on-site arrangements.\n\nWork directly with Malack to agree what your website needs to do, what is included and how delivery will work.",
@@ -179,9 +179,9 @@ export const servicesData: Record<string, ServiceDetail> = {
 
   "advanced-visibility-engineering": {
     slug: "advanced-visibility-engineering",
-    title: "Advanced Visibility Engineering",
-    titleH1: "Search Architecture & Generative Engine Optimization (GEO)",
-    metaTitle: "Advanced Visibility Engineering | Technical SEO & AI Search Kenya",
+    title: "SEO & Search Visibility Engineering",
+    titleH1: "SEO, Search Architecture & Generative Engine Optimization (GEO)",
+    metaTitle: "SEO & Search Visibility Engineering Kenya | Goldfish Marketing",
     metaDescription: "We engineer structured entity graphs, schema architecture, and technical SEO so your brand is cited by Google AI, Perplexity, and high-intent buyers.",
     hookLine: "Search has evolved. Your visibility architecture must command both human searches and AI engine citations.",
     description: "Traditional keyword stuffing and generic directory links no longer move the needle. Search engines and Large Language Models (ChatGPT, Gemini, Perplexity) rely on structured knowledge graphs, entity relationships, and digital provenance to determine who gets cited. We engineer your brand as the definitive authority in your vertical.",
@@ -299,9 +299,9 @@ export const servicesData: Record<string, ServiceDetail> = {
 
   "brand-identity-content-creation": {
     slug: "brand-identity-content-creation",
-    title: "Brand Identity & Content Creation",
-    titleH1: "A Premium Brand Isn’t Just Aesthetics—It’s a Competitive Positioning System",
-    metaTitle: "Brand Identity & Content Production | Premium Visual Strategy",
+    title: "Branding & Content Creation",
+    titleH1: "Branding & Content Creation Built for Commercial Authority",
+    metaTitle: "Branding & Content Creation Kenya | Goldfish Marketing",
     metaDescription: "Stop blending in. We build high-converting brands and produce professional photo/video content that commands authority. Let’s elevate your visual strategy.",
     hookLine: "A premium brand isn't just aesthetics — it's a competitive positioning system.",
     description: "If your brand identity is inconsistent, your content is forgettable, or your visuals look like an amateur’s weekend project, you are actively leaking authority. In a crowded market, your brand is the first signal of your competence. If that signal is weak, your customers will find someone else who looks like a leader. We don’t just make things \"look nice\"; we build visual systems designed to dominate your niche.",
@@ -423,9 +423,9 @@ export const servicesData: Record<string, ServiceDetail> = {
 
   "digital-presence-paid-growth-management": {
     slug: "digital-presence-paid-growth-management",
-    title: "Digital Presence & Paid Growth",
-    titleH1: "Your Social Presence Should Be a Revenue Engine—Not a Cost Center",
-    metaTitle: "Digital Presence & Paid Growth | Social Media Marketing and Management",
+    title: "Social Media & Paid Growth",
+    titleH1: "Social Media & Paid Growth Engineered as a Revenue Channel",
+    metaTitle: "Social Media Management & Paid Growth Kenya | Goldfish Marketing",
     metaDescription: "Stop wasting budget on social media. We turn your social presence and paid ads into efficient revenue channels. Let us expertly handle your social media marketing so you can focus on scaling your business.",
     hookLine: "Your social presence and paid campaigns should be a predictable revenue channel — not a cost centre.",
     description: "If your social media strategy consists of \"posting when you feel like it\" or your paid ad campaigns are just bleeding cash without a clear return, you aren't doing marketing—you’re burning capital. Social media and paid advertising are the most powerful levers for scale available today. If they aren’t generating predictable, recurring revenue for your business, you have a broken strategy.",
@@ -547,9 +547,9 @@ export const servicesData: Record<string, ServiceDetail> = {
 
   "ai-automation-sme": {
     slug: "ai-automation-sme",
-    title: "AI Automation for SMEs",
-    titleH1: "Enterprise-Level Efficiency, Built for Your SME",
-    metaTitle: "AI Automation for SMEs | Scalable Revenue Workflows",
+    title: "AI Systems & Automation for SMEs",
+    titleH1: "AI Systems & Automation Built to Deliver Outcomes for SMEs",
+    metaTitle: "AI Systems & Automation for SMEs Kenya | Goldfish Marketing",
     metaDescription: "Stop trading your time for tasks. We deploy custom AI automations to qualify, nurture, and close leads on autopilot. See how we scale SMEs today.",
     hookLine: "Enterprise-level automation is no longer reserved for businesses with enterprise-level budgets.",
     description: "If your leadership team is trapped manually chasing leads, answering repetitive WhatsApp inquiries, or managing data entry between disconnected tools, operational drag is capping your growth. Modern AI automation allows you to operate with the precision and responsiveness of an enterprise organization without bloated payroll overhead.",

@@ -7,9 +7,9 @@ import ScrollReveal from './components/ScrollReveal';
 import { servicesData } from './services/data/servicesData';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Web Design, Content & Social Media in Kenya | Goldfish Marketing' },
+  title: { absolute: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing' },
   description:
-    'Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency for growing SMEs & hospitality brands.',
+    'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
   alternates: {
     canonical: 'https://www.goldfishmarketing.co.ke',
   },
@@ -106,15 +106,15 @@ export default function Home() {
                 <span className="radar-ping-ring-delayed absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-50" />
                 <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500" />
               </span>
-              <span>Solving problems. Delivering outcomes. | Diani &amp; Nationwide</span>
+              <span>Solving problems. Delivering outcomes. | Diani &amp; Kenya</span>
             </div>
 
             <h1 className="text-h1 font-black leading-[1.12] tracking-tight mb-6">
-              Websites that help turn interest into <span className="text-[var(--text-core)]">enquiries.</span>
+              Technology that solves problems and delivers <span className="text-[var(--text-core)]">real business outcomes.</span>
             </h1>
 
             <p className="text-body-lg text-[var(--text-muted)] mb-4 leading-relaxed font-light max-w-2xl">
-              Websites for accommodation groups, tour operators, restaurants and service businesses—using technology to solve bottlenecks and deliver measurable commercial outcomes.
+              Website development, AI systems and automation, branding, content creation, and SEO for accommodation groups, tour operators, and growing SMEs across Kenya.
             </p>
             <p className="text-body text-[var(--text-muted)] mb-6 leading-relaxed max-w-2xl">
               Typical business website projects: <strong>KShs 50,000–80,000</strong>, depending on scope. Content, social management and ads are available separately.

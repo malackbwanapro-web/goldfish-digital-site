@@ -40,19 +40,21 @@ const siteUrl = SITE_CONFIG.SITE_URL;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Digital Marketing, Web Design & AI Agency Kenya | Goldfish Marketing',
+    default: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing',
     template: '%s | Goldfish Marketing',
   },
   description:
-    'Using technology to solve problems and deliver desired outcomes for SMEs. Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency.',
+    'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
   keywords: [
+    'website development Kenya',
+    'AI systems and automation Kenya',
+    'branding agency Kenya',
+    'content creation Kenya',
     'digital marketing agency Kenya',
     'web design agency Diani',
     'SEO agency Mombasa',
-    'AI automation Kenya',
     'high converting websites Kenya',
     'Goldfish Marketing Diani',
-    'Meta ads management Kenya',
     'WhatsApp automation SMEs',
     'solving problems delivering outcomes',
   ],
@@ -66,9 +68,9 @@ export const metadata: Metadata = {
     locale: 'en_KE',
     url: siteUrl,
     siteName: 'Goldfish Marketing',
-    title: 'Digital Marketing, Web Design & AI Agency Kenya | Goldfish Marketing',
+    title: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing',
     description:
-      'Using technology to solve problems and deliver desired outcomes for SMEs. Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency.',
+      'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
     images: [
       {
         url: '/og-image.png',
@@ -80,9 +82,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Digital Marketing, Web Design & AI Agency Kenya | Goldfish Marketing',
+    title: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing',
     description:
-      'Using technology to solve problems and deliver desired outcomes for SMEs. Diani & Kenya premier digital marketing, high-converting web design, SEO, and AI automation agency.',
+      'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
     images: ['/og-image.png'],
   },
   robots: {

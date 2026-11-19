@@ -281,8 +281,8 @@ export default function AboutPage() {
           </div>
 
           <h1 className="text-h1 font-black tracking-tight leading-tight mb-6">
-            Digital Growth &amp; AI Systems.<br />
-            <span className="text-[var(--accent-gold)]">Using technology to solve problems and deliver outcomes for SMEs.</span>
+            Website Development, Branding &amp; AI Systems.<br />
+            <span className="text-[var(--accent-gold)]">Delivering real outcomes in Diani &amp; across Kenya.</span>
           </h1>
 
           <p className="text-body-lg text-[var(--text-muted)] max-w-2xl leading-relaxed font-light mb-8">

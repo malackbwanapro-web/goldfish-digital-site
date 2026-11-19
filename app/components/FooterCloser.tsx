@@ -64,7 +64,7 @@ export default function FooterCloser({
               </span>
             </Link>
             <p className="text-caption leading-relaxed mt-2">
-              Using technology to solve problems and deliver desired outcomes for SMEs. Based in Diani Beach, Kwale County, working with businesses across Kenya.
+              Using technology to solve problems and deliver desired outcomes for SMEs—through website development, AI systems and automation, branding, content creation, and SEO across Diani and Kenya.
             </p>
             {/* Social Icons */}
             {/* Social Icons - 48px Min Touch Target */}
@@ -153,32 +153,32 @@ export default function FooterCloser({
             <ul className="flex flex-col gap-2.5 list-none p-0 m-0">
               <li>
                 <Link href="/services/smart-web-app-ecosystems" className="text-caption hover:text-[var(--accent-gold)] transition-colors duration-200 text-decoration-none">
-                  Smart Web & App Ecosystems
+                  Website Design &amp; Development
                 </Link>
               </li>
               <li>
                 <Link href="/services/advanced-visibility-engineering" className="text-caption hover:text-[var(--accent-gold)] transition-colors duration-200 text-decoration-none">
-                  Advanced Visibility Engineering
+                  SEO &amp; Search Visibility
                 </Link>
               </li>
               <li>
                 <Link href="/services/brand-identity-content-creation" className="text-caption hover:text-[var(--accent-gold)] transition-colors duration-200 text-decoration-none">
-                  Brand Identity & Content
+                  Branding &amp; Content Creation
                 </Link>
               </li>
               <li>
                 <Link href="/services/digital-presence-paid-growth-management" className="text-caption hover:text-[var(--accent-gold)] transition-colors duration-200 text-decoration-none">
-                  Digital Presence & Paid Growth
+                  Social Media &amp; Paid Growth
                 </Link>
               </li>
               <li>
                 <Link href="/services/ai-automation-sme" className="text-caption hover:text-[var(--accent-gold)] transition-colors duration-200 text-decoration-none">
-                  AI Automation for SMEs
+                  AI Systems &amp; Automation
                 </Link>
               </li>
               <li>
                 <Link href="/services/strategic-analytics-audits" className="text-caption hover:text-[var(--accent-gold)] transition-colors duration-200 text-decoration-none">
-                  Strategic Analytics & Audits
+                  Strategic Analytics &amp; Audits
                 </Link>
               </li>
             </ul>
