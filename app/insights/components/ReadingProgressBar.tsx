@@ -21,8 +21,8 @@ export default function ReadingProgressBar() {
   return (
     <div className="fixed top-0 left-0 w-full h-1 bg-transparent z-50 pointer-events-none">
       <div
-        className="h-full bg-[var(--accent-gold)] transition-all duration-150 ease-out shadow-sm"
-        style={{ width: `${scrollProgress}%` }}
+        className="h-full w-full origin-left bg-[var(--accent-gold)] transition-transform duration-150 ease-out shadow-sm"
+        style={{ transform: `scaleX(${scrollProgress / 100})` }}
       />
     </div>
   );

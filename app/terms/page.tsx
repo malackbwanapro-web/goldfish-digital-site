@@ -17,11 +17,21 @@ export default function TermsOfServicePage() {
   return (
     <main className="w-full flex flex-col relative py-20 px-6 lg:px-10 max-w-5xl mx-auto">
       <div className="mb-12">
-        <Link href="/" className="text-xs font-mono text-[var(--accent-gold)] uppercase tracking-widest hover:underline mb-4 inline-block">
-          ← Back to Home
+        <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent-gold)] hover:underline mb-4">
+          <svg
+            className="w-3.5 h-3.5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            strokeWidth={2}
+            aria-hidden="true"
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+          </svg>
+          <span>Back to Home</span>
         </Link>
         <h1 className="text-h1 font-black mb-4">Terms of Service</h1>
-        <p className="text-sm font-mono text-[var(--text-muted)]">
+        <p className="text-sm text-[var(--text-muted)]">
           Effective Date: August 11, 2026 | Goldfish Marketing Services Agreement
         </p>
       </div>
@@ -62,9 +72,9 @@ export default function TermsOfServicePage() {
 
         <section className="bg-[var(--bg-surface)] p-8 rounded-2xl border border-[var(--border-subtle)]">
           <h2 className="text-h3 font-bold mb-4 text-[var(--accent-gold)]">5. Contact Information</h2>
-          <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] font-mono text-sm space-y-1">
+          <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm space-y-1">
             <p><strong>Goldfish Marketing</strong></p>
-            <p>Based in Diani, Kwale County, Kenya (Postal Code: 80401) • Meetings by appointment</p>
+            <p>Based in Diani, Kwale County, Kenya (Postal Code: 80401), meetings by appointment</p>
             <p>Email: info@goldfishmarketing.co.ke | Phone: +254 711 404 755</p>
           </div>
         </section>

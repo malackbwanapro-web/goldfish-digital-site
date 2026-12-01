@@ -109,7 +109,7 @@ export default function RootLayout({
       <body className="antialiased min-h-screen min-h-svh flex flex-col bg-[var(--bg-primary)] text-[var(--text-core)] transition-colors duration-300 pb-16 lg:pb-0">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2.5 focus:bg-[var(--accent-gold)] focus:text-[#0D0D0D] focus:font-bold focus:rounded-lg focus:shadow-xl font-mono text-xs uppercase"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2.5 focus:bg-[var(--accent-gold)] focus:text-[var(--ink-on-gold)] focus:font-semibold focus:rounded-lg focus:shadow-lg text-xs"
         >
           Skip to main content
         </a>

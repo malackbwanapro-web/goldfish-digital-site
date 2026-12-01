@@ -14,11 +14,25 @@ function ThemeToggle() {
     <button
       id="theme-toggle"
       onClick={() => setTheme(t => t === 'light' ? 'dark' : 'light')}
-      className="btn-outline"
+      className="btn-outline inline-flex items-center justify-center gap-2"
       style={{ minWidth: '160px' }}
       aria-label="Toggle dark mode"
     >
-      {theme === 'light' ? '🌙 Dark Mode' : '☀️ Light Mode'}
+      {theme === 'light' ? (
+        <>
+          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+          </svg>
+          <span>Dark Mode</span>
+        </>
+      ) : (
+        <>
+          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+          </svg>
+          <span>Light Mode</span>
+        </>
+      )}
     </button>
   )
 }
@@ -62,12 +76,12 @@ function Swatch({
         }}
       >
         <span
+          className={textDark ? 'text-stone-900' : 'text-white'}
           style={{
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-display)',
             fontSize: '13px',
             fontWeight: 600,
             letterSpacing: '0.04em',
-            color: textDark ? '#3A2F26' : '#FFFFFF',
             opacity: 0.85,
           }}
         >
@@ -117,7 +131,6 @@ function AnimationCard({
       className={`card-brand ${animClass}`}
       style={{ padding: '32px', flex: '1 1 240px', minWidth: '220px' }}
     >
-      <p className="text-eyebrow" style={{ marginBottom: '8px' }}>Animation</p>
       <h3 className="text-h3" style={{ marginBottom: '8px' }}>{title}</h3>
       <p className="text-caption">{description}</p>
     </div>
@@ -166,17 +179,16 @@ export default function StyleGuidePage() {
           style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}
         >
           <div>
-            <p className="text-eyebrow" style={{ marginBottom: '2px' }}>Phase 0 Output</p>
             <h1
               style={{
-                fontFamily: 'Poppins',
+                fontFamily: 'var(--font-display)',
                 fontWeight: 800,
                 fontSize: '20px',
                 letterSpacing: '-0.02em',
                 color: 'var(--text-core)',
               }}
             >
-              Goldfish Marketing – Brand Style Guide
+              Goldfish Marketing: Brand Style Guide
             </h1>
           </div>
           <ThemeToggle />
@@ -193,10 +205,13 @@ export default function StyleGuidePage() {
             {/* Light Mode */}
             <div style={{ marginBottom: '48px' }}>
               <h3
-                className="text-h3"
+                className="text-h3 flex items-center gap-2"
                 style={{ fontSize: '18px', marginBottom: '24px', color: 'var(--text-muted)' }}
               >
-                ☀️ Light Mode
+                <svg className="w-5 h-5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+                </svg>
+                <span>Light Mode</span>
               </h3>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>
                 <Swatch
@@ -228,10 +243,13 @@ export default function StyleGuidePage() {
             {/* Dark Mode */}
             <div>
               <h3
-                className="text-h3"
+                className="text-h3 flex items-center gap-2"
                 style={{ fontSize: '18px', marginBottom: '24px', color: 'var(--text-muted)' }}
               >
-                🌙 Dark Mode
+                <svg className="w-5 h-5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                </svg>
+                <span>Dark Mode</span>
               </h3>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>
                 <Swatch
@@ -270,7 +288,7 @@ export default function StyleGuidePage() {
               {/* Hero */}
               <div className="card-brand" style={{ padding: '48px 40px' }}>
                 <p className="text-eyebrow" style={{ marginBottom: '12px' }}>
-                  Hero Display — 120px Desktop / 52px Mobile — Line-height: 1.1
+                  Hero Display: 120px Desktop / 52px Mobile, Line-height: 1.1
                 </p>
                 <p className="text-hero" style={{ fontSize: 'clamp(36px, 6vw, 80px)' }}>
                   Local<br />
@@ -281,7 +299,7 @@ export default function StyleGuidePage() {
               {/* H1 */}
               <div className="card-brand" style={{ padding: '40px' }}>
                 <p className="text-eyebrow" style={{ marginBottom: '12px' }}>
-                  H1 — 48px / 36px Mobile — Weight: 800 — Line-height: 1.2
+                  H1: 48px / 36px Mobile, Weight: 800, Line-height: 1.2
                 </p>
                 <h1 className="text-h1">Global Standards.</h1>
               </div>
@@ -289,7 +307,7 @@ export default function StyleGuidePage() {
               {/* H2 */}
               <div className="card-brand" style={{ padding: '40px' }}>
                 <p className="text-eyebrow" style={{ marginBottom: '12px' }}>
-                  H2 — 36px / 28px Mobile — Weight: 700 — Line-height: 1.3
+                  H2: 36px / 28px Mobile, Weight: 700, Line-height: 1.3
                 </p>
                 <h2 className="text-h2">Premium Web & AI Solutions</h2>
               </div>
@@ -297,7 +315,7 @@ export default function StyleGuidePage() {
               {/* H3 */}
               <div className="card-brand" style={{ padding: '40px' }}>
                 <p className="text-eyebrow" style={{ marginBottom: '12px' }}>
-                  H3 — 24px / 20px Mobile — Weight: 600 — Line-height: 1.4
+                  H3: 24px / 20px Mobile, Weight: 600, Line-height: 1.4
                 </p>
                 <h3 className="text-h3">Smart Growth Audits & Automation</h3>
               </div>
@@ -305,7 +323,7 @@ export default function StyleGuidePage() {
               {/* Body */}
               <div className="card-brand" style={{ padding: '40px' }}>
                 <p className="text-eyebrow" style={{ marginBottom: '12px' }}>
-                  Body Large — 18px — Line-height: 1.6 — Letter-spacing: 0.2px
+                  Body Large: 18px, Line-height: 1.6, Letter-spacing: 0.2px
                 </p>
                 <p className="text-body-lg" style={{ maxWidth: '680px' }}>
                   We combine deep cultural insight with high-level marketing strategy, advanced technical
@@ -316,7 +334,7 @@ export default function StyleGuidePage() {
               {/* Body Regular */}
               <div className="card-brand" style={{ padding: '40px' }}>
                 <p className="text-eyebrow" style={{ marginBottom: '12px' }}>
-                  Body Regular — 16px — Line-height: 1.6 — Letter-spacing: 0.2px
+                  Body Regular: 16px, Line-height: 1.6, Letter-spacing: 0.2px
                 </p>
                 <p className="text-body" style={{ maxWidth: '680px', color: 'var(--text-muted)' }}>
                   Every ecosystem we build features comprehensive accessibility audits and guarantees
@@ -327,7 +345,7 @@ export default function StyleGuidePage() {
               {/* Caption */}
               <div className="card-brand" style={{ padding: '40px' }}>
                 <p className="text-eyebrow" style={{ marginBottom: '12px' }}>
-                  UI Caption — 14px — Line-height: 1.4 — Letter-spacing: 0.4px
+                  UI Caption: 14px, Line-height: 1.4, Letter-spacing: 0.4px
                 </p>
                 <p className="text-caption">
                   Based in Diani, Kwale County. Working across Kenya. Client meetings by appointment.
@@ -362,13 +380,12 @@ export default function StyleGuidePage() {
               className="card-brand"
               style={{ padding: '40px', marginBottom: '32px' }}
             >
-              <p className="text-eyebrow" style={{ marginBottom: '12px' }}>Easing Curve</p>
-              <h3 className="text-h3" style={{ marginBottom: '8px', fontFamily: 'monospace', fontSize: '20px' }}>
+              <h3 className="text-h3 font-mono" style={{ marginBottom: '8px', fontSize: '20px' }}>
                 cubic-bezier(0.16, 1, 0.3, 1)
               </h3>
               <p className="text-body" style={{ color: 'var(--text-muted)' }}>
-                Applied to all entrance animations, hover transitions, and page transitions.
-                Produces a fast-in, smooth-out &ldquo;spring&rdquo; feel — premium and non-aggressive.
+                Standard easing curve applied to all entrance animations, hover transitions, and page transitions.
+                Produces a fast-in, smooth-out &ldquo;spring&rdquo; feel, refined and non-aggressive.
               </p>
             </div>
 
@@ -412,14 +429,23 @@ export default function StyleGuidePage() {
                   <p className="text-caption">Lift + shadow + border glow</p>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', flex: '1 1 280px', justifyContent: 'center' }}>
-                  <a id="link-demo-1" href="#" className="link-underline text-body" onClick={e => e.preventDefault()}>
-                    Smart Growth Audits →
+                  <a id="link-demo-1" href="#" className="link-underline text-body inline-flex items-center gap-1.5 w-fit" onClick={e => e.preventDefault()}>
+                    <span>Smart Growth Audits</span>
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
                   </a>
-                  <a id="link-demo-2" href="#" className="link-underline text-body" onClick={e => e.preventDefault()}>
-                    AI Systems Integration →
+                  <a id="link-demo-2" href="#" className="link-underline text-body inline-flex items-center gap-1.5 w-fit" onClick={e => e.preventDefault()}>
+                    <span>AI Systems Integration</span>
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
                   </a>
-                  <a id="link-demo-3" href="#" className="link-underline text-body" onClick={e => e.preventDefault()}>
-                    Premium Web Builds →
+                  <a id="link-demo-3" href="#" className="link-underline text-body inline-flex items-center gap-1.5 w-fit" onClick={e => e.preventDefault()}>
+                    <span>Premium Web Builds</span>
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
                   </a>
                 </div>
               </div>
@@ -444,10 +470,16 @@ export default function StyleGuidePage() {
                 <p className="text-eyebrow" style={{ marginBottom: '20px' }}>With Icons</p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>
                   <a id="btn-icon-1" href="#" className="btn-primary" onClick={e => e.preventDefault()}>
-                    ✦ Book a Smart Audit
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+                    </svg>
+                    <span>Book a Smart Audit</span>
                   </a>
                   <a id="btn-icon-2" href="#" className="btn-outline" onClick={e => e.preventDefault()}>
-                    ↗ View Our Work
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                    </svg>
+                    <span>View Our Work</span>
                   </a>
                 </div>
               </div>
@@ -457,18 +489,9 @@ export default function StyleGuidePage() {
                 <p className="text-eyebrow" style={{ marginBottom: '16px' }}>Interaction States</p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
-                    <span
-                      style={{
-                        display: 'inline-block',
-                        width: '10px',
-                        height: '10px',
-                        borderRadius: '50%',
-                        background: '#22c55e',
-                        flexShrink: 0,
-                      }}
-                    />
+                    <span className="inline-block w-2.5 h-2.5 rounded-full bg-green-500 flex-shrink-0" />
                     <p className="text-body">
-                      <strong>Default</strong> — Gold fill, espresso text
+                      <strong>Default:</strong> Gold fill, espresso text
                     </p>
                   </div>
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
@@ -478,12 +501,12 @@ export default function StyleGuidePage() {
                         width: '10px',
                         height: '10px',
                         borderRadius: '50%',
-                        background: '#D4AF37',
+                        background: 'var(--accent-gold)',
                         flexShrink: 0,
                       }}
                     />
                     <p className="text-body">
-                      <strong>Hover</strong> — Darker gold (#B8962D), translateY(-2px), gold shadow glow
+                      <strong>Hover:</strong> Darker gold (#B8962D), translateY(-2px), gold shadow glow
                     </p>
                   </div>
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
@@ -493,12 +516,12 @@ export default function StyleGuidePage() {
                         width: '10px',
                         height: '10px',
                         borderRadius: '50%',
-                        background: '#3A2F26',
+                        background: 'var(--text-core)',
                         flexShrink: 0,
                       }}
                     />
                     <p className="text-body">
-                      <strong>Active/Click</strong> — translateY(0), tighter shadow
+                      <strong>Active/Click:</strong> translateY(0), tighter shadow
                     </p>
                   </div>
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
@@ -508,12 +531,12 @@ export default function StyleGuidePage() {
                         width: '10px',
                         height: '10px',
                         borderRadius: '50%',
-                        background: '#9B928A',
+                        background: 'var(--text-muted)',
                         flexShrink: 0,
                       }}
                     />
                     <p className="text-body">
-                      <strong>Disabled</strong> — 40% opacity, no pointer events
+                      <strong>Disabled:</strong> 40% opacity, no pointer events
                     </p>
                   </div>
                 </div>
@@ -530,11 +553,12 @@ export default function StyleGuidePage() {
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px' }}>
               {/* Light context */}
               <div
+                data-theme="light"
                 className="card-brand"
                 style={{
                   flex: '1 1 280px',
                   padding: '48px',
-                  background: '#F6E0CA',
+                  background: 'var(--bg-primary)',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
@@ -543,28 +567,29 @@ export default function StyleGuidePage() {
               >
                 <p
                   className="text-eyebrow"
-                  style={{ color: '#3A2F26', opacity: 0.6, alignSelf: 'flex-start' }}
+                  style={{ color: 'var(--text-core)', opacity: 0.6, alignSelf: 'flex-start' }}
                 >
                   Light Background
                 </p>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/logo-light.png"
-                  alt="Goldfish Marketing logo – light version"
+                  alt="Goldfish Marketing logo (light version)"
                   style={{ width: '140px', height: '140px', objectFit: 'contain', borderRadius: '50%' }}
                 />
-                <p className="text-caption" style={{ color: '#3A2F26', opacity: 0.6 }}>
+                <p className="text-caption" style={{ color: 'var(--text-core)', opacity: 0.6 }}>
                   Warm Peach background variant
                 </p>
               </div>
 
               {/* Dark context */}
               <div
+                data-theme="dark"
                 className="card-brand"
                 style={{
                   flex: '1 1 280px',
                   padding: '48px',
-                  background: '#121212',
+                  background: 'var(--bg-primary)',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
@@ -573,17 +598,17 @@ export default function StyleGuidePage() {
               >
                 <p
                   className="text-eyebrow"
-                  style={{ color: '#E0D7D0', opacity: 0.6, alignSelf: 'flex-start' }}
+                  style={{ color: 'var(--text-core)', opacity: 0.6, alignSelf: 'flex-start' }}
                 >
                   Dark Background
                 </p>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/logo-dark.png"
-                  alt="Goldfish Marketing logo – dark version"
+                  alt="Goldfish Marketing logo (dark version)"
                   style={{ width: '140px', height: '140px', objectFit: 'contain', borderRadius: '50%' }}
                 />
-                <p className="text-caption" style={{ color: '#E0D7D0', opacity: 0.6 }}>
+                <p className="text-caption" style={{ color: 'var(--text-core)', opacity: 0.6 }}>
                   Dark Slate background variant
                 </p>
               </div>
@@ -617,10 +642,13 @@ export default function StyleGuidePage() {
             style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px' }}
           >
             <p className="text-caption">
-              Goldfish Marketing – Phase 0 Style Guide · Diani, Kwale County, Kenya
+              Goldfish Marketing: Phase 0 Style Guide, Diani, Kwale County, Kenya
             </p>
-            <p className="text-caption">
-              <span style={{ color: 'var(--accent-gold)' }}>✦</span> Local Experts. Global Standards.
+            <p className="text-caption inline-flex items-center gap-1.5">
+              <svg className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+              </svg>
+              <span>Local Experts. Global Standards.</span>
             </p>
           </div>
         </footer>

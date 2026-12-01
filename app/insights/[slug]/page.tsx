@@ -72,38 +72,35 @@ export default function InsightArticlePage({ params }: PageProps) {
 
       {/* ═══ HERO / ARTICLE HEADER ═══ */}
       <section className="section-padding px-6 lg:px-10 relative overflow-hidden border-b border-[var(--border-subtle)]">
-        {/* Background decoration */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[var(--accent-gold)]/5 rounded-full filter blur-[120px] pointer-events-none" />
-
         <div className="max-w-4xl mx-auto relative z-10">
           {/* Breadcrumb */}
           <div className="flex items-center gap-2 mb-8">
             <Link
               href="/insights"
-              className="text-[11px] font-mono text-[var(--text-muted)] uppercase tracking-wider hover:text-[var(--accent-gold)] transition-colors duration-200"
+              className="text-xs font-medium text-[var(--text-muted)] hover:text-[var(--accent-gold)] transition-colors duration-200"
             >
               Insights
             </Link>
-            <span className="text-[var(--text-muted)]/40 text-[10px]">
+            <span className="text-[var(--text-muted)]/40 text-xs" aria-hidden="true">
               /
             </span>
-            <span className="text-[11px] font-mono text-[var(--accent-gold)] uppercase tracking-wider">
+            <span className="text-xs font-medium text-[var(--accent-gold)]">
               {article.category}
             </span>
           </div>
 
           {/* Badges */}
           <div className="flex flex-wrap items-center gap-3 mb-6">
-            <span className="text-[11px] font-mono text-[var(--accent-gold)] uppercase tracking-wider px-3 py-1 rounded-full border border-[var(--accent-gold)]/30 bg-[var(--accent-gold)]/5 font-bold">
+            <span className="text-xs text-[var(--accent-gold)] px-3 py-1 rounded-full border border-[var(--accent-gold)]/30 bg-[var(--accent-gold)]/5 font-semibold">
               {article.readTime}
             </span>
             {article.isFeatured && (
-              <span className="text-[11px] font-mono text-white uppercase tracking-wider px-3 py-1 rounded-full bg-[var(--accent-gold)] font-bold">
+              <span className="text-xs text-[var(--ink-on-gold)] px-3 py-1 rounded-full bg-[var(--accent-gold)] font-semibold">
                 Featured Strategic Briefing
               </span>
             )}
-            <span className="text-[11px] font-mono text-[var(--text-muted)] uppercase tracking-wider">
-              KENYA & REGIONAL SME INTELLIGENCE
+            <span className="text-xs text-[var(--text-muted)]">
+              Kenya &amp; Regional SME Intelligence
             </span>
           </div>
 
@@ -122,7 +119,7 @@ export default function InsightArticlePage({ params }: PageProps) {
             {article.tags.map((tag) => (
               <span
                 key={tag}
-                className="text-[10px] font-mono uppercase tracking-wider px-3 py-1 rounded-full border border-[var(--border-subtle)] text-[var(--text-muted)] bg-[var(--bg-surface)]/50"
+                className="text-xs px-3 py-1 rounded-full border border-[var(--border-subtle)] text-[var(--text-muted)] bg-[var(--bg-surface)]/50"
               >
                 {tag}
               </span>
@@ -131,7 +128,7 @@ export default function InsightArticlePage({ params }: PageProps) {
 
           {/* Article Hero Banner Graphic */}
           {article.coverImage && (
-            <div className="w-full aspect-video relative rounded-2xl overflow-hidden border border-[var(--border-subtle)] shadow-2xl bg-[#0E0E0E]">
+            <div className="w-full aspect-video relative rounded-2xl overflow-hidden border border-[var(--border-subtle)] bg-[var(--surface-code)]">
               <Image
                 src={article.coverImage}
                 alt={article.title}
@@ -173,7 +170,7 @@ export default function InsightArticlePage({ params }: PageProps) {
             />
           ) : (
             <div className="card-brand p-12 text-center border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-              <span className="text-xs font-mono uppercase text-[var(--accent-gold)] font-bold block mb-2">
+              <span className="text-xs text-[var(--accent-gold)] font-semibold block mb-2">
                 In Final Editorial Review
               </span>
               <p className="text-sm text-[var(--text-muted)]">
@@ -188,9 +185,6 @@ export default function InsightArticlePage({ params }: PageProps) {
           {/* Contextual Micro-Bridge to Services */}
           <div className="card-brand p-8 rounded-2xl border border-[var(--accent-gold)]/40 bg-[var(--bg-surface)] mt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 shadow-lg">
             <div>
-              <span className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-wider block mb-1">
-                GOLD-STANDARD IMPLEMENTATION
-              </span>
               <h3 className="text-lg font-black text-[var(--text-core)] mb-2">
                 Want This Implemented for Your Brand?
               </h3>
@@ -224,7 +218,17 @@ export default function InsightArticlePage({ params }: PageProps) {
               href="/insights"
               className="btn-outline text-xs py-2.5 px-6"
             >
-              ← All 18 Briefings
+              <svg
+                className="w-3.5 h-3.5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+                aria-hidden="true"
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+              </svg>
+              <span>All 18 Briefings</span>
             </Link>
             <Link
               href="/contact"

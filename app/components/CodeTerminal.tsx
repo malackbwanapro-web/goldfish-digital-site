@@ -97,10 +97,10 @@ export default function CodeTerminal() {
   }, [logs, activeTab]);
 
   return (
-    <div className="w-full h-full bg-[#0E0E0E] rounded-2xl border border-[var(--border-accent)]/40 shadow-2xl overflow-hidden flex flex-col font-mono text-[11px] md:text-xs">
+    <div className="w-full h-full bg-[var(--surface-code)] rounded-2xl border border-[var(--glass-border)] overflow-hidden flex flex-col text-xs">
       
       {/* Header & Mode Switcher */}
-      <div className="w-full bg-[#161616] border-b border-[#262626] flex items-center justify-between px-3 md:px-4 py-2.5">
+      <div className="w-full bg-[var(--glass-bg-start)] border-b border-white/10 flex items-center justify-between px-3 md:px-4 py-2.5">
         <div className="flex items-center gap-2">
           <div className="flex items-center gap-1 mr-1">
             <span className="w-2.5 h-2.5 rounded-full bg-red-500/80 block" />
@@ -109,43 +109,52 @@ export default function CodeTerminal() {
           </div>
 
           {/* Mode Tabs */}
-          <div className="flex items-center bg-[#090909] p-0.5 rounded-lg border border-[#2a2a2a]">
+          <div className="flex items-center bg-[var(--surface-night)] p-0.5 rounded-lg border border-white/10">
             <button
               onClick={() => setActiveTab('architecture')}
-              className={`px-2.5 py-1 rounded-md text-[10px] uppercase font-bold tracking-wider transition-all duration-200 ${
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold transition-colors duration-200 ${
                 activeTab === 'architecture'
-                  ? 'bg-[var(--accent-gold)] text-black shadow-sm'
-                  : 'text-gray-400 hover:text-white'
+                  ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)] shadow-sm'
+                  : 'text-[var(--white-muted)] hover:text-white'
               }`}
             >
-              ⚡ Architecture
+              <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-3.5 h-3.5 shrink-0">
+                <path d="M9 1.5L3.5 9H8l-1 5.5L12.5 7H8l1-5.5z" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
+              </svg>
+              <span>Architecture</span>
             </button>
             <button
               onClick={() => setActiveTab('calculator')}
-              className={`px-2.5 py-1 rounded-md text-[10px] uppercase font-bold tracking-wider transition-all duration-200 ${
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold transition-colors duration-200 ${
                 activeTab === 'calculator'
-                  ? 'bg-[var(--accent-gold)] text-black shadow-sm'
-                  : 'text-gray-400 hover:text-white'
+                  ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)] shadow-sm'
+                  : 'text-[var(--white-muted)] hover:text-white'
               }`}
             >
-              📊 ROI Simulator
+              <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-3.5 h-3.5 shrink-0">
+                <path d="M2.5 13.5h11M4.5 11V7.5M8 11V4.5M11.5 11V6" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+              </svg>
+              <span>ROI simulator</span>
             </button>
             <button
               onClick={() => setActiveTab('terminal')}
-              className={`px-2 py-1 rounded-md text-[10px] uppercase font-bold tracking-wider transition-all duration-200 ${
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold transition-colors duration-200 ${
                 activeTab === 'terminal'
-                  ? 'bg-[var(--accent-gold)] text-black shadow-sm'
-                  : 'text-gray-400 hover:text-white'
+                  ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)] shadow-sm'
+                  : 'text-[var(--white-muted)] hover:text-white'
               }`}
             >
-              🖥️ Logs
+              <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-3.5 h-3.5 shrink-0">
+                <path d="M3 5l3 3-3 3M8 11h5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+              <span>Logs</span>
             </button>
           </div>
         </div>
 
-        <span className="hidden sm:inline text-emerald-400 font-semibold tracking-wider text-[10px] uppercase flex items-center gap-1.5">
+        <span className="hidden sm:inline-flex items-center gap-1.5 text-emerald-400 font-medium text-xs">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          Diani HQ Online
+          Diani HQ online
         </span>
       </div>
 
@@ -153,11 +162,11 @@ export default function CodeTerminal() {
       {activeTab === 'architecture' && (
         <div className="flex-1 p-5 flex flex-col justify-between text-gray-200 space-y-4">
           <div>
-            <div className="flex items-center justify-between pb-3 border-b border-[#262626] mb-3">
-              <span className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-widest font-bold">
-                Select Your Industry Focus
+            <div className="flex items-center justify-between pb-3 border-b border-white/10 mb-3">
+              <span className="text-xs text-[var(--accent-gold)] font-semibold">
+                Select your industry focus
               </span>
-              <span className="text-[10px] text-gray-400">Targeted Systems</span>
+              <span className="text-xs text-[var(--white-muted)]">Targeted systems</span>
             </div>
 
             {/* Sector Selector Chips */}
@@ -165,72 +174,81 @@ export default function CodeTerminal() {
               <button
                 type="button"
                 onClick={() => setSelectedSector('hospitality')}
-                className={`py-1.5 px-2 rounded-lg text-center transition-all text-[10px] font-bold ${
+                className={`inline-flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-lg text-center transition-colors text-xs font-semibold ${
                   selectedSector === 'hospitality'
-                    ? 'bg-[var(--accent-gold)] text-black'
-                    : 'bg-[#181818] text-gray-300 hover:bg-[#222]'
+                    ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]'
+                    : 'bg-[var(--glass-bg-start)] text-gray-300 hover:bg-white/10'
                 }`}
               >
-                🏨 Hospitality
+                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-3.5 h-3.5 shrink-0">
+                  <path d="M2.5 14V3.5a1 1 0 011-1h5a1 1 0 011 1V14M9.5 7h3a1 1 0 011 1v6M1.5 14h13M5 5.5h2M5 8h2M5 10.5h2" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                <span>Hospitality</span>
               </button>
               <button
                 type="button"
                 onClick={() => setSelectedSector('realestate')}
-                className={`py-1.5 px-2 rounded-lg text-center transition-all text-[10px] font-bold ${
+                className={`inline-flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-lg text-center transition-colors text-xs font-semibold ${
                   selectedSector === 'realestate'
-                    ? 'bg-[var(--accent-gold)] text-black'
-                    : 'bg-[#181818] text-gray-300 hover:bg-[#222]'
+                    ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]'
+                    : 'bg-[var(--glass-bg-start)] text-gray-300 hover:bg-white/10'
                 }`}
               >
-                🏡 Real Estate
+                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-3.5 h-3.5 shrink-0">
+                  <path d="M2 7.5L8 2.5l6 5M3.5 6.5V13.5h9V6.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                <span>Real estate</span>
               </button>
               <button
                 type="button"
                 onClick={() => setSelectedSector('sme')}
-                className={`py-1.5 px-2 rounded-lg text-center transition-all text-[10px] font-bold ${
+                className={`inline-flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-lg text-center transition-colors text-xs font-semibold ${
                   selectedSector === 'sme'
-                    ? 'bg-[var(--accent-gold)] text-black'
-                    : 'bg-[#181818] text-gray-300 hover:bg-[#222]'
+                    ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]'
+                    : 'bg-[var(--glass-bg-start)] text-gray-300 hover:bg-white/10'
                 }`}
               >
-                🚀 Growing SME
+                <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-3.5 h-3.5 shrink-0">
+                  <path d="M2.5 11.5L6.5 7.5l2.5 2.5 4.5-5M10.5 5h3v3" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                <span>Growing SME</span>
               </button>
             </div>
 
             {/* Sector Visual Pipeline */}
             {selectedSector === 'hospitality' && (
               <div className="space-y-3">
-                <div className="p-3 rounded-xl bg-[#141414] border border-[#262626] space-y-2">
-                  <div className="flex items-center justify-between text-[11px]">
+                <div className="p-3 rounded-xl bg-[var(--glass-bg-start)] border border-white/10 space-y-2">
+                  <div className="flex items-center justify-between text-xs">
                     <span className="text-white font-bold">Direct Booking &amp; OTA Freedom Engine</span>
-                    <span className="text-emerald-400 font-mono text-[10px]">+58% Direct Bookings</span>
+                    <span className="text-emerald-400 text-xs font-medium">+58% direct bookings</span>
                   </div>
-                  <div className="grid grid-cols-3 gap-2 text-[10px] text-gray-400 pt-1 border-t border-[#222]">
+                  <div className="grid grid-cols-3 gap-2 text-xs text-[var(--white-muted)] pt-2 border-t border-white/10">
                     <div>
-                      <span className="text-gray-500 block">STEP 01</span>
-                      <strong className="text-gray-200">Sub-1s Mobile Web</strong>
+                      <span className="text-[var(--white-muted)] block">Step 01</span>
+                      <strong className="text-gray-200">Sub-1s mobile web</strong>
                     </div>
                     <div>
-                      <span className="text-gray-500 block">STEP 02</span>
-                      <strong className="text-gray-200">WhatsApp Concierge</strong>
+                      <span className="text-[var(--white-muted)] block">Step 02</span>
+                      <strong className="text-gray-200">WhatsApp concierge</strong>
                     </div>
                     <div>
-                      <span className="text-gray-500 block">STEP 03</span>
-                      <strong className="text-gray-200">0% Commission Pay</strong>
+                      <span className="text-[var(--white-muted)] block">Step 03</span>
+                      <strong className="text-gray-200">0% commission pay</strong>
                     </div>
                   </div>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 text-[10px]">
-                  <div className="p-2.5 rounded-lg bg-[#141414] border border-[#222]">
-                    <span className="text-gray-500 block">OTA SAVINGS</span>
-                    <span className="text-[var(--accent-gold)] font-bold text-sm">Save 18–25%</span>
-                    <span className="text-gray-400 block text-[9px]">Eliminate middleman cut</span>
+                <div className="grid grid-cols-2 gap-2 text-xs">
+                  <div className="p-2.5 rounded-lg bg-[var(--glass-bg-start)] border border-white/10">
+                    <span className="text-[var(--white-muted)] block">OTA savings</span>
+                    <span className="text-[var(--accent-gold)] font-bold text-sm">Save 18% to 25%</span>
+                    <span className="text-[var(--white-muted)] block text-xs">Eliminate middleman cut</span>
                   </div>
-                  <div className="p-2.5 rounded-lg bg-[#141414] border border-[#222]">
-                    <span className="text-gray-500 block">SPEED BENCHMARK</span>
+                  <div className="p-2.5 rounded-lg bg-[var(--glass-bg-start)] border border-white/10">
+                    <span className="text-[var(--white-muted)] block">Speed benchmark</span>
                     <span className="text-emerald-400 font-bold text-sm">98/100 Core Web</span>
-                    <span className="text-gray-400 block text-[9px]">Sub-second edge caching</span>
+                    <span className="text-[var(--white-muted)] block text-xs">Sub-second edge caching</span>
                   </div>
                 </div>
               </div>
@@ -238,37 +256,37 @@ export default function CodeTerminal() {
 
             {selectedSector === 'realestate' && (
               <div className="space-y-3">
-                <div className="p-3 rounded-xl bg-[#141414] border border-[#262626] space-y-2">
-                  <div className="flex items-center justify-between text-[11px]">
+                <div className="p-3 rounded-xl bg-[var(--glass-bg-start)] border border-white/10 space-y-2">
+                  <div className="flex items-center justify-between text-xs">
                     <span className="text-white font-bold">High-Intent Buyer Pipeline &amp; CRM</span>
-                    <span className="text-emerald-400 font-mono text-[10px]">45-Sec Response</span>
+                    <span className="text-emerald-400 text-xs font-medium">45-sec response</span>
                   </div>
-                  <div className="grid grid-cols-3 gap-2 text-[10px] text-gray-400 pt-1 border-t border-[#222]">
+                  <div className="grid grid-cols-3 gap-2 text-xs text-[var(--white-muted)] pt-2 border-t border-white/10">
                     <div>
-                      <span className="text-gray-500 block">STEP 01</span>
+                      <span className="text-[var(--white-muted)] block">Step 01</span>
                       <strong className="text-gray-200">Meta/Google Ads</strong>
                     </div>
                     <div>
-                      <span className="text-gray-500 block">STEP 02</span>
-                      <strong className="text-gray-200">WhatsApp AI Nurture</strong>
+                      <span className="text-[var(--white-muted)] block">Step 02</span>
+                      <strong className="text-gray-200">WhatsApp AI nurture</strong>
                     </div>
                     <div>
-                      <span className="text-gray-500 block">STEP 03</span>
-                      <strong className="text-gray-200">Pre-Qualified Leads</strong>
+                      <span className="text-[var(--white-muted)] block">Step 03</span>
+                      <strong className="text-gray-200">Pre-qualified leads</strong>
                     </div>
                   </div>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 text-[10px]">
-                  <div className="p-2.5 rounded-lg bg-[#141414] border border-[#222]">
-                    <span className="text-gray-500 block">LEAD ACCELERATION</span>
-                    <span className="text-[var(--accent-gold)] font-bold text-sm">12x Faster</span>
-                    <span className="text-gray-400 block text-[9px]">Instant qualification</span>
+                <div className="grid grid-cols-2 gap-2 text-xs">
+                  <div className="p-2.5 rounded-lg bg-[var(--glass-bg-start)] border border-white/10">
+                    <span className="text-[var(--white-muted)] block">Lead acceleration</span>
+                    <span className="text-[var(--accent-gold)] font-bold text-sm">12x faster</span>
+                    <span className="text-[var(--white-muted)] block text-xs">Instant qualification</span>
                   </div>
-                  <div className="p-2.5 rounded-lg bg-[#141414] border border-[#222]">
-                    <span className="text-gray-500 block">ROAS FOCUS</span>
-                    <span className="text-blue-400 font-bold text-sm">Target 3.5x–5x</span>
-                    <span className="text-gray-400 block text-[9px]">Server-side CAPI tracking</span>
+                  <div className="p-2.5 rounded-lg bg-[var(--glass-bg-start)] border border-white/10">
+                    <span className="text-[var(--white-muted)] block">ROAS focus</span>
+                    <span className="text-blue-400 font-bold text-sm">Target 3.5x to 5x</span>
+                    <span className="text-[var(--white-muted)] block text-xs">Server-side CAPI tracking</span>
                   </div>
                 </div>
               </div>
@@ -276,37 +294,37 @@ export default function CodeTerminal() {
 
             {selectedSector === 'sme' && (
               <div className="space-y-3">
-                <div className="p-3 rounded-xl bg-[#141414] border border-[#262626] space-y-2">
-                  <div className="flex items-center justify-between text-[11px]">
+                <div className="p-3 rounded-xl bg-[var(--glass-bg-start)] border border-white/10 space-y-2">
+                  <div className="flex items-center justify-between text-xs">
                     <span className="text-white font-bold">Autonomous WhatsApp &amp; Workflow Suite</span>
-                    <span className="text-emerald-400 font-mono text-[10px]">15+ Hrs Saved/Wk</span>
+                    <span className="text-emerald-400 text-xs font-medium">15+ hrs saved/wk</span>
                   </div>
-                  <div className="grid grid-cols-3 gap-2 text-[10px] text-gray-400 pt-1 border-t border-[#222]">
+                  <div className="grid grid-cols-3 gap-2 text-xs text-[var(--white-muted)] pt-2 border-t border-white/10">
                     <div>
-                      <span className="text-gray-500 block">STEP 01</span>
-                      <strong className="text-gray-200">24/7 Lead Capture</strong>
+                      <span className="text-[var(--white-muted)] block">Step 01</span>
+                      <strong className="text-gray-200">24/7 lead capture</strong>
                     </div>
                     <div>
-                      <span className="text-gray-500 block">STEP 02</span>
-                      <strong className="text-gray-200">Automated Follow-up</strong>
+                      <span className="text-[var(--white-muted)] block">Step 02</span>
+                      <strong className="text-gray-200">Automated follow-up</strong>
                     </div>
                     <div>
-                      <span className="text-gray-500 block">STEP 03</span>
-                      <strong className="text-gray-200">Seamless M-Pesa</strong>
+                      <span className="text-[var(--white-muted)] block">Step 03</span>
+                      <strong className="text-gray-200">Direct M-Pesa</strong>
                     </div>
                   </div>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 text-[10px]">
-                  <div className="p-2.5 rounded-lg bg-[#141414] border border-[#222]">
-                    <span className="text-gray-500 block">LABOR RECLAIMED</span>
-                    <span className="text-[var(--accent-gold)] font-bold text-sm">60+ Hrs/Mo</span>
-                    <span className="text-gray-400 block text-[9px]">Zero manual chat typing</span>
+                <div className="grid grid-cols-2 gap-2 text-xs">
+                  <div className="p-2.5 rounded-lg bg-[var(--glass-bg-start)] border border-white/10">
+                    <span className="text-[var(--white-muted)] block">Labor reclaimed</span>
+                    <span className="text-[var(--accent-gold)] font-bold text-sm">60+ hrs/mo</span>
+                    <span className="text-[var(--white-muted)] block text-xs">Zero manual chat typing</span>
                   </div>
-                  <div className="p-2.5 rounded-lg bg-[#141414] border border-[#222]">
-                    <span className="text-gray-500 block">COMPLIANCE</span>
-                    <span className="text-emerald-400 font-bold text-sm">KDPA 2019</span>
-                    <span className="text-gray-400 block text-[9px]">Encrypted data handling</span>
+                  <div className="p-2.5 rounded-lg bg-[var(--glass-bg-start)] border border-white/10">
+                    <span className="text-[var(--white-muted)] block">Compliance</span>
+                    <span className="text-emerald-400 font-bold text-sm font-mono">KDPA 2019</span>
+                    <span className="text-[var(--white-muted)] block text-xs">Encrypted data handling</span>
                   </div>
                 </div>
               </div>
@@ -315,9 +333,12 @@ export default function CodeTerminal() {
 
           <Link
             href="/contact"
-            className="w-full btn-primary text-center py-2.5 text-[11px] font-mono font-bold uppercase tracking-wider block"
+            className="w-full btn-primary py-2.5 text-sm font-semibold inline-flex items-center justify-center gap-2"
           >
-            Audit Your Business Architecture →
+            <span>Audit your business architecture</span>
+            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-4 h-4 shrink-0">
+              <path d="M3 8h10m-4-4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
           </Link>
         </div>
       )}
@@ -327,35 +348,35 @@ export default function CodeTerminal() {
         <div className="flex-1 p-5 flex flex-col justify-between text-gray-200 space-y-4">
           <div className="space-y-3">
             {/* Top toggles: Calculator Mode & Currency */}
-            <div className="flex items-center justify-between pb-2 border-b border-[#262626]">
-              <div className="flex items-center gap-1 bg-[#181818] p-0.5 rounded-lg">
+            <div className="flex items-center justify-between pb-2 border-b border-white/10">
+              <div className="flex items-center gap-1 bg-[var(--glass-bg-start)] p-0.5 rounded-lg">
                 <button
                   type="button"
                   onClick={() => setCalcMode('ota')}
-                  className={`px-2 py-0.5 rounded text-[10px] font-bold ${
-                    calcMode === 'ota' ? 'bg-[var(--accent-gold)] text-black' : 'text-gray-400'
+                  className={`px-2 py-0.5 rounded text-xs font-semibold transition-colors ${
+                    calcMode === 'ota' ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]' : 'text-[var(--white-muted)]'
                   }`}
                 >
-                  OTA Leak (Hotels)
+                  OTA leak (hotels)
                 </button>
                 <button
                   type="button"
                   onClick={() => setCalcMode('admin')}
-                  className={`px-2 py-0.5 rounded text-[10px] font-bold ${
-                    calcMode === 'admin' ? 'bg-[var(--accent-gold)] text-black' : 'text-gray-400'
+                  className={`px-2 py-0.5 rounded text-xs font-semibold transition-colors ${
+                    calcMode === 'admin' ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]' : 'text-[var(--white-muted)]'
                   }`}
                 >
-                  Admin Time (SMEs)
+                  Admin time (SMEs)
                 </button>
               </div>
 
               {/* Currency Selector */}
-              <div className="flex items-center gap-1 bg-[#181818] p-0.5 rounded-lg border border-[#2c2c2c]">
+              <div className="flex items-center gap-1 bg-[var(--glass-bg-start)] p-0.5 rounded-lg border border-white/10">
                 <button
                   type="button"
                   onClick={() => setCurrency('KES')}
-                  className={`px-2 py-0.5 rounded text-[10px] font-bold font-mono ${
-                    currency === 'KES' ? 'bg-[var(--accent-gold)] text-black' : 'text-gray-400'
+                  className={`px-2 py-0.5 rounded text-xs font-semibold transition-colors ${
+                    currency === 'KES' ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]' : 'text-[var(--white-muted)]'
                   }`}
                 >
                   KES
@@ -363,8 +384,8 @@ export default function CodeTerminal() {
                 <button
                   type="button"
                   onClick={() => setCurrency('USD')}
-                  className={`px-2 py-0.5 rounded text-[10px] font-bold font-mono ${
-                    currency === 'USD' ? 'bg-[var(--accent-gold)] text-black' : 'text-gray-400'
+                  className={`px-2 py-0.5 rounded text-xs font-semibold transition-colors ${
+                    currency === 'USD' ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]' : 'text-[var(--white-muted)]'
                   }`}
                 >
                   USD ($)
@@ -374,11 +395,11 @@ export default function CodeTerminal() {
 
             {/* Mode A: OTA Commission Calculator */}
             {calcMode === 'ota' && (
-              <div className="space-y-3 text-[11px]">
+              <div className="space-y-3 text-xs">
                 <div>
-                  <div className="flex justify-between text-gray-400 mb-1">
-                    <span>Monthly Guest Bookings:</span>
-                    <strong className="text-[var(--accent-gold)]">{monthlyBookings} stays</strong>
+                  <div className="flex justify-between text-[var(--white-muted)] mb-1">
+                    <span>Monthly guest bookings:</span>
+                    <strong className="text-[var(--accent-gold)]"><span className="font-mono">{monthlyBookings}</span> stays</strong>
                   </div>
                   <input
                     type="range"
@@ -391,9 +412,9 @@ export default function CodeTerminal() {
                 </div>
 
                 <div>
-                  <div className="flex justify-between text-gray-400 mb-1">
-                    <span>Avg Nightly Rate ({currency}):</span>
-                    <strong className="text-[var(--accent-gold)]">
+                  <div className="flex justify-between text-[var(--white-muted)] mb-1">
+                    <span>Avg nightly rate ({currency}):</span>
+                    <strong className="text-[var(--accent-gold)] font-mono">
                       {currency === 'KES' ? `KES ${avgNightRateKES.toLocaleString()}` : `$${avgNightRateUSD}`}
                     </strong>
                   </div>
@@ -412,9 +433,9 @@ export default function CodeTerminal() {
                 </div>
 
                 <div>
-                  <div className="flex justify-between text-gray-400 mb-1">
-                    <span>Current OTA Commission Fee:</span>
-                    <strong className="text-red-400">{otaCommissionPct}%</strong>
+                  <div className="flex justify-between text-[var(--white-muted)] mb-1">
+                    <span>Current OTA commission fee:</span>
+                    <strong className="text-red-400 font-mono">{otaCommissionPct}%</strong>
                   </div>
                   <input
                     type="range"
@@ -427,16 +448,16 @@ export default function CodeTerminal() {
                 </div>
 
                 {/* Outcome Box */}
-                <div className="p-3 rounded-xl border border-[var(--border-accent)]/40 bg-[#141414] grid grid-cols-2 gap-3 items-center">
+                <div className="p-3 rounded-xl border border-[var(--glass-border)] bg-[var(--glass-bg-start)] grid grid-cols-2 gap-3 items-center">
                   <div>
-                    <span className="text-[9px] text-red-400 uppercase tracking-wider block">Current Annual OTA Bleed</span>
-                    <span className="text-base md:text-lg font-black text-red-400">
+                    <span className="text-xs text-red-400 block">Current annual OTA bleed</span>
+                    <span className="text-base md:text-lg font-black font-mono text-red-400">
                       {currency === 'KES' ? `KES ${(annualOtaLeak / 1000000).toFixed(2)}M` : `$${annualOtaLeak.toLocaleString()}`}
                     </span>
                   </div>
                   <div className="text-right">
-                    <span className="text-[9px] text-emerald-400 uppercase tracking-wider block">Recoverable Margin</span>
-                    <span className="text-base md:text-lg font-black text-emerald-400">
+                    <span className="text-xs text-emerald-400 block">Recoverable margin</span>
+                    <span className="text-base md:text-lg font-black font-mono text-emerald-400">
                       +{currency === 'KES' ? `KES ${(directBookingRecovery / 1000000).toFixed(2)}M` : `$${directBookingRecovery.toLocaleString()}`}
                     </span>
                   </div>
@@ -446,11 +467,11 @@ export default function CodeTerminal() {
 
             {/* Mode B: SME Admin Hours Calculator */}
             {calcMode === 'admin' && (
-              <div className="space-y-3 text-[11px]">
+              <div className="space-y-3 text-xs">
                 <div>
-                  <div className="flex justify-between text-gray-400 mb-1">
-                    <span>Staff / Team Members Handling Admin:</span>
-                    <strong className="text-[var(--accent-gold)]">{teamSize} people</strong>
+                  <div className="flex justify-between text-[var(--white-muted)] mb-1">
+                    <span>Staff / team members handling admin:</span>
+                    <strong className="text-[var(--accent-gold)]"><span className="font-mono">{teamSize}</span> people</strong>
                   </div>
                   <input
                     type="range"
@@ -463,9 +484,9 @@ export default function CodeTerminal() {
                 </div>
 
                 <div>
-                  <div className="flex justify-between text-gray-400 mb-1">
-                    <span>Manual WhatsApp/Admin Hours per Person/Week:</span>
-                    <strong className="text-[var(--accent-gold)]">{manualHoursPerWeek} hrs/wk</strong>
+                  <div className="flex justify-between text-[var(--white-muted)] mb-1">
+                    <span>Manual WhatsApp/admin hours per person/week:</span>
+                    <strong className="text-[var(--accent-gold)]"><span className="font-mono">{manualHoursPerWeek}</span> hrs/wk</strong>
                   </div>
                   <input
                     type="range"
@@ -478,16 +499,16 @@ export default function CodeTerminal() {
                 </div>
 
                 {/* Outcome Box */}
-                <div className="p-3 rounded-xl border border-[var(--border-accent)]/40 bg-[#141414] grid grid-cols-2 gap-3 items-center">
+                <div className="p-3 rounded-xl border border-[var(--glass-border)] bg-[var(--glass-bg-start)] grid grid-cols-2 gap-3 items-center">
                   <div>
-                    <span className="text-[9px] text-gray-400 uppercase tracking-wider block">Hours Automated / Year</span>
-                    <span className="text-base md:text-lg font-black text-white">
+                    <span className="text-xs text-[var(--white-muted)] block">Hours automated / year</span>
+                    <span className="text-base md:text-lg font-black font-mono text-white">
                       {(weeklyHoursSaved * 52).toLocaleString()} hrs
                     </span>
                   </div>
                   <div className="text-right">
-                    <span className="text-[9px] text-[var(--accent-gold)] uppercase tracking-wider block">Value of Reclaimed Time</span>
-                    <span className="text-base md:text-lg font-black text-[var(--accent-gold)]">
+                    <span className="text-xs text-[var(--accent-gold)] block">Value of reclaimed time</span>
+                    <span className="text-base md:text-lg font-black font-mono text-[var(--accent-gold)]">
                       {currency === 'KES' ? `KES ${(annualAdminSavings / 1000).toFixed(0)}k` : `$${annualAdminSavings.toLocaleString()}`}
                     </span>
                   </div>
@@ -498,9 +519,12 @@ export default function CodeTerminal() {
 
           <Link
             href="/contact"
-            className="w-full btn-primary text-center py-2.5 text-[11px] font-mono font-bold uppercase tracking-wider block"
+            className="w-full btn-primary py-2.5 text-sm font-semibold inline-flex items-center justify-center gap-2"
           >
-            Reclaim This Revenue →
+            <span>Reclaim this revenue</span>
+            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-4 h-4 shrink-0">
+              <path d="M3 8h10m-4-4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
           </Link>
         </div>
       )}
@@ -508,7 +532,7 @@ export default function CodeTerminal() {
       {/* ── TAB 3: LIVE TERMINAL LOGS ── */}
       {activeTab === 'terminal' && (
         <>
-          <div ref={containerRef} className="flex-1 p-4 overflow-y-auto space-y-1.5 select-none h-60 md:h-72 scrollbar-thin text-green-500/80">
+          <div ref={containerRef} className="flex-1 p-4 overflow-y-auto space-y-1.5 select-none h-60 md:h-72 scrollbar-thin font-mono text-xs text-green-500/80">
             {logs.map((log, index) => {
               let lineClass = 'text-green-500/70';
               if (log.includes('[OK]') || log.includes('[SUCCESS]')) {
@@ -527,22 +551,22 @@ export default function CodeTerminal() {
             })}
           </div>
 
-          <div className="bg-[#141414] border-t border-[#262626] p-3 grid grid-cols-3 gap-3 text-center text-[10px]">
+          <div className="bg-[var(--glass-bg-start)] border-t border-white/10 p-3 grid grid-cols-3 gap-3 text-center text-xs">
             <div>
-              <span className="text-gray-500 uppercase tracking-widest block text-[9px]">THROUGHPUT</span>
+              <span className="text-[var(--white-muted)] block text-xs">Throughput</span>
               <span className="text-[var(--accent-gold)] font-bold text-xs">
-                {throughput.toLocaleString()} <span className="text-[9px] text-gray-500">ev/m</span>
+                <span className="font-mono">{throughput.toLocaleString()}</span> <span className="text-xs text-[var(--white-muted)]">ev/m</span>
               </span>
             </div>
-            <div className="border-x border-[#262626] px-1">
-              <span className="text-gray-500 uppercase tracking-widest block text-[9px]">EDGE LATENCY</span>
+            <div className="border-x border-white/10 px-1">
+              <span className="text-[var(--white-muted)] block text-xs">Edge latency</span>
               <span className="text-white font-bold text-xs">
-                {latency} <span className="text-[9px] text-gray-500">ms</span>
+                <span className="font-mono">{latency}</span> <span className="text-xs text-[var(--white-muted)]">ms</span>
               </span>
             </div>
             <div>
-              <span className="text-gray-500 uppercase tracking-widest block text-[9px]">SECURITY</span>
-              <span className="text-emerald-400 font-bold text-xs">
+              <span className="text-[var(--white-muted)] block text-xs">Security</span>
+              <span className="text-emerald-400 font-mono font-bold text-xs">
                 KDPA 2019
               </span>
             </div>

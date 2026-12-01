@@ -168,15 +168,10 @@ export default function ServicePage({ params }: Props) {
           SECTION 1: HERO — Full-width editorial impact
       ═══════════════════════════════════════════════════════ */}
       <section className="relative overflow-hidden py-20 lg:py-28 px-6 lg:px-10">
-        {/* Ambient glow effects */}
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[var(--accent-gold)]/5 rounded-full filter blur-3xl -translate-y-1/3 translate-x-1/4 pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-[var(--accent-gold)]/3 rounded-full filter blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none" />
-
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
-          
           {/* Left Column — Copy */}
           <div className="flex flex-col items-start text-left">
-            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[12px] font-mono text-[var(--text-muted)] mb-6">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-6">
               <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
               <span>/</span>
               <Link href="/services" className="hover:text-[var(--accent-gold)] transition-colors">Services</Link>
@@ -186,24 +181,22 @@ export default function ServicePage({ params }: Props) {
 
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-[11px] font-mono text-[var(--accent-gold)] hover:underline mb-6 uppercase tracking-widest font-bold text-decoration-none"
+              className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold)] hover:underline mb-6 font-semibold"
             >
-              ← Back to All Services
+              <svg aria-hidden="true" className="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+              </svg>
+              <span>Back to all services</span>
             </Link>
 
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--bg-surface)]/50 text-[var(--accent-gold)] text-[11px] font-mono tracking-widest uppercase mb-6">
-              <span className="w-2 h-2 rounded-full bg-[var(--accent-gold)] animate-pulse" />
-              {service.title}
-            </div>
-            
             <h1 className="text-h1 font-black leading-tight tracking-tight text-[var(--text-core)] mb-6">
               {service.titleH1}
             </h1>
-            
+
             <p className="text-body-lg text-[var(--text-muted)] mb-10 leading-relaxed font-light max-w-xl">
               {service.description}
             </p>
-            
+
             <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
               <Link
                 href={service.slug === 'smart-web-app-ecosystems' ? '/contact?service=website' : '/contact'}
@@ -224,7 +217,6 @@ export default function ServicePage({ params }: Props) {
           <div className="w-full max-w-md mx-auto aspect-square">
             <NodeSchema slug={service.slug} />
           </div>
-          
         </div>
       </section>
 
@@ -239,7 +231,7 @@ export default function ServicePage({ params }: Props) {
               <div className="flex-1">
                 <div className="flex items-center gap-2 mb-2">
                   <span className="w-2 h-2 rounded-full bg-[var(--accent-gold)]" />
-                  <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold">
+                  <span className="text-xs text-[var(--accent-gold)] font-semibold">
                     Entity Specification &amp; AI Citation Summary
                   </span>
                 </div>
@@ -247,12 +239,12 @@ export default function ServicePage({ params }: Props) {
                   {service.geoSummary}
                 </p>
               </div>
-              
+
               <div className="flex flex-wrap lg:flex-nowrap items-center gap-3 shrink-0">
-                <div className="px-3 py-1.5 rounded-md bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-[11px] font-mono text-[var(--text-muted)]">
+                <div className="px-3 py-1.5 rounded-md bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                   Provider: <strong className="text-[var(--text-core)]">Goldfish Marketing</strong>
                 </div>
-                <div className="px-3 py-1.5 rounded-md bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-[11px] font-mono text-[var(--text-muted)]">
+                <div className="px-3 py-1.5 rounded-md bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                   Base: <strong className="text-[var(--text-core)]">Diani, Kwale County</strong>
                 </div>
               </div>
@@ -268,27 +260,15 @@ export default function ServicePage({ params }: Props) {
       {service.hookTitle && service.hookText && (
         <section className="relative px-6 lg:px-10 py-16 lg:py-20 bg-[var(--bg-surface)] border-y border-[var(--border-subtle)]">
           <div className="max-w-5xl mx-auto relative">
-            {/* Glassmorphism hook card */}
-            <div
-              className="relative rounded-2xl overflow-hidden"
-              style={{
-                background: 'linear-gradient(135deg, rgba(var(--accent-gold-rgb), 0.06), rgba(var(--accent-gold-rgb), 0.02))',
-                border: '1px solid rgba(var(--accent-gold-rgb), 0.15)',
-                backdropFilter: 'blur(16px)',
-              }}
-            >
+            <div className="relative rounded-2xl overflow-hidden bg-[var(--accent-tint-subtle)] border border-[var(--border-accent)]">
               {/* Left accent bar */}
-              <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-[var(--accent-gold)] via-[var(--accent-gold-dark)] to-transparent rounded-l-2xl" />
+              <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-[var(--accent-gold)] rounded-l-2xl" />
 
               <div className="p-8 lg:p-12 pl-10 lg:pl-16">
-                {/* Eyebrow with warning icon */}
-                <div className="flex items-center gap-3 mb-5">
-                  <div className="w-10 h-10 rounded-xl bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/20 flex items-center justify-center">
-                    <svg className="w-5 h-5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
-                    </svg>
-                  </div>
-                  <span className="text-eyebrow text-[var(--accent-gold)]">The Hook</span>
+                <div className="w-10 h-10 rounded-xl bg-[var(--accent-tint-soft)] border border-[var(--border-accent)] flex items-center justify-center mb-5">
+                  <svg aria-hidden="true" className="w-5 h-5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                  </svg>
                 </div>
 
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-6">
@@ -312,7 +292,6 @@ export default function ServicePage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             {/* Section header */}
             <div className="text-center max-w-xl mx-auto mb-16">
-              <span className="text-eyebrow mb-3 block">Who This Is For</span>
               <h2 className="text-h2 font-black tracking-tight">
                 Is This You?
               </h2>
@@ -320,43 +299,30 @@ export default function ServicePage({ params }: Props) {
 
             {/* Cards grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {service.whoIsThisFor.map((profile, idx) => {
-                // Color accent per card for visual variety
-                const accents = [
-                  { border: 'var(--accent-gold)', bg: 'rgba(var(--accent-gold-rgb), 0.06)', icon: '🏢' },
-                  { border: '#EF4444',             bg: 'rgba(239, 68, 68, 0.06)',             icon: '📉' },
-                  { border: '#8B5CF6',             bg: 'rgba(139, 92, 246, 0.06)',            icon: '🚀' },
-                ];
-                const accent = accents[idx % accents.length];
-
-                return (
-                  <div
-                    key={idx}
-                    className="group relative rounded-2xl p-8 transition-all duration-500 hover:-translate-y-2"
-                    style={{
-                      background: accent.bg,
-                      border: `1px solid ${accent.border}20`,
-                    }}
-                  >
+              {service.whoIsThisFor.map((profile, idx) => (
+                <div
+                  key={idx}
+                  className="group relative rounded-2xl p-8 bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-accent)] transition-colors duration-300 flex flex-col justify-between"
+                >
+                  <div>
                     {/* Top accent line */}
-                    <div
-                      className="absolute top-0 left-8 right-8 h-0.5 rounded-full transition-all duration-500 group-hover:left-4 group-hover:right-4"
-                      style={{ background: accent.border }}
-                    />
+                    <div className="w-12 h-0.5 rounded-full bg-[var(--accent-gold)] mb-6 transition-transform duration-300 origin-left group-hover:scale-x-125" />
 
                     {/* Icon */}
-                    <div className="text-3xl mb-5 mt-2">{accent.icon}</div>
-
-                    {/* Number badge */}
-                    <div
-                      className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[10px] font-mono tracking-widest uppercase mb-4 font-bold"
-                      style={{
-                        color: accent.border,
-                        border: `1px solid ${accent.border}30`,
-                        background: `${accent.border}10`,
-                      }}
-                    >
-                      Profile 0{idx + 1}
+                    <div className="w-11 h-11 rounded-xl bg-[var(--accent-tint-subtle)] border border-[var(--border-subtle)] flex items-center justify-center mb-5 text-[var(--accent-gold)]">
+                      {idx % 3 === 0 ? (
+                        <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1" />
+                        </svg>
+                      ) : idx % 3 === 1 ? (
+                        <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M13 17h8m0 0V9m0 8l-8-8-4 4-6-6" />
+                        </svg>
+                      ) : (
+                        <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                      )}
                     </div>
 
                     <h3 className="text-h3 font-bold tracking-tight text-[var(--text-core)] mb-4">
@@ -365,27 +331,22 @@ export default function ServicePage({ params }: Props) {
                     <p className="text-caption leading-relaxed">
                       {profile.description}
                     </p>
-
-                    {/* Bottom CTA button */}
-                    <div className="mt-8 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                      <Link
-                        href="/contact"
-                        className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full text-xs font-mono font-bold uppercase tracking-widest transition-all duration-300 hover:brightness-110"
-                        style={{
-                          color: accent.border,
-                          border: `1.5px solid ${accent.border}`,
-                          background: `${accent.border}12`,
-                        }}
-                      >
-                        Get Started
-                        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                        </svg>
-                      </Link>
-                    </div>
                   </div>
-                );
-              })}
+
+                  {/* Bottom CTA button */}
+                  <div className="mt-8 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <Link
+                      href="/contact"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold text-[var(--accent-gold-ink)] border border-[var(--border-accent)] bg-[var(--accent-tint-subtle)] hover:bg-[var(--accent-gold)] hover:text-[var(--ink-on-gold)] transition-colors duration-200"
+                    >
+                      <span>Get Started</span>
+                      <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                      </svg>
+                    </Link>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
@@ -396,71 +357,60 @@ export default function ServicePage({ params }: Props) {
           (Only renders for services with technicalSuperiority)
       ═══════════════════════════════════════════════════════ */}
       {service.technicalSuperiority && (
-        <section className="px-6 lg:px-10 py-16 lg:py-24 bg-[#0E0E0E] text-white relative overflow-hidden">
-          {/* Grid pattern overlay */}
-          <div className="absolute inset-0 opacity-5 pointer-events-none"
-            style={{
-              backgroundImage: 'linear-gradient(rgba(212,175,55,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(212,175,55,0.3) 1px, transparent 1px)',
-              backgroundSize: '60px 60px',
-            }}
-          />
-
+        <section className="px-6 lg:px-10 py-16 lg:py-24 bg-[var(--surface-code)] text-white relative overflow-hidden">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
             {/* Left — Copy */}
             <div>
-              <span className="text-eyebrow mb-4 block text-[var(--accent-gold)]">The Bridge</span>
               <h2 className="text-h2 font-black tracking-tight text-white mb-6">
                 Technical Superiority
               </h2>
-              <p className="text-body-lg text-gray-400 leading-relaxed font-light mb-8">
+              <p className="text-body-lg text-[var(--white-muted)] leading-relaxed font-light mb-8">
                 {service.technicalSuperiority}
               </p>
 
               {/* Core Features */}
               <div className="flex flex-col gap-4">
                 <div className="flex items-start gap-3">
-                  <div className="mt-1 w-6 h-6 rounded-md bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 flex items-center justify-center flex-shrink-0">
-                    <svg className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <div className="mt-1 w-6 h-6 rounded-md bg-[var(--accent-tint-soft)] border border-[var(--border-accent)] flex items-center justify-center flex-shrink-0">
+                    <svg aria-hidden="true" className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <span className="text-sm text-gray-300 font-medium">Custom-Engineered Stack: No bloated page builders or templates.</span>
+                  <span className="text-sm text-[var(--white-muted)] font-medium">Custom-Engineered Stack: No bloated page builders or templates.</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <div className="mt-1 w-6 h-6 rounded-md bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 flex items-center justify-center flex-shrink-0">
-                    <svg className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <div className="mt-1 w-6 h-6 rounded-md bg-[var(--accent-tint-soft)] border border-[var(--border-accent)] flex items-center justify-center flex-shrink-0">
+                    <svg aria-hidden="true" className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <span className="text-sm text-gray-300 font-medium">Core Web Vitals: Prioritizing site speed, crawlability, and ranking power.</span>
+                  <span className="text-sm text-[var(--white-muted)] font-medium">Core Web Vitals: Prioritizing site speed, crawlability, and ranking power.</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <div className="mt-1 w-6 h-6 rounded-md bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 flex items-center justify-center flex-shrink-0">
-                    <svg className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <div className="mt-1 w-6 h-6 rounded-md bg-[var(--accent-tint-soft)] border border-[var(--border-accent)] flex items-center justify-center flex-shrink-0">
+                    <svg aria-hidden="true" className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <span className="text-sm text-gray-300 font-medium">Conversion-Psychology UX: Dynamic layouts designed to capture and convert.</span>
+                  <span className="text-sm text-[var(--white-muted)] font-medium">Conversion-Psychology UX: Dynamic layouts designed to capture and convert.</span>
                 </div>
               </div>
             </div>
 
             {/* Right — Tech stack visual */}
             <div className="relative">
-              <div className="rounded-2xl border border-gray-800 bg-[#121212] p-8 lg:p-10">
-                <span className="text-[10px] font-mono uppercase tracking-widest text-gray-600 mb-6 block">Technology Stack</span>
+              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-night)] p-8 lg:p-10">
+                <span className="text-xs font-medium text-[var(--white-muted)] mb-6 block">Technology Stack</span>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                   {service.techStack.map((tech, idx) => (
                     <div
                       key={idx}
-                      className="py-4 px-5 bg-[#0E0E0E] border border-gray-800 rounded-xl font-mono font-extrabold text-xs text-gray-300 hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all duration-300 flex items-center justify-center uppercase tracking-wider group cursor-default"
+                      className="py-4 px-5 bg-[var(--surface-code)] border border-[var(--border-subtle)] rounded-xl font-bold text-xs text-[var(--white-muted)] hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-colors duration-300 flex items-center justify-center group cursor-default"
                     >
-                      <span className="group-hover:scale-110 transition-transform duration-300">{tech}</span>
+                      <span className="group-hover:scale-105 transition-transform duration-300">{tech}</span>
                     </div>
                   ))}
                 </div>
-                {/* Glow effect */}
-                <div className="absolute -bottom-8 -right-8 w-48 h-48 bg-[var(--accent-gold)]/5 rounded-full blur-3xl pointer-events-none" />
               </div>
             </div>
           </div>
@@ -476,7 +426,6 @@ export default function ServicePage({ params }: Props) {
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left side: Heading */}
             <div className="lg:col-span-5 flex flex-col items-start">
-              <span className="text-eyebrow mb-3 block text-[var(--accent-gold)]">The Proof</span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 {service.proofSection.title}
               </h2>
@@ -490,21 +439,17 @@ export default function ServicePage({ params }: Props) {
               {service.proofSection.points.map((point, pIdx) => (
                 <div
                   key={pIdx}
-                  className="relative rounded-2xl overflow-hidden p-6 lg:p-8"
-                  style={{
-                    background: 'linear-gradient(135deg, rgba(var(--accent-gold-rgb), 0.05), rgba(var(--accent-gold-rgb), 0.01))',
-                    border: '1px solid rgba(var(--accent-gold-rgb), 0.12)',
-                  }}
+                  className="relative rounded-2xl overflow-hidden p-6 lg:p-8 bg-[var(--accent-tint-subtle)] border border-[var(--border-subtle)]"
                 >
                   <div className="flex flex-col sm:flex-row sm:items-start gap-4">
                     {/* Stat/Indicator Icon */}
-                    <div className="w-12 h-12 rounded-xl bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/20 flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 rounded-xl bg-[var(--accent-tint-soft)] border border-[var(--border-accent)] flex items-center justify-center flex-shrink-0">
                       {pIdx === 0 ? (
-                        <svg className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <svg aria-hidden="true" className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
                         </svg>
                       ) : (
-                        <svg className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <svg aria-hidden="true" className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                         </svg>
                       )}
@@ -532,7 +477,6 @@ export default function ServicePage({ params }: Props) {
       <section className="section-padding bg-[var(--bg-surface)] border-y border-[var(--border-subtle)] px-6">
         <div className="max-w-7xl mx-auto flex flex-col gap-24">
           <div className="text-center max-w-xl mx-auto">
-            <span className="text-eyebrow mb-3 block">WHAT WE DELIVER</span>
             <h2 className="text-h2 font-black tracking-tight">Technical Deep-Dive</h2>
             <p className="text-caption text-[var(--text-muted)] mt-4">We don&apos;t deal in fluff. We deal in measurable impact.</p>
           </div>
@@ -548,7 +492,7 @@ export default function ServicePage({ params }: Props) {
               >
                 {/* Text Side */}
                 <div className="flex-1 flex flex-col items-start">
-                  <div className="text-4xl font-black font-mono text-[var(--accent-gold)]/20 mb-4">
+                  <div className="text-4xl font-black font-mono tabular-nums text-[var(--accent-gold)]/20 mb-4">
                     {`0${idx + 1}`}
                   </div>
                   <h3 className="text-h2 font-bold tracking-tight text-[var(--text-core)] mb-6">
@@ -558,7 +502,7 @@ export default function ServicePage({ params }: Props) {
                     {row.deepDive}
                   </p>
                   <p className="text-caption font-bold text-[var(--text-core)] border-l-2 border-[var(--accent-gold)] pl-4">
-                    <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--accent-gold)] block mb-1">Bottom-Line Impact:</span>
+                    <span className="text-xs font-semibold text-[var(--accent-gold)] block mb-1">Bottom-Line Impact:</span>
                     {row.impact}
                   </p>
                 </div>
@@ -580,7 +524,7 @@ export default function ServicePage({ params }: Props) {
         <section className="section-padding px-6">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-h2 font-black tracking-tight mb-4">
-              Seamless Infrastructure Integration
+              Direct Infrastructure Integration
             </h2>
             <p className="text-caption text-[var(--text-muted)] mb-12 max-w-lg mx-auto">
               Our automation systems interface directly with your existing core data networks, developer clouds, and database architectures.
@@ -590,7 +534,7 @@ export default function ServicePage({ params }: Props) {
               {service.techStack.map((tech, idx) => (
                 <div
                   key={idx}
-                  className="py-4 px-6 bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-lg font-mono font-extrabold text-xs text-[var(--text-core)] hover:border-[var(--accent-gold)] transition-colors duration-200 shadow-sm flex items-center justify-center uppercase tracking-wider"
+                  className="py-4 px-6 bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-lg font-bold text-xs text-[var(--text-core)] hover:border-[var(--accent-gold)] transition-colors duration-200 shadow-sm flex items-center justify-center"
                 >
                   {tech}
                 </div>
@@ -608,15 +552,18 @@ export default function ServicePage({ params }: Props) {
           </p>
           <div className="flex flex-wrap items-center gap-6">
             <Link href="/portfolio" className="btn-outline">
-              Explore client work →
+              Explore client work
             </Link>
             {service.slug === 'smart-web-app-ecosystems' && (
               <div className="flex flex-col gap-1.5">
-                <Link href="/contact?service=smart-web-app-ecosystems" className="text-xs font-mono text-[var(--accent-gold)] hover:underline flex items-center gap-1">
-                  <span>⚡ Request a custom web platform &amp; booking architecture diagnostic →</span>
+                <Link href="/contact?service=smart-web-app-ecosystems" className="text-xs font-medium text-[var(--accent-gold)] hover:underline flex items-center gap-1.5">
+                  <svg aria-hidden="true" className="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                  <span>Request a custom web platform &amp; booking architecture diagnostic</span>
                 </Link>
-                <Link href="/diani" className="text-xs font-mono text-[var(--text-muted)] hover:underline">
-                  Working with us in Diani, Ukunda and Kwale → /diani
+                <Link href="/diani" className="text-xs text-[var(--text-muted)] hover:underline">
+                  Working with us in Diani, Ukunda and Kwale
                 </Link>
               </div>
             )}
@@ -631,9 +578,6 @@ export default function ServicePage({ params }: Props) {
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-10 gap-16">
           {/* Title column */}
           <div className="lg:col-span-4 flex flex-col items-start">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--border-accent)] bg-[var(--accent-gold)]/10 text-[var(--accent-gold)] text-[10px] font-mono tracking-widest uppercase mb-4 font-bold">
-              <span>RADICAL CLARITY &amp; DILIGENCE</span>
-            </div>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
               Straight Answers to the 5 Hard Buying Questions
             </h2>
@@ -641,17 +585,23 @@ export default function ServicePage({ params }: Props) {
               We don&apos;t hide behind agency jargon or evasive answers. Every serious business operator has legitimate questions about capital returns, delivery timelines, past agency risks, and technical sovereignty. Here is the unvarnished commercial reality before our first conversation.
             </p>
 
-            <div className="mt-8 p-5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/40 w-full flex flex-col gap-3 text-xs font-mono text-[var(--text-muted)]">
+            <div className="mt-8 p-5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/40 w-full flex flex-col gap-3 text-xs text-[var(--text-muted)]">
               <div className="flex items-center gap-2 text-[var(--text-core)] font-bold">
-                <span className="text-[var(--accent-gold)] font-bold">✓</span>
+                <svg aria-hidden="true" className="w-4 h-4 text-[var(--accent-gold)] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
                 <span>100% Client Code &amp; Data Sovereignty</span>
               </div>
               <div className="flex items-center gap-2 text-[var(--text-core)] font-bold">
-                <span className="text-[var(--accent-gold)] font-bold">✓</span>
+                <svg aria-hidden="true" className="w-4 h-4 text-[var(--accent-gold)] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
                 <span>Fixed 14-Day Delivery Sprints</span>
               </div>
               <div className="flex items-center gap-2 text-[var(--text-core)] font-bold">
-                <span className="text-[var(--accent-gold)] font-bold">✓</span>
+                <svg aria-hidden="true" className="w-4 h-4 text-[var(--accent-gold)] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
                 <span>SLA-Backed Commercial Deliverables</span>
               </div>
             </div>

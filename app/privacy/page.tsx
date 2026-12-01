@@ -17,11 +17,21 @@ export default function PrivacyPolicyPage() {
   return (
     <main className="w-full flex flex-col relative py-20 px-6 lg:px-10 max-w-5xl mx-auto">
       <div className="mb-12">
-        <Link href="/" className="text-xs font-mono text-[var(--accent-gold)] uppercase tracking-widest hover:underline mb-4 inline-block">
-          ← Back to Home
+        <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent-gold)] hover:underline mb-4">
+          <svg
+            className="w-3.5 h-3.5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            strokeWidth={2}
+            aria-hidden="true"
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+          </svg>
+          <span>Back to Home</span>
         </Link>
         <h1 className="text-h1 font-black mb-4">Privacy Policy</h1>
-        <p className="text-sm font-mono text-[var(--text-muted)]">
+        <p className="text-sm text-[var(--text-muted)]">
           Last Updated: August 11, 2026 | Compliant with Kenyan Data Protection Act (KDPA 2019), GDPR &amp; CCPA
         </p>
       </div>
@@ -73,10 +83,10 @@ export default function PrivacyPolicyPage() {
           <p>
             For privacy inquiries, data access requests, or regulatory questions, contact us directly at:
           </p>
-          <div className="mt-4 p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] font-mono text-sm">
+          <div className="mt-4 p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm space-y-1">
             <p><strong>Email:</strong> info@goldfishmarketing.co.ke</p>
             <p><strong>Phone:</strong> +254 711 404 755</p>
-            <p><strong>Location:</strong> Based in Diani, Kwale County, Kenya (Postal Code: 80401) • Meetings by appointment</p>
+            <p><strong>Location:</strong> Based in Diani, Kwale County, Kenya (Postal Code: 80401), meetings by appointment</p>
           </div>
         </section>
       </div>

@@ -88,12 +88,10 @@ export default function NodeSchema({ slug }: { slug?: string }) {
   };
 
   return (
-    <div className="w-full aspect-square rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-xl flex items-center justify-center p-6 relative overflow-hidden group">
-      {/* Absolute grid lines in background */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(212,175,55,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(212,175,55,0.03)_1px,transparent_1px)] bg-[size:20px_20px] pointer-events-none" />
-
+    <div className="w-full aspect-square rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex items-center justify-center p-6 relative overflow-hidden group">
       {/* SVG Canvas */}
       <svg
+        aria-hidden="true"
         viewBox="0 0 400 400"
         className="w-full h-full max-w-[320px] relative z-10"
         xmlns="http://www.w3.org/2000/svg"
@@ -140,8 +138,8 @@ export default function NodeSchema({ slug }: { slug?: string }) {
           fill="var(--bg-primary)"
           stroke="var(--accent-gold)"
           strokeWidth="3"
-          className={`transition-all duration-1000 ${
-            pulse ? 'shadow-lg scale-105' : 'scale-95'
+          className={`transition-transform duration-1000 ${
+            pulse ? 'scale-105' : 'scale-95'
           }`}
           style={{ transformOrigin: '200px 200px' }}
         />
@@ -172,7 +170,7 @@ export default function NodeSchema({ slug }: { slug?: string }) {
           />
           {/* Data icon lines */}
           <path d="M 72,75 H 88 M 72,80 H 88 M 72,85 H 88" stroke="var(--text-core)" strokeWidth="2" strokeLinecap="round" />
-          <text x="80" y="120" textAnchor="middle" className="text-[10px] font-mono fill-[var(--text-muted)] font-bold uppercase tracking-wider">
+          <text x="80" y="120" textAnchor="middle" className="text-xs fill-[var(--text-muted)] font-semibold">
             {config.node1}
           </text>
         </g>
@@ -190,7 +188,7 @@ export default function NodeSchema({ slug }: { slug?: string }) {
           />
           {/* DB Cylinder */}
           <path d="M 310,75 C 310,71 330,71 330,75 M 310,75 V 85 C 310,89 330,89 330,85 V 75 M 310,80 C 310,84 330,84 330,80" stroke="var(--text-core)" strokeWidth="2" fill="none" />
-          <text x="320" y="120" textAnchor="middle" className="text-[10px] font-mono fill-[var(--text-muted)] font-bold uppercase tracking-wider">
+          <text x="320" y="120" textAnchor="middle" className="text-xs fill-[var(--text-muted)] font-semibold">
             {config.node2}
           </text>
         </g>
@@ -213,7 +211,7 @@ export default function NodeSchema({ slug }: { slug?: string }) {
           <line x1="75" y1="315" x2="85" y2="315" stroke="var(--text-core)" strokeWidth="1.5" />
           <line x1="75" y1="315" x2="80" y2="328" stroke="var(--text-core)" strokeWidth="1.5" />
           <line x1="85" y1="315" x2="80" y2="328" stroke="var(--text-core)" strokeWidth="1.5" />
-          <text x="80" y="362" textAnchor="middle" className="text-[10px] font-mono fill-[var(--text-muted)] font-bold uppercase tracking-wider">
+          <text x="80" y="362" textAnchor="middle" className="text-xs fill-[var(--text-muted)] font-semibold">
             {config.node3}
           </text>
         </g>
@@ -232,7 +230,7 @@ export default function NodeSchema({ slug }: { slug?: string }) {
           {/* Interlocking API connectors */}
           <path d="M 310,320 H 330 M 320,310 V 330" stroke="var(--text-core)" strokeWidth="2" strokeLinecap="round" />
           <circle cx="320" cy="320" r="4" fill="var(--bg-surface)" stroke="var(--text-core)" strokeWidth="2" />
-          <text x="320" y="362" textAnchor="middle" className="text-[10px] font-mono fill-[var(--text-muted)] font-bold uppercase tracking-wider">
+          <text x="320" y="362" textAnchor="middle" className="text-xs fill-[var(--text-muted)] font-semibold">
             {config.node4}
           </text>
         </g>
@@ -243,19 +241,19 @@ export default function NodeSchema({ slug }: { slug?: string }) {
           y="204"
           textAnchor="middle"
           fill="var(--text-core)"
-          className="text-[9px] font-mono font-bold uppercase tracking-widest pointer-events-none"
+          className="text-xs font-semibold pointer-events-none"
         >
           {config.center}
         </text>
       </svg>
 
       {/* Floating status label inside container */}
-      <div className="absolute bottom-4 left-4 right-4 bg-[#0E0E0E]/90 border border-[#262626] py-1.5 px-3 rounded-lg flex items-center justify-between font-mono text-[9px] text-green-500/80">
-        <span className="flex items-center gap-1.5 uppercase font-bold">
-          <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-ping" />
+      <div className="absolute bottom-4 left-4 right-4 bg-[var(--surface-code)] border border-[var(--glass-border)] py-1.5 px-3 rounded-lg flex items-center justify-between text-xs text-[var(--code-text)]">
+        <span className="flex items-center gap-1.5 font-semibold">
+          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
           {config.status}
         </span>
-        <span className="text-gray-500">{config.telemetry}</span>
+        <span className="font-mono text-[var(--white-muted)]">{config.telemetry}</span>
       </div>
 
       {/* Custom keyframe styles inside component */}

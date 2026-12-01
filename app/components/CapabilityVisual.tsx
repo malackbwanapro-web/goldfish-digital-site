@@ -78,7 +78,7 @@ function ContentCalendarIllustration() {
         {Array.from({ length: 15 }).map((_, i) => (
           <div
             key={i}
-            className={`rounded-md border transition-all duration-500 ${
+            className={`rounded-md border transition-colors duration-500 ${
               [2, 5, 8, 11, 13].includes(i)
                 ? 'bg-amber-500/20 border-amber-500/40'
                 : 'bg-white/5 border-white/10'
@@ -101,7 +101,7 @@ function VideoProductionIllustration() {
     <div className="w-full h-full flex flex-col items-center justify-center gap-4 p-6">
       {/* Play button */}
       <div className="w-20 h-20 rounded-full border-2 border-rose-400/40 flex items-center justify-center bg-rose-500/10 animate-pulse">
-        <svg viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8 text-rose-400/80 ml-1">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" className="w-8 h-8 text-rose-400/80 ml-1">
           <path d="M8 5v14l11-7z" />
         </svg>
       </div>
@@ -152,7 +152,7 @@ function PaidAdsIllustration() {
       {/* ROAS metric */}
       <div className="flex items-end gap-2">
         <span className="text-2xl font-black font-mono text-emerald-400/80">3.8x</span>
-        <span className="text-[9px] font-mono text-white/30 uppercase mb-1">ROAS</span>
+        <span className="text-xs text-[var(--white-muted)] mb-1">ROAS</span>
       </div>
       {/* Bar chart */}
       <div className="flex items-end gap-2 flex-1">
@@ -177,7 +177,7 @@ function LinkedInIllustration() {
   return (
     <div className="w-full h-full flex flex-col gap-3 p-6">
       {/* Network nodes */}
-      <svg viewBox="0 0 200 100" className="w-full flex-1">
+      <svg aria-hidden="true" viewBox="0 0 200 100" className="w-full flex-1">
         {/* Connection lines */}
         <line x1="100" y1="50" x2="30" y2="20" stroke="rgba(56,189,248,0.2)" strokeWidth="1" strokeDasharray="4 4" />
         <line x1="100" y1="50" x2="170" y2="25" stroke="rgba(56,189,248,0.2)" strokeWidth="1" strokeDasharray="4 4" />
@@ -185,7 +185,7 @@ function LinkedInIllustration() {
         <line x1="100" y1="50" x2="160" y2="75" stroke="rgba(56,189,248,0.2)" strokeWidth="1" strokeDasharray="4 4" />
         {/* Center node */}
         <circle cx="100" cy="50" r="14" fill="rgba(56,189,248,0.15)" stroke="rgba(56,189,248,0.5)" strokeWidth="2" />
-        <text x="100" y="54" textAnchor="middle" fontSize="8" fill="rgba(56,189,248,0.8)" fontFamily="monospace" fontWeight="bold">YOU</text>
+        <text x="100" y="54" textAnchor="middle" fontSize="8" fill="rgba(56,189,248,0.8)" fontWeight="bold">YOU</text>
         {/* Outer nodes */}
         {[[30, 20], [170, 25], [40, 80], [160, 75]].map(([cx, cy], i) => (
           <g key={i}>
@@ -198,8 +198,12 @@ function LinkedInIllustration() {
       <div className="flex gap-1 items-center">
         {['Lead', 'Qualify', 'Meeting'].map((step, i) => (
           <div key={i} className="flex items-center gap-1 flex-1">
-            <div className={`text-[8px] font-mono px-2 py-1 rounded border ${i === 2 ? 'bg-sky-500/15 border-sky-500/30 text-sky-400/80' : 'bg-white/5 border-white/10 text-white/30'}`}>{step}</div>
-            {i < 2 && <span className="text-white/20 text-[8px]">→</span>}
+            <div className={`text-xs px-2 py-0.5 rounded border ${i === 2 ? 'bg-sky-500/15 border-sky-500/30 text-sky-400/80' : 'bg-white/5 border-white/10 text-white/40'}`}>{step}</div>
+            {i < 2 && (
+              <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="w-3 h-3 text-white/30 shrink-0">
+                <path d="M3 8h10m-4-4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            )}
           </div>
         ))}
       </div>
@@ -238,10 +242,10 @@ function WhatsAppIllustration() {
         </div>
       </div>
       {/* Typing indicator */}
-      <div className="flex items-center gap-1 self-start bg-white/5 rounded-full px-3 py-1">
-        <div className="w-1.5 h-1.5 rounded-full bg-green-400/60 animate-bounce" style={{ animationDelay: '0ms' }} />
-        <div className="w-1.5 h-1.5 rounded-full bg-green-400/60 animate-bounce" style={{ animationDelay: '150ms' }} />
-        <div className="w-1.5 h-1.5 rounded-full bg-green-400/60 animate-bounce" style={{ animationDelay: '300ms' }} />
+      <div className="flex items-center gap-1 self-start bg-white/5 rounded-full px-3 py-1.5">
+        <div className="w-1.5 h-1.5 rounded-full bg-green-400/40 transition-opacity duration-300" />
+        <div className="w-1.5 h-1.5 rounded-full bg-green-400/70 transition-opacity duration-300" />
+        <div className="w-1.5 h-1.5 rounded-full bg-green-400 transition-opacity duration-300" />
       </div>
     </div>
   );
@@ -259,7 +263,7 @@ function LeadNurtureIllustration() {
       ].map((step, i) => (
         <div key={i} className="flex items-center gap-2" style={{ width: step.w }}>
           <div className={`flex-1 h-8 rounded-md border ${step.color} flex items-center justify-center`}>
-            <span className="text-[9px] font-mono text-violet-300/60 uppercase tracking-wider">{step.label}</span>
+            <span className="text-xs text-violet-200/80">{step.label}</span>
           </div>
         </div>
       ))}
@@ -270,7 +274,7 @@ function LeadNurtureIllustration() {
 function WorkflowIllustration() {
   return (
     <div className="w-full h-full flex items-center justify-center p-6">
-      <svg viewBox="0 0 200 120" className="w-full">
+      <svg aria-hidden="true" viewBox="0 0 200 120" className="w-full">
         {/* Flow arrows */}
         <path d="M 45 30 L 80 30" stroke="rgba(251,191,36,0.3)" strokeWidth="1.5" strokeDasharray="4 3" markerEnd="url(#arrow)" />
         <path d="M 120 30 L 155 30" stroke="rgba(251,191,36,0.3)" strokeWidth="1.5" strokeDasharray="4 3" />
@@ -288,7 +292,7 @@ function WorkflowIllustration() {
         ].map((node, i) => (
           <g key={i}>
             <rect x={node.x} y={node.y} width={node.w} height={20} rx="4" fill={i === 5 ? 'rgba(251,191,36,0.15)' : 'rgba(255,255,255,0.05)'} stroke={i === 5 ? 'rgba(251,191,36,0.4)' : 'rgba(255,255,255,0.1)'} strokeWidth="1" />
-            <text x={node.x + node.w / 2} y={node.y + 13} textAnchor="middle" fontSize="7" fill={i === 5 ? 'rgba(251,191,36,0.7)' : 'rgba(255,255,255,0.3)'} fontFamily="monospace">{node.label}</text>
+            <text x={node.x + node.w / 2} y={node.y + 13} textAnchor="middle" fontSize="7" fill={i === 5 ? 'rgba(251,191,36,0.7)' : 'rgba(255,255,255,0.3)'}>{node.label}</text>
           </g>
         ))}
       </svg>
@@ -302,7 +306,7 @@ function AnalyticsIllustration() {
       {/* Tracking events */}
       <div className="flex items-center gap-2 mb-1">
         <div className="w-2 h-2 rounded-full bg-cyan-400/60 animate-pulse" />
-        <span className="text-[9px] font-mono text-cyan-400/50 uppercase">Live Tracking</span>
+        <span className="text-xs text-cyan-300/80">Live tracking</span>
       </div>
       {/* Data streams */}
       {[
@@ -316,9 +320,9 @@ function AnalyticsIllustration() {
           </div>
           <div className="flex-1">
             <div className="h-1.5 w-16 rounded bg-white/15 mb-1" />
-            <div className={`h-1 rounded`} style={{ width: '80%', backgroundColor: `rgba(34,211,238,${0.1 + i * 0.05})` }} />
+            <div className="h-1 rounded" style={{ width: '80%', backgroundColor: `rgba(34,211,238,${0.1 + i * 0.05})` }} />
           </div>
-          <span className="text-[9px] font-mono text-cyan-400/50">{stream.val}</span>
+          <span className="text-xs text-cyan-300/80">{stream.val}</span>
         </div>
       ))}
     </div>
@@ -327,22 +331,22 @@ function AnalyticsIllustration() {
 
 function AuditIllustration() {
   return (
-    <div className="w-full h-full flex flex-col gap-2 p-6">
-      <div className="flex items-center gap-2 mb-1">
-        <span className="text-[9px] font-mono text-orange-400/60 uppercase tracking-wider">Audit Score</span>
+    <div className="w-full h-full flex flex-col gap-1.5 p-5">
+      <div className="flex items-center gap-2 mb-0.5">
+        <span className="text-xs text-orange-300/80 font-medium">Audit score</span>
       </div>
       {/* Score bars */}
       {[
-        { name: 'Technical SEO', score: 85, color: 'rgba(251,146,60,' },
-        { name: 'Performance', score: 72, color: 'rgba(251,146,60,' },
-        { name: 'Content', score: 90, color: 'rgba(251,146,60,' },
-        { name: 'Paid Channels', score: 45, color: 'rgba(251,146,60,' },
-        { name: 'Analytics', score: 61, color: 'rgba(251,146,60,' },
+        { name: 'Technical SEO', score: 85 },
+        { name: 'Performance', score: 72 },
+        { name: 'Content', score: 90 },
+        { name: 'Paid Channels', score: 45 },
+        { name: 'Analytics', score: 61 },
       ].map((item, i) => (
-        <div key={i} className="flex flex-col gap-1">
+        <div key={i} className="flex flex-col gap-0.5">
           <div className="flex justify-between">
-            <span className="text-[8px] font-mono text-white/30">{item.name}</span>
-            <span className="text-[8px] font-mono text-orange-400/50">{item.score}%</span>
+            <span className="text-xs text-[var(--white-muted)]">{item.name}</span>
+            <span className="text-xs font-mono text-orange-300/80">{item.score}%</span>
           </div>
           <div className="h-1.5 w-full rounded bg-white/5 overflow-hidden">
             <div
@@ -365,13 +369,13 @@ function ReportingIllustration() {
       {/* Mini KPIs */}
       <div className="grid grid-cols-3 gap-2">
         {[
-          { val: '22%', label: 'ROAS ↑' },
+          { val: '22%', label: 'ROAS lift' },
           { val: '£47k', label: 'Realloc.' },
           { val: '97%', label: 'Accuracy' },
         ].map((kpi, i) => (
           <div key={i} className="flex flex-col items-center gap-0.5 py-2 rounded border border-white/10 bg-white/5">
             <span className="text-sm font-black font-mono text-indigo-400/70">{kpi.val}</span>
-            <span className="text-[7px] font-mono text-white/25 uppercase">{kpi.label}</span>
+            <span className="text-xs text-[var(--white-muted)]">{kpi.label}</span>
           </div>
         ))}
       </div>
@@ -437,8 +441,6 @@ export default function CapabilityVisual({ slug, index }: { slug: string; index:
 
   return (
     <div className={`flex-1 w-full aspect-video rounded-xl bg-gradient-to-br ${config?.gradient || 'from-gray-900/30 to-gray-800/20'} border border-[var(--border-subtle)] relative overflow-hidden shadow-inner`}>
-      {/* Subtle grid background */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none" />
       {/* Illustration content */}
       <div className="relative z-10 w-full h-full">
         {illustration}

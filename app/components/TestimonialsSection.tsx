@@ -64,7 +64,6 @@ export default function TestimonialsSection() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
-          <span className="text-eyebrow mb-3 block">CLIENT RESULTS</span>
           <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
             What Our Clients Say
           </h2>
@@ -76,7 +75,7 @@ export default function TestimonialsSection() {
           <div className="inline-flex items-center gap-2 mt-6 px-4 py-2 rounded-full bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
             <div className="flex gap-0.5">
               {[1, 2, 3, 4, 5].map((s) => (
-                <svg key={s} className="w-4 h-4 fill-[var(--accent-gold)]" viewBox="0 0 20 20">
+                <svg key={s} aria-hidden="true" className="w-4 h-4 fill-[var(--accent-gold)]" viewBox="0 0 20 20">
                   <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                 </svg>
               ))}
@@ -91,10 +90,11 @@ export default function TestimonialsSection() {
           {testimonials.map((t, idx) => (
             <div
               key={idx}
-              className="relative rounded-2xl p-8 bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)]/50 transition-all duration-300 hover:shadow-xl flex flex-col gap-6"
+              className="relative rounded-2xl p-8 bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--border-accent)] transition-colors duration-300 flex flex-col gap-6"
             >
               {/* Gold quote mark */}
               <svg
+                aria-hidden="true"
                 className="absolute top-6 right-8 w-10 h-10 text-[var(--accent-gold)] opacity-20"
                 fill="currentColor"
                 viewBox="0 0 32 32"
@@ -105,7 +105,7 @@ export default function TestimonialsSection() {
               {/* Stars */}
               <div className="flex gap-0.5">
                 {[1, 2, 3, 4, 5].map((s) => (
-                  <svg key={s} className="w-4 h-4 fill-[var(--accent-gold)]" viewBox="0 0 20 20">
+                  <svg key={s} aria-hidden="true" className="w-4 h-4 fill-[var(--accent-gold)]" viewBox="0 0 20 20">
                     <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                   </svg>
                 ))}
@@ -117,29 +117,29 @@ export default function TestimonialsSection() {
               </p>
 
               {/* Result badge */}
-              <div className="inline-flex w-fit items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30">
+              <div className="inline-flex w-fit items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--accent-tint-subtle)] border border-[var(--border-accent)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent-gold)]" />
-                <span className="text-[11px] font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider">
+                <span className="text-xs font-semibold text-[var(--accent-gold-ink)]">
                   {t.result}
                 </span>
               </div>
 
               {/* Author */}
               <div className="flex items-center gap-4 pt-2 border-t border-[var(--border-subtle)]">
-                <div className="w-11 h-11 rounded-full bg-[var(--accent-gold)]/20 border border-[var(--accent-gold)]/40 flex items-center justify-center flex-shrink-0">
-                  <span className="text-sm font-black text-[var(--accent-gold)]">{t.initials}</span>
+                <div className="w-11 h-11 rounded-full bg-[var(--accent-tint-soft)] border border-[var(--border-accent)] flex items-center justify-center flex-shrink-0">
+                  <span className="text-sm font-black text-[var(--accent-gold-ink)]">{t.initials}</span>
                 </div>
                 <div>
                   <p className="text-sm font-bold text-[var(--text-core)]">{t.name}</p>
                   <p className="text-xs text-[var(--text-muted)]">
                     {t.role}, {t.company}
                   </p>
-                  <p className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-wider mt-0.5">
+                  <p className="text-xs text-[var(--accent-gold-ink)] mt-0.5">
                     {t.location}
                   </p>
                 </div>
                 <div className="ml-auto">
-                  <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider bg-[var(--bg-surface)] px-2 py-1 rounded-md border border-[var(--border-subtle)]">
+                  <span className="text-xs text-[var(--text-muted)] bg-[var(--bg-surface)] px-2.5 py-1 rounded-md border border-[var(--border-subtle)]">
                     {t.service}
                   </span>
                 </div>

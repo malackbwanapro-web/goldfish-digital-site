@@ -12,33 +12,33 @@ import {
 /* ─── Category Icons (inline SVGs) ─── */
 const categoryIcons: Record<string, React.ReactNode> = {
   'smart-web-app-ecosystems': (
-    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
     </svg>
   ),
   'advanced-visibility-engineering': (
-    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" />
       <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
     </svg>
   ),
   'brand-identity-content-creation': (
-    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
     </svg>
   ),
   'digital-presence-paid-growth': (
-    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
     </svg>
   ),
   'ai-automation-sme': (
-    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
     </svg>
   ),
   'strategic-analytics-audits': (
-    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0116.5 7.605" />
     </svg>
   ),
@@ -162,9 +162,9 @@ export default function InsightsClient() {
               <button
                 key={filter.slug}
                 onClick={() => handleFilterClick(filter.slug)}
-                className={`py-1.5 px-4 rounded-full font-mono text-[11px] uppercase tracking-wider font-bold border transition-all duration-200 cursor-pointer flex-shrink-0 ${
+                className={`py-1.5 px-4 rounded-full text-xs font-semibold border transition-colors duration-200 cursor-pointer flex-shrink-0 ${
                   activeFilter === filter.slug && !searchQuery
-                    ? 'bg-[var(--accent-gold)] border-[var(--accent-gold)] text-white shadow-sm'
+                    ? 'bg-[var(--accent-gold)] border-[var(--accent-gold)] text-[var(--ink-on-gold)] shadow-sm'
                     : 'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-core)] hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)]'
                 }`}
               >
@@ -179,8 +179,8 @@ export default function InsightsClient() {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search 18 briefings (e.g. M-Pesa, SEO, Diani)..."
-              className="w-full pl-9 pr-4 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] placeholder:text-[var(--text-muted)]/60 focus:outline-none focus:border-[var(--accent-gold)] transition-colors"
+              placeholder="Search 18 briefings (e.g. M-Pesa, SEO, Diani)…"
+              className="w-full pl-9 pr-8 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs text-[var(--text-core)] placeholder:text-[var(--text-muted)]/60 focus:outline-none focus:border-[var(--accent-gold)] transition-colors"
             />
             <svg
               className="w-4 h-4 text-[var(--text-muted)] absolute left-3 top-1/2 -translate-y-1/2"
@@ -188,15 +188,27 @@ export default function InsightsClient() {
               viewBox="0 0 24 24"
               stroke="currentColor"
               strokeWidth={2}
+              aria-hidden="true"
             >
               <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
             </svg>
             {searchQuery && (
               <button
+                type="button"
                 onClick={() => setSearchQuery('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-mono text-[var(--text-muted)] hover:text-[var(--text-core)]"
+                aria-label="Clear search"
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-[var(--text-muted)] hover:text-[var(--text-core)] transition-colors"
               >
-                ✕
+                <svg
+                  className="w-3.5 h-3.5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                  aria-hidden="true"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
               </button>
             )}
           </div>
@@ -208,9 +220,6 @@ export default function InsightsClient() {
         <section className="py-16 px-6 lg:px-10">
           <div className="max-w-7xl mx-auto">
             <div className="mb-8">
-              <span className="text-[11px] font-mono text-[var(--accent-gold)] uppercase tracking-wider block mb-1">
-                SEARCH INTELLIGENCE
-              </span>
               <h2 className="text-2xl font-black text-[var(--text-core)]">
                 Found {searchResults.length} article{searchResults.length === 1 ? '' : 's'} matching &ldquo;{searchQuery}&rdquo;
               </h2>
@@ -218,7 +227,7 @@ export default function InsightsClient() {
 
             {searchResults.length === 0 ? (
               <div className="p-12 text-center rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <p className="text-sm font-mono text-[var(--text-muted)] mb-4">
+                <p className="text-sm text-[var(--text-muted)] mb-4">
                   No direct matches found for your query. Try searching for &quot;Diani&quot;, &quot;M-Pesa&quot;, &quot;WhatsApp&quot;, &quot;SEO&quot;, or &quot;pricing&quot;.
                 </p>
                 <button
@@ -234,15 +243,15 @@ export default function InsightsClient() {
                   <Link
                     key={article.slug}
                     href={`/insights/${article.slug}`}
-                    className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between hover:border-[var(--accent-gold)]/50 transition-all duration-300"
+                    className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between hover:border-[var(--accent-gold)]/50 transition-colors duration-300"
                     style={{ textDecoration: 'none' }}
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-3">
-                        <span className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-wider font-bold">
+                        <span className="text-xs text-[var(--accent-gold)] font-semibold">
                           {article.category}
                         </span>
-                        <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                        <span className="text-xs text-[var(--text-muted)]">
                           {article.readTime}
                         </span>
                       </div>
@@ -257,7 +266,7 @@ export default function InsightsClient() {
                       {article.tags.slice(0, 3).map((tag) => (
                         <span
                           key={tag}
-                          className="text-[9px] font-mono px-2 py-0.5 rounded bg-[var(--bg-primary)] text-[var(--text-muted)]"
+                          className="text-xs px-2.5 py-0.5 rounded bg-[var(--bg-primary)] text-[var(--text-muted)]"
                         >
                           {tag}
                         </span>
@@ -308,16 +317,16 @@ export default function InsightsClient() {
 
                 {/* ── Featured Hero Article ── */}
                 {featured && (
-                  <div className="card-brand overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch border border-[var(--border-subtle)] shadow-lg hover:border-[var(--accent-gold)]/40 transition-all duration-300 mb-8">
+                  <div className="card-brand overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch border border-[var(--border-subtle)] shadow-lg hover:border-[var(--accent-gold)]/40 transition-colors duration-300 mb-8">
                     
                     {/* Left details */}
                     <div className="lg:col-span-7 p-8 lg:p-12 flex flex-col justify-between items-start bg-[var(--bg-surface)]">
                       <div>
                         <div className="flex flex-wrap items-center gap-2 mb-4">
-                          <span className="text-[11px] font-mono text-[var(--accent-gold)] uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-[var(--accent-gold)]/30 bg-[var(--accent-gold)]/5 font-bold">
+                          <span className="text-xs text-[var(--accent-gold)] px-2.5 py-0.5 rounded-full border border-[var(--accent-gold)]/30 bg-[var(--accent-gold)]/5 font-semibold">
                             Featured Strategic Briefing
                           </span>
-                          <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                          <span className="text-xs text-[var(--text-muted)]">
                             {featured.readTime}
                           </span>
                         </div>
@@ -334,7 +343,7 @@ export default function InsightsClient() {
                           {featured.tags.map((tag) => (
                             <span
                               key={tag}
-                              className="text-[10px] font-mono uppercase tracking-wider px-2.5 py-1 rounded-full border border-[var(--border-subtle)] text-[var(--text-muted)] bg-[var(--bg-primary)]"
+                              className="text-xs px-2.5 py-1 rounded-full border border-[var(--border-subtle)] text-[var(--text-muted)] bg-[var(--bg-primary)]"
                             >
                               {tag}
                             </span>
@@ -344,20 +353,18 @@ export default function InsightsClient() {
 
                       <Link
                         href={`/insights/${featured.slug}`}
-                        className="inline-flex items-center gap-2 text-xs font-mono text-[var(--accent-gold)] uppercase tracking-wider font-bold hover:gap-3 transition-all duration-300"
+                        className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold)] font-semibold hover:opacity-80 transition-opacity duration-300"
                         style={{ textDecoration: 'none' }}
                       >
-                        Read Full Technical Briefing
-                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <span>Read Full Technical Briefing</span>
+                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
                           <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                         </svg>
                       </Link>
                     </div>
 
                     {/* Right terminal / graphic */}
-                    <div className="lg:col-span-5 bg-[#0E0E0E] text-white p-8 lg:p-10 border-t lg:border-t-0 lg:border-l border-gray-800 flex flex-col justify-between gap-6 relative overflow-hidden">
-                      <div className="absolute inset-0 bg-[linear-gradient(rgba(212,175,55,0.01)_1px,transparent_1px),linear-gradient(90deg,rgba(212,175,55,0.01)_1px,transparent_1px)] bg-[size:20px_20px] pointer-events-none" />
-
+                    <div className="lg:col-span-5 bg-[var(--surface-code)] text-white p-8 lg:p-10 border-t lg:border-t-0 lg:border-l border-gray-800 flex flex-col justify-between gap-6 relative overflow-hidden">
                       {featured.coverImage && (
                         <div className="w-full aspect-video relative rounded-lg overflow-hidden border border-gray-800 shadow-md">
                           <Image
@@ -372,8 +379,8 @@ export default function InsightsClient() {
 
                       {/* Terminal Telemetry Box */}
                       {terminal && (
-                        <div className="rounded-lg bg-black/60 border border-gray-800 p-4 font-mono text-[11px] relative z-10">
-                          <div className="flex items-center justify-between text-gray-500 mb-2 border-b border-gray-800 pb-2">
+                        <div className="rounded-lg bg-black/60 border border-gray-800 p-4 font-mono text-xs relative z-10">
+                          <div className="flex items-center justify-between text-gray-400 mb-2 border-b border-gray-800 pb-2">
                             <span>{terminal.filename}</span>
                             <span className="text-[var(--accent-gold)] font-bold">[{terminal.status}]</span>
                           </div>
@@ -395,15 +402,15 @@ export default function InsightsClient() {
                       <Link
                         key={art.slug}
                         href={`/insights/${art.slug}`}
-                        className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)]/60 backdrop-blur-sm flex flex-col justify-between hover:border-[var(--accent-gold)]/40 hover:shadow-md transition-all duration-300"
+                        className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)]/60 backdrop-blur-sm flex flex-col justify-between hover:border-[var(--accent-gold)]/40 transition-colors duration-300"
                         style={{ textDecoration: 'none' }}
                       >
                         <div>
                           <div className="flex items-center justify-between gap-2 mb-3">
-                            <span className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-wider font-bold">
+                            <span className="text-xs text-[var(--accent-gold)] font-semibold">
                               Regional Deep-Dive
                             </span>
-                            <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                            <span className="text-xs text-[var(--text-muted)]">
                               {art.readTime}
                             </span>
                           </div>
@@ -422,14 +429,17 @@ export default function InsightsClient() {
                             {art.tags.slice(0, 2).map((t) => (
                               <span
                                 key={t}
-                                className="text-[9px] font-mono px-2 py-0.5 rounded bg-[var(--bg-primary)] text-[var(--text-muted)]"
+                                className="text-xs px-2.5 py-0.5 rounded bg-[var(--bg-primary)] text-[var(--text-muted)]"
                               >
                                 {t}
                               </span>
                             ))}
                           </div>
-                          <span className="text-xs font-mono text-[var(--accent-gold)] font-bold">
-                            Read Briefing →
+                          <span className="inline-flex items-center gap-1.5 text-xs text-[var(--accent-gold)] font-semibold">
+                            <span>Read Briefing</span>
+                            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
                           </span>
                         </div>
                       </Link>

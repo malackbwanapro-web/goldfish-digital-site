@@ -62,7 +62,7 @@ export default function SelfAuditor() {
         level: 'Critical Revenue Leakage',
         color: 'text-red-400',
         bgColor: 'bg-red-500/10 border-red-500/30',
-        text: 'Your business is currently losing high-intent customers to faster, better-automated competitors. You likely bleed 20–40% in avoidable OTA commissions or lost mobile leads.',
+        text: 'Your business is currently losing high-intent customers to faster, better-automated competitors. You likely bleed 20% to 40% in avoidable OTA commissions or lost mobile leads.',
       };
     }
     if (count <= 4) {
@@ -87,7 +87,7 @@ export default function SelfAuditor() {
     <div className="card-brand p-8 lg:p-10 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] shadow-lg my-12 relative overflow-hidden">
       <div className="flex items-center gap-2 mb-2">
         <span className="w-2.5 h-2.5 rounded-full bg-[var(--accent-gold)]" />
-        <span className="text-[11px] font-mono uppercase tracking-wider font-bold text-[var(--accent-gold)]">
+        <span className="text-xs font-semibold text-[var(--accent-gold)]">
           Interactive 60-Second Self-Test
         </span>
       </div>
@@ -107,7 +107,7 @@ export default function SelfAuditor() {
             <div
               key={item.id}
               onClick={() => toggleItem(item.id)}
-              className={`p-4 rounded-xl border cursor-pointer transition-all duration-200 flex items-start gap-3 select-none ${
+              className={`p-4 rounded-xl border cursor-pointer transition-colors duration-200 flex items-start gap-3 select-none ${
                 isChecked
                   ? 'bg-[var(--accent-gold)]/10 border-[var(--accent-gold)]/50 shadow-sm'
                   : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] hover:border-[var(--accent-gold)]/30'
@@ -116,17 +116,28 @@ export default function SelfAuditor() {
               <div
                 className={`w-5 h-5 rounded flex items-center justify-center border mt-0.5 flex-shrink-0 transition-colors ${
                   isChecked
-                    ? 'bg-[var(--accent-gold)] border-[var(--accent-gold)] text-white'
+                    ? 'bg-[var(--accent-gold)] border-[var(--accent-gold)] text-[var(--ink-on-gold)]'
                     : 'border-[var(--border-subtle)] bg-[var(--bg-surface)]'
                 }`}
               >
-                {isChecked && <span className="text-xs font-bold">✓</span>}
+                {isChecked && (
+                  <svg
+                    className="w-3.5 h-3.5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth={3}
+                    aria-hidden="true"
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                )}
               </div>
               <div>
                 <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
                   {item.label}
                 </h4>
-                <p className="text-[11px] text-[var(--text-muted)] font-light leading-relaxed">
+                <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
                   {item.description}
                 </p>
               </div>
@@ -138,15 +149,15 @@ export default function SelfAuditor() {
       {/* Score & Diagnostic Result */}
       <div className={`p-6 rounded-xl border ${assessment.bgColor} flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6`}>
         <div>
-          <div className="flex items-center gap-3 mb-2">
+          <div className="flex flex-wrap items-center gap-3 mb-2">
             <span className="text-2xl font-black font-mono text-[var(--accent-gold)]">
               {count} / {total}
             </span>
-            <span className="text-xs font-mono uppercase tracking-wider text-[var(--text-muted)]">
+            <span className="text-xs text-[var(--text-muted)]">
               Score ({percentage}%)
             </span>
-            <span className={`text-xs font-mono font-bold uppercase tracking-wider ${assessment.color}`}>
-              • {assessment.level}
+            <span className={`text-xs font-semibold ${assessment.color}`}>
+              {assessment.level}
             </span>
           </div>
           <p className="text-xs text-[var(--text-core)] font-light leading-relaxed max-w-xl">
@@ -158,7 +169,17 @@ export default function SelfAuditor() {
           href="/contact"
           className="btn-primary text-xs py-3 px-6 whitespace-nowrap shadow-md flex-shrink-0"
         >
-          Request Full 24-Hour Teardown →
+          <span>Request Full 24-Hour Teardown</span>
+          <svg
+            className="w-4 h-4"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            strokeWidth={2}
+            aria-hidden="true"
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
         </Link>
       </div>
     </div>

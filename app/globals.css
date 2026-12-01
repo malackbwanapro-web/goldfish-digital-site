@@ -1,5 +1,5 @@
 /* Hallmark · checked: 2026-12-01 · genre: modern-minimal (inferred)
- * floor: 0 FAIL · fixed: 16 (3, 4, 10a, 15, 19, 20, 26a, 29, 33, 34, 39a, 62, 67, F2, F3, F24) · structural: 1 note (58)
+ * floor: 0 FAIL · fixed: 24 (2b, 3, 4, 10a, 12, 15, 19, 20, 26a, 29, 30a, 33, 34, 39a, 48, 50, 54, 62, 63, 64, 67, F2, F3, F24) · structural: 1 note (58)
  * built: the project · redesign: polish · v2.0.0 */
 
 @tailwind base;
@@ -36,6 +36,8 @@
   --overlay-scrim: rgba(246, 224, 202, 0.85);
 
   --surface-code: #0E0E0E;
+  --surface-night: #070B13;
+  --surface-night-card: #101726;
   --code-text: #A0D0A0;
   --accent-tint-subtle: rgba(212, 175, 55, 0.06);
   --accent-tint-soft: rgba(212, 175, 55, 0.12);

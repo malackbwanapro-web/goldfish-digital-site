@@ -180,11 +180,10 @@ export default function ProjectPage({ params }: Props) {
 
         {/* ═══ 1. HERO HEADER & PROJECT METADATA ═══ */}
         <section className="relative overflow-hidden pt-28 pb-20 px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
-          <div className="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-[var(--accent-gold)]/8 rounded-full filter blur-[140px] pointer-events-none" />
 
           <div className="max-w-6xl mx-auto relative z-10">
             {/* Breadcrumb */}
-            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-mono text-[var(--text-muted)] mb-6">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-6">
               <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
               <span>/</span>
               <Link href="/portfolio" className="hover:text-[var(--accent-gold)] transition-colors">Work</Link>
@@ -194,7 +193,7 @@ export default function ProjectPage({ params }: Props) {
 
             <div className="flex flex-wrap items-center gap-3 mb-4">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="text-xs font-mono uppercase tracking-widest font-bold text-[var(--accent-gold)]">
+              <span className="text-xs font-bold text-[var(--accent-gold)]">
                 FLAGSHIP HOSPITALITY CASE STUDY &bull; DIANI BEACH, KENYA
               </span>
             </div>
@@ -210,55 +209,55 @@ export default function ProjectPage({ params }: Props) {
             {/* Executive Metadata Badges Grid */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] mb-8">
               <div>
-                <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Client Entity
                 </span>
                 <p className="text-xs font-bold text-[var(--text-core)]">
                   Diani Ocean View Residences
                 </p>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)]">
+                <span className="text-xs text-[var(--accent-gold)]">
                   Viczko Africa Limited
                 </span>
               </div>
 
               <div>
-                <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Location &amp; Sector
                 </span>
                 <p className="text-xs font-bold text-[var(--text-core)]">
                   Diani Beach, Kwale County
                 </p>
-                <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                <span className="text-xs text-[var(--text-muted)]">
                   Beachfront Luxury Vacation Villas
                 </span>
               </div>
 
               <div>
-                <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Rate Tier
                 </span>
-                <p className="text-xs font-bold text-emerald-500 font-mono">
+                <p className="text-xs font-bold text-emerald-500">
                   $200 &ndash; $600 / night
                 </p>
-                <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                <span className="text-xs text-[var(--text-muted)]">
                   Multi-Currency Seasonal Rates
                 </span>
               </div>
 
               <div>
-                <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Live Production URL
                 </span>
                 <a
                   href="https://dianioceanviewresidences.com/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-mono font-bold text-[var(--accent-gold)] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-[var(--accent-gold)] hover:underline inline-flex items-center gap-1"
                 >
                   <span>dianioceanviewresidences.com</span>
                   <span>↗</span>
                 </a>
-                <span className="text-[10px] font-mono text-emerald-500 block">
+                <span className="text-xs text-emerald-500 block">
                   ● Verified Production Online
                 </span>
               </div>
@@ -284,9 +283,7 @@ export default function ProjectPage({ params }: Props) {
                 <span>Verified Google Maps Profile</span>
                 <span>↗</span>
               </a>
-              <Link href="/contact?service=website" className="text-xs font-mono text-[var(--text-muted)] hover:text-[var(--accent-gold)] transition-colors ml-auto">
-                Discuss a similar hospitality build &rarr;
-              </Link>
+              <Link href="/contact?service=website" className="text-xs text-[var(--text-muted)] hover:text-[var(--accent-gold)] transition-colors ml-auto inline-flex items-center gap-1.5"><span>Discuss a similar hospitality build</span><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg></Link>
             </div>
           </div>
         </section>
@@ -295,9 +292,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="py-16 px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
           <div className="max-w-6xl mx-auto">
             <div className="text-center max-w-2xl mx-auto mb-10">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                MEASURABLE ROI &bull; CLIENT OUTCOMES
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                 Quantifiable Business Results
               </h2>
@@ -311,7 +305,7 @@ export default function ProjectPage({ params }: Props) {
                 <span className="text-xs font-bold text-[var(--text-core)] block mb-1">
                   Net Margin Reclaimed
                 </span>
-                <p className="text-[11px] text-[var(--text-muted)] font-light leading-relaxed">
+                <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
                   Direct bookings bypass Airbnb and Booking.com commissions, saving hundreds of dollars on each high-value guest stay.
                 </p>
               </div>
@@ -323,7 +317,7 @@ export default function ProjectPage({ params }: Props) {
                 <span className="text-xs font-bold text-[var(--text-core)] block mb-1">
                   Calendar Collisions
                 </span>
-                <p className="text-[11px] text-[var(--text-muted)] font-light leading-relaxed">
+                <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
                   Real-time bi-directional Beds24 channel sync pushes automated blockouts across all OTAs the second a direct booking locks.
                 </p>
               </div>
@@ -335,7 +329,7 @@ export default function ProjectPage({ params }: Props) {
                 <span className="text-xs font-bold text-[var(--text-core)] block mb-1">
                   4K Media Content Runway
                 </span>
-                <p className="text-[11px] text-[var(--text-muted)] font-light leading-relaxed">
+                <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
                   On-site master shoot captured comprehensive architectural, culinary, and lifestyle aerials powering 3 months of publishing.
                 </p>
               </div>
@@ -347,7 +341,7 @@ export default function ProjectPage({ params }: Props) {
                 <span className="text-xs font-bold text-[var(--text-core)] block mb-1">
                   KRA eTIMS Audit Readiness
                 </span>
-                <p className="text-[11px] text-[var(--text-muted)] font-light leading-relaxed">
+                <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
                   Multimodal Gemini Vision OCR scans physical receipts, extracting 16% VAT, CU invoice numbers, and CapEx vs OpEx segregation.
                 </p>
               </div>
@@ -359,9 +353,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-6xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                THE CHALLENGE &bull; BEFORE GOLDFISH
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 The Operational Bottlenecks Facing Boutique Coastal Hospitality
               </h2>
@@ -374,19 +365,19 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-red-500/20">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                  <h3 className="text-sm font-bold text-[var(--text-core)] uppercase tracking-wide">
+                  <h3 className="text-sm font-bold text-[var(--text-core)]">
                     1. Severe OTA Commission Drain (15%&ndash;20%)
                   </h3>
                 </div>
                 <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
-                  The property was 100% dependent on Airbnb and Booking.com. On a 7-night booking at $400/night ($2,800 total), third-party platforms skimmed up to $560 in commission fees—bleeding significant margins that could have fueled direct expansion and marketing.
+                  The property was 100% dependent on Airbnb and Booking.com. On a 7-night booking at $400/night ($2,800 total), third-party platforms skimmed up to $560 in commission fees, bleeding significant margins that could have fueled direct expansion and marketing.
                 </p>
               </div>
 
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-red-500/20">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                  <h3 className="text-sm font-bold text-[var(--text-core)] uppercase tracking-wide">
+                  <h3 className="text-sm font-bold text-[var(--text-core)]">
                     2. Calendar Fragmentation &amp; Double-Booking Risk
                   </h3>
                 </div>
@@ -398,7 +389,7 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-red-500/20">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                  <h3 className="text-sm font-bold text-[var(--text-core)] uppercase tracking-wide">
+                  <h3 className="text-sm font-bold text-[var(--text-core)]">
                     3. KRA eTIMS Tax Compliance &amp; Lost Paper Receipts
                   </h3>
                 </div>
@@ -410,12 +401,12 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-red-500/20">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                  <h3 className="text-sm font-bold text-[var(--text-core)] uppercase tracking-wide">
+                  <h3 className="text-sm font-bold text-[var(--text-core)]">
                     4. In-Villa Support Friction &amp; Guest Anxieties
                   </h3>
                 </div>
                 <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
-                  International high-net-worth guests arrived with recurring questions regarding coastal grid power reliability, Wi-Fi connectivity, pool operation, and local Tuk-Tuk fare gouging—resulting in constant phone calls to property managers at all hours.
+                  International high-net-worth guests arrived with recurring questions regarding coastal grid power reliability, Wi-Fi connectivity, pool operation, and local Tuk-Tuk fare gouging, resulting in constant phone calls to property managers at all hours.
                 </p>
               </div>
             </div>
@@ -426,7 +417,7 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
           <div className="max-w-6xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
+              <span className="text-eyebrow mb-2 block text-[var(--accent-gold)]">
                 RESEARCH FOUNDATION &bull; JULY 2026 BLUEPRINT
               </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
@@ -442,10 +433,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-[var(--accent-gold)]/15 text-[var(--accent-gold)] font-bold">
+                    <span className="text-xs px-2 py-0.5 rounded bg-[var(--accent-gold)]/15 text-[var(--accent-gold)] font-bold">
                       SEGMENT A &bull; INTERNATIONAL
                     </span>
-                    <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                    <span className="text-xs text-[var(--text-muted)]">
                       60&ndash;150d Lead Time
                     </span>
                   </div>
@@ -458,16 +449,16 @@ export default function ProjectPage({ params }: Props) {
 
                   <div className="space-y-2 pt-3 border-t border-[var(--border-subtle)] text-xs">
                     <div>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)] uppercase block">Key Triggers:</span>
-                      <p className="text-[11px] text-[var(--text-core)] font-light">Safari + beach combo, tropical waters, private villa exclusivity.</p>
+                      <span className="text-xs text-[var(--accent-gold)] block">Key Triggers:</span>
+                      <p className="text-xs text-[var(--text-core)] font-light">Safari + beach combo, tropical waters, private villa exclusivity.</p>
                     </div>
                     <div>
-                      <span className="font-mono text-[10px] text-red-400 uppercase block">Primary Objections:</span>
-                      <p className="text-[11px] text-[var(--text-muted)] font-light">Safety/security in East Africa, complex transfers, verified photos vs reality.</p>
+                      <span className="text-xs text-red-400 block">Primary Objections:</span>
+                      <p className="text-xs text-[var(--text-muted)] font-light">Safety/security in East Africa, complex transfers, verified photos vs reality.</p>
                     </div>
                     <div>
-                      <span className="font-mono text-[10px] text-emerald-500 uppercase block">Converting Offer:</span>
-                      <p className="text-[11px] font-medium text-[var(--text-core)]">&ldquo;Your Private Indian Ocean Sanctuary&rdquo; &bull; Seamless Beach &amp; Safari bundle with private chef on 7+ nights.</p>
+                      <span className="text-xs text-emerald-500 block">Converting Offer:</span>
+                      <p className="text-xs font-medium text-[var(--text-core)]">&ldquo;Your Private Indian Ocean Sanctuary&rdquo; &bull; Seamless Beach &amp; Safari bundle with private chef on 7+ nights.</p>
                     </div>
                   </div>
                 </div>
@@ -477,10 +468,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-500 font-bold">
+                    <span className="text-xs px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-500 font-bold">
                       SEGMENT B &bull; REGIONAL
                     </span>
-                    <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                    <span className="text-xs text-[var(--text-muted)]">
                       7&ndash;21d Lead Time
                     </span>
                   </div>
@@ -493,16 +484,16 @@ export default function ProjectPage({ params }: Props) {
 
                   <div className="space-y-2 pt-3 border-t border-[var(--border-subtle)] text-xs">
                     <div>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)] uppercase block">Key Triggers:</span>
-                      <p className="text-[11px] text-[var(--text-core)] font-light">Fast escape from urban stress, direct Nairobi &rarr; Ukunda 45-min flight access.</p>
+                      <span className="text-xs text-[var(--accent-gold)] block">Key Triggers:</span>
+                      <p className="text-xs text-[var(--text-core)] font-light">Fast escape from urban stress, direct Nairobi &rarr; Ukunda 45-min flight access.</p>
                     </div>
                     <div>
-                      <span className="font-mono text-[10px] text-red-400 uppercase block">Primary Objections:</span>
-                      <p className="text-[11px] text-[var(--text-muted)] font-light">Price-to-value ratio vs hotels, weather seasonality, flight coordination.</p>
+                      <span className="text-xs text-red-400 block">Primary Objections:</span>
+                      <p className="text-xs text-[var(--text-muted)] font-light">Price-to-value ratio vs hotels, weather seasonality, flight coordination.</p>
                     </div>
                     <div>
-                      <span className="font-mono text-[10px] text-emerald-500 uppercase block">Converting Offer:</span>
-                      <p className="text-[11px] font-medium text-[var(--text-core)]">&ldquo;Flight takes 45 mins. Paradise lasts all weekend.&rdquo; &bull; VIP Ukunda transfer bundle + late Sunday checkout.</p>
+                      <span className="text-xs text-emerald-500 block">Converting Offer:</span>
+                      <p className="text-xs font-medium text-[var(--text-core)]">&ldquo;Flight takes 45 mins. Paradise lasts all weekend.&rdquo; &bull; VIP Ukunda transfer bundle + late Sunday checkout.</p>
                     </div>
                   </div>
                 </div>
@@ -512,10 +503,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 font-bold">
+                    <span className="text-xs px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 font-bold">
                       SEGMENT C &bull; EXPAT / LOCAL
                     </span>
-                    <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                    <span className="text-xs text-[var(--text-muted)]">
                       3&ndash;14d Lead Time
                     </span>
                   </div>
@@ -528,16 +519,16 @@ export default function ProjectPage({ params }: Props) {
 
                   <div className="space-y-2 pt-3 border-t border-[var(--border-subtle)] text-xs">
                     <div>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)] uppercase block">Key Triggers:</span>
-                      <p className="text-[11px] text-[var(--text-core)] font-light">Spontaneous staycations, hosting visiting family, luxury workcation.</p>
+                      <span className="text-xs text-[var(--accent-gold)] block">Key Triggers:</span>
+                      <p className="text-xs text-[var(--text-core)] font-light">Spontaneous staycations, hosting visiting family, luxury workcation.</p>
                     </div>
                     <div>
-                      <span className="font-mono text-[10px] text-red-400 uppercase block">Primary Objections:</span>
-                      <p className="text-[11px] text-[var(--text-muted)] font-light">Boredom with standard coastal hotels, rigid check-in policies, lack of exclusivity.</p>
+                      <span className="text-xs text-red-400 block">Primary Objections:</span>
+                      <p className="text-xs text-[var(--text-muted)] font-light">Boredom with standard coastal hotels, rigid check-in policies, lack of exclusivity.</p>
                     </div>
                     <div>
-                      <span className="font-mono text-[10px] text-emerald-500 uppercase block">Converting Offer:</span>
-                      <p className="text-[11px] font-medium text-[var(--text-core)]">&ldquo;Your Second Home on the Coast&rdquo; &bull; Expat Insider Pass (15% repeat discount, flexible cancellation, private dhow cruise).</p>
+                      <span className="text-xs text-emerald-500 block">Converting Offer:</span>
+                      <p className="text-xs font-medium text-[var(--text-core)]">&ldquo;Your Second Home on the Coast&rdquo; &bull; Expat Insider Pass (15% repeat discount, flexible cancellation, private dhow cruise).</p>
                     </div>
                   </div>
                 </div>
@@ -551,10 +542,10 @@ export default function ProjectPage({ params }: Props) {
                   Enforced Blueprint Performance Targets:
                 </h4>
                 <p className="text-xs text-[var(--text-muted)] font-light">
-                  Target direct booking ratio: <strong>&gt;55%</strong> &bull; Target ROAS: <strong>&gt;4.5x</strong> on local/expat campaigns, <strong>&gt;3.8x</strong> on international &bull; Expat repeat rate: <strong>&gt;25% within 12 months</strong>.
+                  Target direct booking ratio: <strong>&gt;55%</strong>; target ROAS: <strong>&gt;4.5x</strong> (local/expat) and <strong>&gt;3.8x</strong> (international); expat repeat rate: <strong>&gt;25% within 12 months</strong>.
                 </p>
               </div>
-              <span className="px-4 py-2 rounded-full bg-[var(--accent-gold)]/15 border border-[var(--accent-gold)]/30 text-xs font-mono font-bold text-[var(--accent-gold)] shrink-0">
+              <span className="px-4 py-2 rounded-full bg-[var(--accent-gold)]/15 border border-[var(--accent-gold)]/30 text-xs font-bold text-[var(--accent-gold)] shrink-0">
                 Strategic Research Blueprint
               </span>
             </div>
@@ -565,9 +556,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-6xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                CREATIVE DIRECTION &bull; MEDIA ASSETS
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 On-Site 4K Master Shoot &amp; 90-Day Social Content Engine
               </h2>
@@ -579,7 +567,7 @@ export default function ProjectPage({ params }: Props) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
               {/* Master Shoot Capabilities */}
               <div className="p-8 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                <span className="text-2xl mb-4 block">📸</span>
+                <svg aria-hidden="true" className="w-7 h-7 text-[var(--accent-gold)] mb-4 block" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}><path strokeLinecap="round" strokeLinejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" /><path strokeLinecap="round" strokeLinejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z" /></svg>
                 <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                   The On-Site 4K Master Shoot
                 </h3>
@@ -605,7 +593,7 @@ export default function ProjectPage({ params }: Props) {
 
               {/* 90-Day Social Engine */}
               <div className="p-8 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                <span className="text-2xl mb-4 block">📱</span>
+                <svg aria-hidden="true" className="w-7 h-7 text-[var(--accent-gold)] mb-4 block" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}><path strokeLinecap="round" strokeLinejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" /></svg>
                 <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                   90-Day Multi-Channel Social Engine
                 </h3>
@@ -633,9 +621,6 @@ export default function ProjectPage({ params }: Props) {
             {/* Omnichannel Verification Matrix */}
             <div>
               <div className="mb-6">
-                <span className="text-eyebrow mb-1 block font-mono text-[var(--accent-gold)]">
-                  VERIFIED DIGITAL FOOTPRINT
-                </span>
                 <h3 className="text-xl font-black tracking-tight text-[var(--text-core)]">
                   Omnichannel Profiles Established &amp; Configured
                 </h3>
@@ -648,9 +633,9 @@ export default function ProjectPage({ params }: Props) {
                   rel="noopener noreferrer"
                   className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors text-center block group"
                 >
-                  <span className="text-xl mb-1 block">📍</span>
+                  <span className="text-xs text-[var(--accent-gold-ink)] font-semibold mb-1 block">Maps</span>
                   <span className="text-xs font-bold text-[var(--text-core)] group-hover:text-[var(--accent-gold)] block">Google Maps</span>
-                  <span className="text-[10px] font-mono text-[var(--text-muted)]">Verified GBP ↗</span>
+                  <span className="text-xs text-[var(--text-muted)]">Verified GBP ↗</span>
                 </a>
 
                 <a
@@ -659,9 +644,9 @@ export default function ProjectPage({ params }: Props) {
                   rel="noopener noreferrer"
                   className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors text-center block group"
                 >
-                  <span className="text-xl mb-1 block">📸</span>
+                  <span className="text-xs text-[var(--accent-gold-ink)] font-semibold mb-1 block">Photo</span>
                   <span className="text-xs font-bold text-[var(--text-core)] group-hover:text-[var(--accent-gold)] block">Instagram</span>
-                  <span className="text-[10px] font-mono text-[var(--text-muted)]">@dianioceanviews ↗</span>
+                  <span className="text-xs text-[var(--text-muted)]">@dianioceanviews ↗</span>
                 </a>
 
                 <a
@@ -670,9 +655,9 @@ export default function ProjectPage({ params }: Props) {
                   rel="noopener noreferrer"
                   className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors text-center block group"
                 >
-                  <span className="text-xl mb-1 block">📘</span>
+                  <span className="text-xs text-[var(--accent-gold-ink)] font-semibold mb-1 block">Social</span>
                   <span className="text-xs font-bold text-[var(--text-core)] group-hover:text-[var(--accent-gold)] block">Facebook</span>
-                  <span className="text-[10px] font-mono text-[var(--text-muted)]">Official Page ↗</span>
+                  <span className="text-xs text-[var(--text-muted)]">Official Page ↗</span>
                 </a>
 
                 <a
@@ -681,9 +666,9 @@ export default function ProjectPage({ params }: Props) {
                   rel="noopener noreferrer"
                   className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors text-center block group"
                 >
-                  <span className="text-xl mb-1 block">🎵</span>
+                  <span className="text-xs text-[var(--accent-gold-ink)] font-semibold mb-1 block">Reels</span>
                   <span className="text-xs font-bold text-[var(--text-core)] group-hover:text-[var(--accent-gold)] block">TikTok</span>
-                  <span className="text-[10px] font-mono text-[var(--text-muted)]">@dianioceanviews ↗</span>
+                  <span className="text-xs text-[var(--text-muted)]">@dianioceanviews ↗</span>
                 </a>
 
                 <a
@@ -692,9 +677,9 @@ export default function ProjectPage({ params }: Props) {
                   rel="noopener noreferrer"
                   className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors text-center block group"
                 >
-                  <span className="text-xl mb-1 block">🎥</span>
+                  <span className="text-xs text-[var(--accent-gold-ink)] font-semibold mb-1 block">Video</span>
                   <span className="text-xs font-bold text-[var(--text-core)] group-hover:text-[var(--accent-gold)] block">YouTube</span>
-                  <span className="text-[10px] font-mono text-[var(--text-muted)]">4K Channel ↗</span>
+                  <span className="text-xs text-[var(--text-muted)]">4K Channel ↗</span>
                 </a>
 
                 <a
@@ -703,9 +688,9 @@ export default function ProjectPage({ params }: Props) {
                   rel="noopener noreferrer"
                   className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors text-center block group"
                 >
-                  <span className="text-xl mb-1 block">🐦</span>
+                  <span className="text-xs text-[var(--accent-gold-ink)] font-semibold mb-1 block">Feed</span>
                   <span className="text-xs font-bold text-[var(--text-core)] group-hover:text-[var(--accent-gold)] block">X (Twitter)</span>
-                  <span className="text-[10px] font-mono text-[var(--text-muted)]">@dianioceanviews ↗</span>
+                  <span className="text-xs text-[var(--text-muted)]">@dianioceanviews ↗</span>
                 </a>
               </div>
             </div>
@@ -716,9 +701,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
           <div className="max-w-6xl mx-auto">
             <div className="max-w-3xl mb-14">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                ENGINEERING DEPTH &bull; DELIVERED ARCHITECTURE
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 The 8 Architectural Pillars of the Ecosystem
               </h2>
@@ -731,7 +713,7 @@ export default function ProjectPage({ params }: Props) {
               {/* Pillar 1: Full Brand Identity */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     PILLAR 01 &bull; BRAND IDENTITY &amp; CRO
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -742,16 +724,16 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Next.js 16</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Tailwind CSS v4</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Luxury CRO</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Next.js 16</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Tailwind CSS v4</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Luxury CRO</span>
                 </div>
               </div>
 
               {/* Pillar 2: PesaPal v3 FinTech */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-emerald-500 font-bold block mb-2">
+                  <span className="text-xs text-emerald-500 font-bold block mb-2">
                     PILLAR 02 &bull; AFRICAN FINTECH INTEGRATION
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -762,16 +744,16 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">PesaPal v3 API</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">M-Pesa STK Push</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">IPN Webhook Listener</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">PesaPal v3 API</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">M-Pesa STK Push</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">IPN Webhook Listener</span>
                 </div>
               </div>
 
               {/* Pillar 3: Beds24 2-Way Sync */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     PILLAR 03 &bull; CHANNEL MANAGEMENT
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -782,16 +764,16 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Beds24 REST API</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Two-Way Calendar Sync</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Executive Stay Mode</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Beds24 REST API</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Two-Way Calendar Sync</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Executive Stay Mode</span>
                 </div>
               </div>
 
               {/* Pillar 4: In-Villa PWA Concierge */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-blue-400 font-bold block mb-2">
+                  <span className="text-xs text-blue-400 font-bold block mb-2">
                     PILLAR 04 &bull; IN-VILLA GUEST EXPERIENCE
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -802,16 +784,16 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Progressive Web App</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Live Tides &amp; Solar Sensor</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Tuk-Tuk Rate Engine</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Progressive Web App</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Live Tides &amp; Solar Sensor</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Tuk-Tuk Rate Engine</span>
                 </div>
               </div>
 
               {/* Pillar 5: GA4 & Search Console Setup */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-purple-400 font-bold block mb-2">
+                  <span className="text-xs text-purple-400 font-bold block mb-2">
                     PILLAR 05 &bull; EMPIRICAL DATA &amp; MEASUREMENT
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -822,16 +804,16 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">GA4 Tag G-TQPRDGQKZN</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Google Search Console</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Pre-Ad Attribution</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">GA4 Tag G-TQPRDGQKZN</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Google Search Console</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Pre-Ad Attribution</span>
                 </div>
               </div>
 
               {/* Pillar 6: AI Receipts & KRA eTIMS */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-emerald-500 font-bold block mb-2">
+                  <span className="text-xs text-emerald-500 font-bold block mb-2">
                     PILLAR 06 &bull; AI OPERATIONS &amp; TAX COMPLIANCE
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -842,16 +824,16 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Gemini Vision OCR</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">KRA eTIMS CU Validation</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Duplicate Detection</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Gemini Vision OCR</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">KRA eTIMS CU Validation</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Duplicate Detection</span>
                 </div>
               </div>
 
               {/* Pillar 7: 24/7 AI WhatsApp Concierge */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     PILLAR 07 &bull; AI CONCIERGE &amp; MESSAGING
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -862,16 +844,16 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">WhatsApp Cloud API</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Unified OTA Inbox</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Anti-Leak Sanitizer</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">WhatsApp Cloud API</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Unified OTA Inbox</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Anti-Leak Sanitizer</span>
                 </div>
               </div>
 
               {/* Pillar 8: DevSecOps Hardening */}
               <div className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-red-400 font-bold block mb-2">
+                  <span className="text-xs text-red-400 font-bold block mb-2">
                     PILLAR 08 &bull; SECURITY &amp; LINUX DEVOPS
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -882,9 +864,9 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[var(--border-subtle)]">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">PBKDF2 210k Hashing</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Atomic File Storage</span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Zero-Downtime VPS</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">PBKDF2 210k Hashing</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Atomic File Storage</span>
+                  <span className="px-2 py-0.5 rounded text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]">Zero-Downtime VPS</span>
                 </div>
               </div>
             </div>
@@ -895,15 +877,12 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-5xl mx-auto">
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                ECOSYSTEM ARCHITECTURE
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                 Full-Stack Data &amp; Operational Flow
               </h2>
             </div>
 
-            <div className="p-6 lg:p-8 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] font-mono text-xs overflow-x-auto text-[var(--text-muted)]">
+            <div className="p-6 lg:p-8 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs overflow-x-auto text-[var(--text-muted)]">
               <pre className="text-xs leading-relaxed text-[var(--text-core)]">
 {`                        ┌──────────────────────────────────────────────────────────────┐
                         │                 High-Net-Worth Guest Interaction             │
@@ -948,9 +927,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
           <div className="max-w-6xl mx-auto">
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                TRANSFORMATION MATRIX
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                 Before vs. After Our Intervention
               </h2>
@@ -959,49 +935,49 @@ export default function ProjectPage({ params }: Props) {
             <div className="overflow-x-auto rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]">
               <table className="w-full text-left border-collapse text-xs">
                 <thead>
-                  <tr className="border-b border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-core)] font-mono">
-                    <th className="p-4 font-bold uppercase tracking-wider">Operational Area</th>
-                    <th className="p-4 font-bold uppercase tracking-wider text-red-400">Before Goldfish</th>
-                    <th className="p-4 font-bold uppercase tracking-wider text-emerald-500">What We Built &amp; Delivered</th>
-                    <th className="p-4 font-bold uppercase tracking-wider text-[var(--accent-gold)]">Business Impact</th>
+                  <tr className="border-b border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-core)]">
+                    <th className="p-4 font-bold">Operational Area</th>
+                    <th className="p-4 font-bold text-red-400">Before Goldfish</th>
+                    <th className="p-4 font-bold text-emerald-500">What We Built &amp; Delivered</th>
+                    <th className="p-4 font-bold text-[var(--accent-gold)]">Business Impact</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[var(--border-subtle)] text-[var(--text-muted)] font-light">
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Direct Bookings</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Direct Bookings</td>
                     <td className="p-4">100% dependent on Airbnb &amp; Booking.com; paying 15%–20% commission on every stay.</td>
                     <td className="p-4 text-[var(--text-core)]">Bespoke Next.js direct booking engine with PesaPal M-Pesa STK push &amp; Card checkout.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">15%–20% higher net margin captured per stay.</td>
+                    <td className="p-4 font-bold text-emerald-500">15% to 20% higher net margin captured per stay.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Calendar &amp; Sync</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Calendar &amp; Sync</td>
                     <td className="p-4">Manual calendar updating across spreadsheets risking catastrophic double-bookings.</td>
                     <td className="p-4 text-[var(--text-core)]">Real-time bi-directional Beds24 channel sync bridge with automated external blockouts.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">0% calendar collisions across all channels.</td>
+                    <td className="p-4 font-bold text-emerald-500">0% calendar collisions across all channels.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Visual Media &amp; Content</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Visual Media &amp; Content</td>
                     <td className="p-4">Inconsistent smartphone photos; zero unified creative direction or video storytelling.</td>
                     <td className="p-4 text-[var(--text-core)]">On-site 4K master shoot across villas, culinary, and drone aerials + 90-day publishing calendar.</td>
-                    <td className="p-4 font-bold text-[var(--accent-gold)] font-mono">90-day evergreen luxury media runway.</td>
+                    <td className="p-4 font-bold text-[var(--accent-gold)]">90-day evergreen luxury media runway.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Data &amp; Ad Readiness</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Data &amp; Ad Readiness</td>
                     <td className="p-4">Zero baseline traffic analytics; guesswork on visitor origins and booking drop-offs.</td>
                     <td className="p-4 text-[var(--text-core)]">Google Analytics 4 (G-TQPRDGQKZN) funnel telemetry + Google Search Console query intelligence.</td>
-                    <td className="p-4 font-bold text-[var(--accent-gold)] font-mono">Empirical data foundation before ad spend.</td>
+                    <td className="p-4 font-bold text-[var(--accent-gold)]">Empirical data foundation before ad spend.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Accounting &amp; Taxes</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Accounting &amp; Taxes</td>
                     <td className="p-4">Lost paper receipts, manual Excel entry, severe risk of KRA eTIMS non-compliance.</td>
                     <td className="p-4 text-[var(--text-core)]">Gemini Vision AI batch receipt scanner with duplicate intercept &amp; eTIMS CU number validation.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">~90% reduction in bookkeeping hours.</td>
+                    <td className="p-4 font-bold text-emerald-500">~90% reduction in bookkeeping hours.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">In-Villa Guest Support</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">In-Villa Guest Support</td>
                     <td className="p-4">Frequent phone calls to staff for Wi-Fi passwords, power status, and local transport.</td>
                     <td className="p-4 text-[var(--text-core)]">QR-activated PWA concierge with live tides, solar status, self-healing wizard, and fair-fare calculator.</td>
-                    <td className="p-4 font-bold text-[var(--accent-gold)] font-mono">Drastic drop in repetitive staff calls.</td>
+                    <td className="p-4 font-bold text-[var(--accent-gold)]">Drastic drop in repetitive staff calls.</td>
                   </tr>
                 </tbody>
               </table>
@@ -1012,9 +988,6 @@ export default function ProjectPage({ params }: Props) {
         {/* ═══ 9. EXECUTIVE CTA FOR HOSPITALITY BRANDS ═══ */}
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)]">
           <div className="max-w-4xl mx-auto text-center">
-            <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-              EXECUTIVE ADVISORY &bull; DIRECT CONSULTATION
-            </span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
               Ready to reclaim 15%&ndash;20% of your hospitality revenue from OTAs?
             </h2>
@@ -1023,12 +996,7 @@ export default function ProjectPage({ params }: Props) {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link
-                href="/contact?service=website"
-                className="btn-primary text-xs py-3.5 px-8 shadow-sm w-full sm:w-auto text-center"
-              >
-                Discuss a custom hospitality ecosystem &rarr;
-              </Link>
+              <Link href="/contact?service=website" className="btn-primary text-xs py-3.5 px-8 shadow-sm w-full sm:w-auto text-center inline-flex items-center justify-center gap-2"><span>Discuss a custom hospitality ecosystem</span><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg></Link>
               <a
                 href={buildWhatsAppUrl("Hi Malack, I read the Diani Ocean View Residences case study and would like to discuss our hospitality booking systems")}
                 target="_blank"
@@ -1040,8 +1008,8 @@ export default function ProjectPage({ params }: Props) {
               </a>
             </div>
 
-            <p className="text-[11px] font-mono text-[var(--text-muted)] mt-6">
-              Based in Diani, Kwale County &bull; Working with hospitality brands across Kenya &bull; Direct founder access
+            <p className="text-xs text-[var(--text-muted)] mt-6">
+              Based in Diani, Kwale County, serving hospitality brands across Kenya with direct founder access.
             </p>
           </div>
         </section>
@@ -1121,7 +1089,7 @@ export default function ProjectPage({ params }: Props) {
         {/* ═══ 1. HERO & EXECUTIVE METADATA ═══ */}
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
-            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-mono text-[var(--text-muted)] mb-6">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-6">
               <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
               <span>/</span>
               <Link href="/portfolio" className="hover:text-[var(--accent-gold)] transition-colors">Work</Link>
@@ -1131,7 +1099,7 @@ export default function ProjectPage({ params }: Props) {
 
             <div className="flex items-center gap-2 mb-4">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="text-[11px] font-mono uppercase tracking-wider font-bold text-[var(--accent-gold)]">
+              <span className="text-xs font-bold text-[var(--accent-gold)]">
                 FLAGSHIP DINING &amp; NIGHTLIFE CASE STUDY &bull; DIANI BEACH, KENYA
               </span>
             </div>
@@ -1147,28 +1115,28 @@ export default function ProjectPage({ params }: Props) {
             {/* Executive Badges Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] mb-8">
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Client</span>
-                <span className="text-xs font-bold font-mono text-[var(--text-core)]">Sizzlers Steakhouse</span>
+                <span className="text-xs text-[var(--text-muted)] block">Client</span>
+                <span className="text-xs font-bold text-[var(--text-core)]">Sizzlers Steakhouse</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Location</span>
-                <span className="text-xs font-bold font-mono text-[var(--text-core)]">Diani Bazaar, Kenya</span>
+                <span className="text-xs text-[var(--text-muted)] block">Location</span>
+                <span className="text-xs font-bold text-[var(--text-core)]">Diani Bazaar, Kenya</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Operating Hours</span>
-                <span className="text-xs font-bold font-mono text-emerald-500">9:00 AM &ndash; 3:00 AM Daily</span>
+                <span className="text-xs text-[var(--text-muted)] block">Operating Hours</span>
+                <span className="text-xs font-bold text-emerald-500">9:00 AM &ndash; 3:00 AM Daily</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Google Rating</span>
-                <span className="text-xs font-bold font-mono text-[var(--accent-gold)]">4.8 &bull; 200+ Reviews</span>
+                <span className="text-xs text-[var(--text-muted)] block">Google Rating</span>
+                <span className="text-xs font-bold text-[var(--accent-gold)]">4.8 &bull; 200+ Reviews</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">GA4 Pipeline</span>
-                <span className="text-xs font-bold font-mono text-[var(--text-core)]">G-FM29F5EBMR</span>
+                <span className="text-xs text-[var(--text-muted)] block">GA4 Pipeline</span>
+                <span className="text-xs font-bold text-[var(--text-core)]">G-FM29F5EBMR</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Production Status</span>
-                <span className="text-xs font-bold font-mono text-emerald-500 flex items-center gap-1">
+                <span className="text-xs text-[var(--text-muted)] block">Production Status</span>
+                <span className="text-xs font-bold text-emerald-500 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                   Live &amp; Converting
                 </span>
@@ -1194,9 +1162,7 @@ export default function ProjectPage({ params }: Props) {
                 <span>View Google Business Profile &amp; Reviews</span>
                 <span>↗</span>
               </a>
-              <Link href="/contact?service=website" className="text-xs font-mono text-[var(--accent-gold)] hover:underline ml-auto">
-                Request a hospitality growth consultation &rarr;
-              </Link>
+              <Link href="/contact?service=website" className="text-xs text-[var(--accent-gold-ink)] hover:underline ml-auto inline-flex items-center gap-1.5"><span>Request a hospitality growth consultation</span><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg></Link>
             </div>
           </div>
         </section>
@@ -1206,14 +1172,11 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                  EMPIRICAL PERFORMANCE DASHBOARD &bull; VERIFIED GA4 TELEMETRY
-                </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                   The Hard Data: 100% Pre-Arrival Acquisition &amp; High Conversion
                 </h2>
               </div>
-              <p className="text-xs text-[var(--text-muted)] font-mono max-w-md">
+              <p className="text-xs text-[var(--text-muted)] max-w-md">
                 Verified Google Analytics 4 performance report (May 10 &ndash; Oct 12, 2026). Zero paid ad spend.
               </p>
             </div>
@@ -1221,7 +1184,7 @@ export default function ProjectPage({ params }: Props) {
             {/* 4 Hero KPI Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Direct Online Bookings
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-emerald-500 block mb-2">
@@ -1233,7 +1196,7 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Google Organic Conversion
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold)] block mb-2">
@@ -1245,7 +1208,7 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Total Funnel Key Events
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold)] block mb-2">
@@ -1257,7 +1220,7 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Google Maps Rating
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--text-core)] block mb-2">
@@ -1279,9 +1242,9 @@ export default function ProjectPage({ params }: Props) {
               </p>
 
               <div className="overflow-x-auto">
-                <table className="w-full text-left text-xs font-mono border-collapse">
+                <table className="w-full text-left text-xs border-collapse">
                   <thead>
-                    <tr className="border-b border-[var(--border-subtle)] text-[var(--accent-gold)] uppercase tracking-wider">
+                    <tr className="border-b border-[var(--border-subtle)] text-[var(--accent-gold)]">
                       <th className="p-3">Session Source / Medium</th>
                       <th className="p-3">Sessions</th>
                       <th className="p-3">Key Events</th>
@@ -1340,7 +1303,7 @@ export default function ProjectPage({ params }: Props) {
             {/* Critical Insight Box: Why 100% Pre-Arrival Traffic Matters */}
             <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--accent-gold)]/30 ring-1 ring-[var(--accent-gold)]/20">
               <div className="flex items-start gap-4">
-                <span className="text-xl">💡</span>
+                <svg aria-hidden="true" className="w-5 h-5 text-[var(--accent-gold)] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" /></svg>
                 <div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">
                     The Strategic Reality: Why 100% Pre-Arrival Traffic is an Unfair Competitive Advantage
@@ -1358,9 +1321,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                CLOSED-LOOP GROWTH ENGINE
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 The Virtuous Hospitality Flywheel
               </h2>
@@ -1372,7 +1332,7 @@ export default function ProjectPage({ params }: Props) {
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-black text-[var(--accent-gold)] block mb-3">
+                  <span className="text-xs font-black text-[var(--accent-gold)] block mb-3">
                     STAGE 01
                   </span>
                   <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
@@ -1382,14 +1342,14 @@ export default function ProjectPage({ params }: Props) {
                     Physical table menus feature a 1-click Google Review QR code (share.google/Cgo4Oi5aYRHJUhrUy). Captures 5-star reviews while diners are actively savoring their meals.
                   </p>
                 </div>
-                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-[10px] font-mono text-[var(--accent-gold)] font-bold">
-                  200+ Verified Reviews &bull; 4.8★
+                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-xs text-[var(--accent-gold)] font-bold">
+                  200+ Verified Reviews &bull; 4.8 rating
                 </div>
               </div>
 
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-black text-[var(--accent-gold)] block mb-3">
+                  <span className="text-xs font-black text-[var(--accent-gold)] block mb-3">
                     STAGE 02
                   </span>
                   <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
@@ -1399,14 +1359,14 @@ export default function ProjectPage({ params }: Props) {
                     Google&apos;s algorithm heavily rewards review velocity and rating recency. Sizzlers rocketed to #1 on Google Maps and Local Pack for coastal steakhouse intent.
                   </p>
                 </div>
-                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-[10px] font-mono text-[var(--accent-gold)] font-bold">
+                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-xs text-[var(--accent-gold)] font-bold">
                   #1 Local Pack Visibility
                 </div>
               </div>
 
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-black text-[var(--accent-gold)] block mb-3">
+                  <span className="text-xs font-black text-[var(--accent-gold)] block mb-3">
                     STAGE 03
                   </span>
                   <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
@@ -1416,14 +1376,14 @@ export default function ProjectPage({ params }: Props) {
                     High-intent tourists and expats land on the ultra-fast web flagship. Dynamic opening hours (9 AM &ndash; 3 AM) eliminate hesitation; instant search lets them explore menus.
                   </p>
                 </div>
-                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-[10px] font-mono text-[var(--accent-gold)] font-bold">
+                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-xs text-[var(--accent-gold)] font-bold">
                   372 Organic + 296 Direct Sessions
                 </div>
               </div>
 
               <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-black text-[var(--accent-gold)] block mb-3">
+                  <span className="text-xs font-black text-[var(--accent-gold)] block mb-3">
                     STAGE 04
                   </span>
                   <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
@@ -1433,7 +1393,7 @@ export default function ProjectPage({ params }: Props) {
                     Diners configure party size, segmented time slots, and steak cuts in under 60 seconds. Formatted confirmation fires directly to management WhatsApp.
                   </p>
                 </div>
-                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-[10px] font-mono text-emerald-500 font-bold">
+                <div className="pt-4 mt-4 border-t border-[var(--border-subtle)] text-xs text-emerald-500 font-bold">
                   50+ Confirmed Table Bookings
                 </div>
               </div>
@@ -1446,9 +1406,6 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                  THE PRE-INTERVENTION REALITY
-                </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-6">
                   Great Food, But Digital Friction Was Leaking Revenue
                 </h2>
@@ -1458,17 +1415,17 @@ export default function ProjectPage({ params }: Props) {
 
                 <div className="space-y-4">
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ Zero Online Leads from Legacy Site
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Zero Online Leads from Legacy Site
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
-                      The previous website was outdated, slow, and lacked lead capture mechanisms&mdash;producing zero online reservations per month.
+                      The previous website was outdated, slow, and lacked lead capture mechanisms, producing zero online reservations per month.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ Late-Night Kitchen Confusion
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Late-Night Kitchen Confusion
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Diani tourists and night-owls were hesitant to travel late, unsure if the kitchen was open past 11:00 PM despite operating daily until 3:00 AM.
@@ -1476,8 +1433,8 @@ export default function ProjectPage({ params }: Props) {
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ Uncaptured In-Venue Customer Goodwill
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Uncaptured In-Venue Customer Goodwill
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Happy diners ate extraordinary meals but rarely searched Google Maps later to leave reviews, leaving their Google ranking underpowered.
@@ -1485,8 +1442,8 @@ export default function ProjectPage({ params }: Props) {
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ No Structured Social Video Content
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      No Structured Social Video Content
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Social media postings were sporadic and static, failing to capture the energy of Salsa Thursdays, Karaoke Saturdays, and sizzling steaks.
@@ -1497,7 +1454,7 @@ export default function ProjectPage({ params }: Props) {
 
               {/* Strategy Spotlight Card */}
               <div className="p-8 lg:p-10 rounded-3xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] ring-1 ring-[var(--accent-gold)]/20">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] block mb-2 font-bold">
+                <span className="text-xs text-[var(--accent-gold)] block mb-2 font-bold">
                   THE GOLDFISH INTERVENTION ARCHITECTURE
                 </span>
                 <h3 className="text-2xl font-black text-[var(--text-core)] mb-4">
@@ -1507,41 +1464,41 @@ export default function ProjectPage({ params }: Props) {
                   We engineered an interconnected dining ecosystem designed specifically for coastal Kenya&apos;s tourism dynamics and local night-economy:
                 </p>
 
-                <ul className="space-y-3 text-xs text-[var(--text-muted)] font-mono mb-8">
+                <ul className="space-y-3 text-xs text-[var(--text-muted)] mb-8">
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Sub-second mobile website with East Africa Time real-time clock</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Interactive WhatsApp booking engine with cut pre-ordering</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Client-side instant-search digital menu across 8 categories</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Physical table menus with dedicated Google Review QR flywheel</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>90-Day multi-platform short-form video reels engine</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Local SEO, GEO, and multi-lingual schema indexing</span>
                   </li>
                 </ul>
 
                 <div className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex items-center justify-between">
                   <div>
-                    <span className="text-[10px] font-mono uppercase text-[var(--text-muted)] block">Resulting Outcome</span>
-                    <span className="text-sm font-bold font-mono text-emerald-500">50+ Direct Table Bookings</span>
+                    <span className="text-xs text-[var(--text-muted)] block">Resulting Outcome</span>
+                    <span className="text-sm font-bold text-emerald-500">50+ Direct Table Bookings</span>
                   </div>
                   <div className="text-right">
-                    <span className="text-[10px] font-mono uppercase text-[var(--text-muted)] block">Commission Leakage</span>
-                    <span className="text-sm font-bold font-mono text-[var(--text-core)]">0% (All Direct)</span>
+                    <span className="text-xs text-[var(--text-muted)] block">Commission Leakage</span>
+                    <span className="text-sm font-bold text-[var(--text-core)]">0% (All Direct)</span>
                   </div>
                 </div>
               </div>
@@ -1554,14 +1511,14 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
+                <span className="text-eyebrow mb-2 block text-[var(--accent-gold)]">
                   CONTENT ENGINE &bull; 90-DAY 360° STRATEGY
                 </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                   Short-Form Video Engine &amp; Dining Psychology
                 </h2>
               </div>
-              <p className="text-xs text-[var(--text-muted)] font-mono max-w-md">
+              <p className="text-xs text-[var(--text-muted)] max-w-md">
                 Ongoing production of Reels, TikToks, YouTube Shorts, and GBP Posts calibrated against 5 distinct audience segments.
               </p>
             </div>
@@ -1570,7 +1527,7 @@ export default function ProjectPage({ params }: Props) {
             <div className="grid grid-cols-1 md:grid-cols-5 gap-4 mb-12">
               <div className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     Segment A
                   </span>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-2">Beach Tourists</h4>
@@ -1578,14 +1535,14 @@ export default function ProjectPage({ params }: Props) {
                     International &amp; domestic visitors in beach resorts searching &ldquo;best steak near me&rdquo;. Captured via geo-tagged reels and multi-lingual menu search.
                   </p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-[var(--text-muted)]">
+                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                   Multi-Lingual (EN/DE/FR/IT)
                 </div>
               </div>
 
               <div className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     Segment B
                   </span>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-2">Expats &amp; Long-Stays</h4>
@@ -1593,14 +1550,14 @@ export default function ProjectPage({ params }: Props) {
                     European retirees and remote workers seeking consistent quality. Converted via 28-day dry-aging story, Salsa Thursdays, and staff spotlights (Purity).
                   </p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-[var(--text-muted)]">
+                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                   28-Day Dry-Aged Cuts
                 </div>
               </div>
 
               <div className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     Segment C
                   </span>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-2">Kenyan Families</h4>
@@ -1608,14 +1565,14 @@ export default function ProjectPage({ params }: Props) {
                     Diani and Ukunda professionals and families. Motivated by authentic slow-roasted Nyama Choma, Sunday family dinners, and transparent KES pricing.
                   </p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-[var(--text-muted)]">
+                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                   Authentic Nyama Choma
                 </div>
               </div>
 
               <div className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     Segment D
                   </span>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-2">Nightlife Crowd</h4>
@@ -1623,22 +1580,22 @@ export default function ProjectPage({ params }: Props) {
                     Young professionals, dancers, and late diners. Converted via event hype (Salsa with Rutah, Karaoke with Kowa, DJ Ruzz) and 3 AM kitchen status.
                   </p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-emerald-500 font-bold">
+                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-xs text-emerald-500 font-bold">
                   Open Until 3:00 AM
                 </div>
               </div>
 
               <div className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                     Segment E
                   </span>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-2">Corporate &amp; Groups</h4>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                    Diving schools, Nairobi corporate retreats, and tour groups. Streamlined via group platters, seating coordinators, and zero-friction WhatsApp booking.
+                    Diving schools, Nairobi corporate retreats, and tour groups. Built around group platters, seating coordinators, and zero-friction WhatsApp booking.
                   </p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-[var(--text-muted)]">
+                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                   Large Group Platters
                 </div>
               </div>
@@ -1647,7 +1604,7 @@ export default function ProjectPage({ params }: Props) {
             {/* Video Content Pillars */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-xs font-mono font-bold text-[var(--accent-gold)] block mb-2">
+                <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                   CONTENT PILLAR 01
                 </span>
                 <h4 className="text-base font-bold text-[var(--text-core)] mb-2">
@@ -1659,7 +1616,7 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-xs font-mono font-bold text-[var(--accent-gold)] block mb-2">
+                <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                   CONTENT PILLAR 02
                 </span>
                 <h4 className="text-base font-bold text-[var(--text-core)] mb-2">
@@ -1671,7 +1628,7 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-xs font-mono font-bold text-[var(--accent-gold)] block mb-2">
+                <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                   CONTENT PILLAR 03
                 </span>
                 <h4 className="text-base font-bold text-[var(--text-core)] mb-2">
@@ -1690,14 +1647,11 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                  VERIFIED OMNICHANNEL FOOTPRINT
-                </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                   Live Production Channels &amp; Client Assets
                 </h2>
               </div>
-              <p className="text-xs text-[var(--text-muted)] font-mono max-w-md">
+              <p className="text-xs text-[var(--text-muted)] max-w-md">
                 Direct public links to Sizzlers&apos; active digital channels established and managed by Goldfish Marketing.
               </p>
             </div>
@@ -1707,130 +1661,130 @@ export default function ProjectPage({ params }: Props) {
                 href="https://www.sizzlerssteakhousediani.co.ke/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-all group flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">🌐 WEB FLAGSHIP</span>
+                    <span className="text-xs font-bold text-emerald-500">Web Flagship</span>
                     <span className="text-xs text-[var(--text-muted)] group-hover:text-[var(--accent-gold)] transition-colors">↗</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">sizzlerssteakhousediani.co.ke</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">Sub-1s mobile speed, dynamic hours sync, digital menu &amp; WhatsApp engine.</p>
+                  <p className="text-xs text-[var(--text-muted)]">Sub-1s mobile speed, dynamic hours sync, digital menu &amp; WhatsApp engine.</p>
                 </div>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] mt-4 block">Visit Live Website &rarr;</span>
+                <span className="text-xs text-[var(--accent-gold)] mt-4 block">Visit Live Website &rarr;</span>
               </a>
 
               <a
                 href="https://share.google/Cgo4Oi5aYRHJUhrUy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-all group flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)]">📍 GOOGLE REVIEWS</span>
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">Google Reviews</span>
                     <span className="text-xs text-[var(--text-muted)] group-hover:text-[var(--accent-gold)] transition-colors">↗</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">Google Maps CID &amp; Reviews</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">4.8★ across 200+ verified customer reviews driven by in-venue QR accelerator.</p>
+                  <p className="text-xs text-[var(--text-muted)]">4.8 rating across 200+ verified customer reviews driven by in-venue QR accelerator.</p>
                 </div>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] mt-4 block">View Review Modal &rarr;</span>
+                <span className="text-xs text-[var(--accent-gold)] mt-4 block">View Review Modal &rarr;</span>
               </a>
 
               <a
                 href="https://www.instagram.com/sizzlerssteakhouseandpub/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-all group flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-pink-500">📸 INSTAGRAM</span>
+                    <span className="text-xs font-bold text-pink-500">Instagram</span>
                     <span className="text-xs text-[var(--text-muted)] group-hover:text-[var(--accent-gold)] transition-colors">↗</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">@sizzlerssteakhouseandpub</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">High-definition reels of steaks, seafood, cocktails, and Salsa night energy.</p>
+                  <p className="text-xs text-[var(--text-muted)]">High-definition reels of steaks, seafood, cocktails, and Salsa night energy.</p>
                 </div>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] mt-4 block">Visit Instagram &rarr;</span>
+                <span className="text-xs text-[var(--accent-gold)] mt-4 block">Visit Instagram &rarr;</span>
               </a>
 
               <a
                 href="https://www.tiktok.com/@sizzlerssteakhousediani"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-all group flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--text-core)]">🎵 TIKTOK</span>
+                    <span className="text-xs font-bold text-[var(--text-core)]">TikTok</span>
                     <span className="text-xs text-[var(--text-muted)] group-hover:text-[var(--accent-gold)] transition-colors">↗</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">@sizzlerssteakhousediani</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">Short-form video clips of grill sears, dance crowds, and coastal vibes.</p>
+                  <p className="text-xs text-[var(--text-muted)]">Short-form video clips of grill sears, dance crowds, and coastal vibes.</p>
                 </div>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] mt-4 block">Visit TikTok &rarr;</span>
+                <span className="text-xs text-[var(--accent-gold)] mt-4 block">Visit TikTok &rarr;</span>
               </a>
 
               <a
                 href="https://www.facebook.com/sizzlersteakhousediani"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-all group flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-blue-500">📘 FACEBOOK</span>
+                    <span className="text-xs font-bold text-blue-500">Facebook</span>
                     <span className="text-xs text-[var(--text-muted)] group-hover:text-[var(--accent-gold)] transition-colors">↗</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">Sizzlers Steakhouse Diani</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">Weekly event announcements, DJ schedules, and expat community engagement.</p>
+                  <p className="text-xs text-[var(--text-muted)]">Weekly event announcements, DJ schedules, and expat community engagement.</p>
                 </div>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] mt-4 block">Visit Facebook &rarr;</span>
+                <span className="text-xs text-[var(--accent-gold)] mt-4 block">Visit Facebook &rarr;</span>
               </a>
 
               <a
                 href="https://www.youtube.com/@sizzlerssteakhousediani"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-all group flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-red-500">🎥 YOUTUBE SHORTS</span>
+                    <span className="text-xs font-bold text-red-500">YouTube Shorts</span>
                     <span className="text-xs text-[var(--text-muted)] group-hover:text-[var(--accent-gold)] transition-colors">↗</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">@sizzlerssteakhousediani</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">YouTube Shorts indexing restaurant ambiance and culinary craftsmanship.</p>
+                  <p className="text-xs text-[var(--text-muted)]">YouTube Shorts indexing restaurant ambiance and culinary craftsmanship.</p>
                 </div>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] mt-4 block">Visit YouTube Channel &rarr;</span>
+                <span className="text-xs text-[var(--accent-gold)] mt-4 block">Visit YouTube Channel &rarr;</span>
               </a>
 
               <a
                 href="https://www.tripadvisor.com/Restaurant_Review-g775870-d10129219-Reviews-Sizzlers_Steak_House_Pub-Diani_Beach_Coast_Province.html"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-all group flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)] transition-colors group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">🌟 TRIPADVISOR</span>
+                    <span className="text-xs font-bold text-emerald-500">TripAdvisor</span>
                     <span className="text-xs text-[var(--text-muted)] group-hover:text-[var(--accent-gold)] transition-colors">↗</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">Ranked #18 of 83 Restaurants</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">4.8★ rating attracting high-net-worth foreign holidaymakers.</p>
+                  <p className="text-xs text-[var(--text-muted)]">4.8 rating rating attracting high-net-worth foreign holidaymakers.</p>
                 </div>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] mt-4 block">View TripAdvisor &rarr;</span>
+                <span className="text-xs text-[var(--accent-gold)] mt-4 block">View TripAdvisor &rarr;</span>
               </a>
 
               <div className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)]">⚡ DEVOPS PIPELINE</span>
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">DevOps Pipeline</span>
                   </div>
                   <h4 className="text-sm font-bold text-[var(--text-core)] mb-1">deploy.py Differential Deployer</h4>
-                  <p className="text-[11px] text-[var(--text-muted)]">Autonomous Python FTP deployer with size-hash verification for zero-downtime updates.</p>
+                  <p className="text-xs text-[var(--text-muted)]">Autonomous Python FTP deployer with size-hash verification for zero-downtime updates.</p>
                 </div>
-                <span className="text-[10px] font-mono text-emerald-500 font-bold mt-4 block">● Autonomous CI/CD</span>
+                <span className="text-xs text-emerald-500 font-bold mt-4 block">● Autonomous CI/CD</span>
               </div>
             </div>
           </div>
@@ -1840,9 +1794,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                ENGINEERING SPECIFICATION &bull; FULL-STACK CAPABILITIES
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 The 6 Engineering &amp; Growth Pillars
               </h2>
@@ -1855,7 +1806,7 @@ export default function ProjectPage({ params }: Props) {
               {/* Pillar 1 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Pillar 01 &bull; Direct FinTech
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -1864,7 +1815,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     In East Africa, clunky booking forms cause high drop-offs. We engineered an interactive 1&ndash;10 party selector, custom dynamic inputs for groups, segmented time picker (Morning 9&ndash;11 AM through After Midnight 12&ndash;2 AM), and dietary/steak-cut pre-order options.
                   </p>
-                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)]">
                     <li>&bull; Auto-formats branded WhatsApp message</li>
                     <li>&bull; Fires directly to management (+254 718 690 195)</li>
                     <li>&bull; 100% direct booking with zero commission leakage</li>
@@ -1875,7 +1826,7 @@ export default function ProjectPage({ params }: Props) {
               {/* Pillar 2 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Pillar 02 &bull; Timezone Logic
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -1884,7 +1835,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     JavaScript engine synced to East Africa Time (UTC+3) calculating live operating status against their unique 9:00 AM &ndash; 3:00 AM hours. Dynamically toggles between a pulsing green &ldquo;Open Now &bull; Until 3:00 AM&rdquo; badge and an amber badge, eliminating diner hesitation.
                   </p>
-                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)]">
                     <li>&bull; Eliminates late-night diner hesitation</li>
                     <li>&bull; Accurately handles midnight date transitions</li>
                     <li>&bull; Informs guests reservations remain open 24/7</li>
@@ -1895,7 +1846,7 @@ export default function ProjectPage({ params }: Props) {
               {/* Pillar 3 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Pillar 03 &bull; Menu Architecture
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -1904,7 +1855,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Zero-lag, client-side searchable menu across 8 culinary categories (Sizzling Specials, Nyama Choma, Coastal Seafood, Bitings, Cocktails, Beers, Spirits, Desserts). Diners filter by typing; jump-scroll navigation bar enables instant category switching, with high-res offline PDF backup.
                   </p>
-                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)]">
                     <li>&bull; Client-side instant filtering as diner types</li>
                     <li>&bull; Sticky category jump-scroll navigation</li>
                     <li>&bull; Dual delivery: Web app + offline PDF backup</li>
@@ -1915,7 +1866,7 @@ export default function ProjectPage({ params }: Props) {
               {/* Pillar 4 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Pillar 04 &bull; Visual Identity
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -1924,10 +1875,10 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Engineered an upscale steakhouse aesthetic using deep charcoal foundations (#141414), rich ember crimson accents (#9C2A2A), warm gold highlights (#D4A017), and lush emerald conversion elements. Editorial typography pairing Playfair Display with modern Montserrat.
                   </p>
-                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)]">
                     <li>&bull; High-contrast mobile readability</li>
                     <li>&bull; Event showcase hub for weekly nights</li>
-                    <li>&bull; Prominent 4.8★ Google Review trust badge</li>
+                    <li>&bull; Prominent 4.8 rating Google Review trust badge</li>
                   </ul>
                 </div>
               </div>
@@ -1935,7 +1886,7 @@ export default function ProjectPage({ params }: Props) {
               {/* Pillar 5 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Pillar 05 &bull; GEO &amp; Schema
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -1944,7 +1895,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Rich JSON-LD structured data indexing Restaurant schema with exact geo-coordinates (-4.296366, 39.5825372), MenuItem schemas with KES pricing, Event schema for weekly Salsa/Karaoke nights, and multi-lingual hreflang (en, de, fr, it) targeting European tourists.
                   </p>
-                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)]">
                     <li>&bull; Verified entity in ChatGPT &amp; Gemini AI</li>
                     <li>&bull; Tourist FAQ schema answering tuk-tuk landmarks</li>
                     <li>&bull; Clean Apache .htaccess canonicalization</li>
@@ -1955,7 +1906,7 @@ export default function ProjectPage({ params }: Props) {
               {/* Pillar 6 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Pillar 06 &bull; DevOps &amp; Analytics
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -1964,7 +1915,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Integrated GA4 event telemetry (G-FM29F5EBMR) measuring phone calls, WhatsApp bookings, form submits, and menu views. Engineered deploy.py, a custom Python FTP deployer performing size-hash checks on binary media to push code updates to production in seconds.
                   </p>
-                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1.5 text-xs text-[var(--text-muted)]">
                     <li>&bull; Granular event conversion instrumentation</li>
                     <li>&bull; Differential asset hashing for rapid deploys</li>
                     <li>&bull; Automated WebP conversion &amp; fetchpriority</li>
@@ -1979,9 +1930,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                MEASURABLE ROI &bull; TANGIBLE OUTCOMES
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 Before Goldfish vs. Delivered Reality
               </h2>
@@ -1993,7 +1941,7 @@ export default function ProjectPage({ params }: Props) {
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs border-collapse">
                 <thead>
-                  <tr className="border-b border-[var(--border-subtle)] text-[var(--accent-gold)] uppercase tracking-wider font-mono">
+                  <tr className="border-b border-[var(--border-subtle)] text-[var(--accent-gold)]">
                     <th className="p-4">Operational Domain</th>
                     <th className="p-4">Legacy Pre-Intervention State</th>
                     <th className="p-4">Goldfish Engineered Solution</th>
@@ -2002,40 +1950,40 @@ export default function ProjectPage({ params }: Props) {
                 </thead>
                 <tbody className="divide-y divide-[var(--border-subtle)] text-[var(--text-muted)]">
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Table Reservations</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Table Reservations</td>
                     <td className="p-4">0 online reservations/month from outdated site.</td>
                     <td className="p-4">Frictionless WhatsApp booking engine with party size, time slot, and cut selector.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">50+ confirmed direct table bookings.</td>
+                    <td className="p-4 font-bold text-emerald-500">50+ confirmed direct table bookings.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Google Search Ranking</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Google Search Ranking</td>
                     <td className="p-4">Invisible on Google Local Pack; stagnant reviews.</td>
                     <td className="p-4">In-venue QR review accelerator + local SEO &amp; GEO schema architecture.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">#1 Local Pack rank &bull; 123 organic key events.</td>
+                    <td className="p-4 font-bold text-emerald-500">#1 Local Pack rank &bull; 123 organic key events.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Menu Exploration</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Menu Exploration</td>
                     <td className="p-4">Static, non-searchable, heavy mobile load.</td>
                     <td className="p-4">Client-side instant-search digital menu across 8 culinary categories.</td>
-                    <td className="p-4 font-bold text-[var(--accent-gold)] font-mono">Sub-1s search speed &bull; 1m 12s avg session.</td>
+                    <td className="p-4 font-bold text-[var(--accent-gold)]">Sub-1s search speed &bull; 1m 12s avg session.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">In-Venue Dining Bridge</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">In-Venue Dining Bridge</td>
                     <td className="p-4">No digital interaction; reviews rarely left.</td>
                     <td className="p-4">Physical table menus with 1-click Google Review QR code.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">4.8★ rating across 200+ verified reviews.</td>
+                    <td className="p-4 font-bold text-emerald-500">4.8 rating rating across 200+ verified reviews.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Social Media Growth</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Social Media Growth</td>
                     <td className="p-4">Irregular static photos, low engagement.</td>
                     <td className="p-4">90-Day multi-channel short-form video reels (Instagram, TikTok, YouTube Shorts, GBP).</td>
-                    <td className="p-4 font-bold text-[var(--accent-gold)] font-mono">Packed weekly Salsa &amp; Karaoke event nights.</td>
+                    <td className="p-4 font-bold text-[var(--accent-gold)]">Packed weekly Salsa &amp; Karaoke event nights.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">AI Discoverability (GEO)</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">AI Discoverability (GEO)</td>
                     <td className="p-4">Zero citations in AI engines.</td>
                     <td className="p-4">Restaurant, Menu, GeoCoordinates, and Event JSON-LD schema markup.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">Empirical ChatGPT AI-assistant sessions &amp; lead.</td>
+                    <td className="p-4 font-bold text-emerald-500">Empirical ChatGPT AI-assistant sessions &amp; lead.</td>
                   </tr>
                 </tbody>
               </table>
@@ -2046,9 +1994,6 @@ export default function ProjectPage({ params }: Props) {
         {/* ═══ 9. EXECUTIVE CTA FOR RESTAURANT & HOSPITALITY BRANDS ═══ */}
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)]">
           <div className="max-w-4xl mx-auto text-center">
-            <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-              EXECUTIVE ADVISORY &bull; HOSPITALITY CONSULTATION
-            </span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
               Ready to turn your dining venue into a direct-booking powerhouse?
             </h2>
@@ -2057,12 +2002,7 @@ export default function ProjectPage({ params }: Props) {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link
-                href="/contact?service=website"
-                className="btn-primary text-xs py-3.5 px-8 shadow-sm w-full sm:w-auto text-center"
-              >
-                Discuss a custom restaurant ecosystem &rarr;
-              </Link>
+              <Link href="/contact?service=website" className="btn-primary text-xs py-3.5 px-8 shadow-sm w-full sm:w-auto text-center inline-flex items-center justify-center gap-2"><span>Discuss a custom restaurant ecosystem</span><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg></Link>
               <a
                 href={buildWhatsAppUrl("Hi Malack, I read the Sizzlers Steakhouse case study and would like to discuss our restaurant's digital booking and review ecosystem")}
                 target="_blank"
@@ -2074,8 +2014,8 @@ export default function ProjectPage({ params }: Props) {
               </a>
             </div>
 
-            <p className="text-[11px] font-mono text-[var(--text-muted)] mt-6">
-              Based in Diani, Kwale County &bull; Working with hospitality brands across coastal Kenya &bull; Direct founder access
+            <p className="text-xs text-[var(--text-muted)] mt-6">
+              Based in Diani, Kwale County, serving hospitality brands across coastal Kenya with direct founder access.
             </p>
           </div>
         </section>
@@ -2163,7 +2103,7 @@ export default function ProjectPage({ params }: Props) {
         {/* ═══ 1. HERO & EXECUTIVE METADATA ═══ */}
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
-            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-mono text-[var(--text-muted)] mb-6">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-6">
               <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
               <span>/</span>
               <Link href="/portfolio" className="hover:text-[var(--accent-gold)] transition-colors">Work</Link>
@@ -2172,12 +2112,12 @@ export default function ProjectPage({ params }: Props) {
             </nav>
 
             <div className="flex flex-wrap items-center gap-3 mb-4">
-              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-mono uppercase tracking-wider font-bold text-emerald-400">
+              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs font-bold text-emerald-400">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                Production Live &bull; Phase 1 + Phase 2 Expansion (32 Commits, 8,300+ Additions)
+                Production Live: Phase 1 & Phase 2 Expansion (32 Commits, 8,300+ Additions)
               </span>
-              <span className="text-[11px] font-mono uppercase tracking-wider font-bold text-[var(--accent-gold)]">
-                MULTI-PROPERTY HOSPITALITY &bull; ENTERPRISE PMS &bull; DIANI &amp; UKUNDA, KENYA
+              <span className="text-xs font-bold text-[var(--accent-gold)]">
+                Multi-Property Hospitality, Diani &amp; Ukunda, Kenya
               </span>
             </div>
 
@@ -2192,16 +2132,16 @@ export default function ProjectPage({ params }: Props) {
             {/* 6 Key Phase 2 Milestone Badges */}
             <div className="flex flex-wrap gap-2.5 mb-8">
               {[
-                '🚀 2-Column Reservation Command Center',
-                '🌴 Fit Nation 83-Guest Mega Retreat Case Study',
-                '📊 Interactive SEO Telemetry Dashboard (/seo-matrix)',
-                '📸 89+ Geo-Tagged Architectural Photographs',
-                '⚡ Live CRM Sync & Pesapal IPN Gateway',
-                '🧪 100% Clean Code Automated Test Suite Pass',
+                '2-Column Reservation Command Center',
+                'Fit Nation 83-Guest Mega Retreat Case Study',
+                'Interactive SEO Telemetry Dashboard (/seo-matrix)',
+                '89+ Geo-Tagged Architectural Photographs',
+                'Live CRM Sync & Pesapal IPN Gateway',
+                '100% Clean Code Automated Test Suite Pass',
               ].map((badge, idx) => (
                 <span
                   key={idx}
-                  className="px-3.5 py-1.5 rounded-full text-xs font-mono font-semibold bg-[var(--bg-surface)] border border-[var(--accent-gold)]/30 text-[var(--text-core)] shadow-sm"
+                  className="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[var(--bg-surface)] border border-[var(--accent-gold)]/30 text-[var(--text-core)] shadow-sm"
                 >
                   {badge}
                 </span>
@@ -2211,28 +2151,28 @@ export default function ProjectPage({ params }: Props) {
             {/* Executive Badges Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] mb-8">
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Managing Directors</span>
-                <span className="text-xs font-bold font-mono text-[var(--text-core)]">Peter &amp; Terri Gitahi</span>
+                <span className="text-xs text-[var(--text-muted)] block">Managing Directors</span>
+                <span className="text-xs font-bold text-[var(--text-core)]">Peter &amp; Terri Gitahi</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Portfolio Scale</span>
-                <span className="text-xs font-bold font-mono text-emerald-500">4 Properties &bull; 65+ Units</span>
+                <span className="text-xs text-[var(--text-muted)] block">Portfolio Scale</span>
+                <span className="text-xs font-bold text-emerald-500">4 Properties &bull; 65+ Units</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Group Proof</span>
-                <span className="text-xs font-bold font-mono text-[var(--accent-gold)]">83-Guest Fit Nation Retreat</span>
+                <span className="text-xs text-[var(--text-muted)] block">Group Proof</span>
+                <span className="text-xs font-bold text-[var(--accent-gold)]">83-Guest Fit Nation Retreat</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Core Engine</span>
-                <span className="text-xs font-bold font-mono text-[var(--accent-gold)]">Next.js 14 4-Role PMS</span>
+                <span className="text-xs text-[var(--text-muted)] block">Core Engine</span>
+                <span className="text-xs font-bold text-[var(--accent-gold)]">Next.js 14 4-Role PMS</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Telemetry &amp; SEO</span>
-                <span className="text-xs font-bold font-mono text-[var(--text-core)]">/seo-matrix &bull; GA4 &amp; GSC</span>
+                <span className="text-xs text-[var(--text-muted)] block">Telemetry &amp; SEO</span>
+                <span className="text-xs font-bold text-[var(--text-core)]">/seo-matrix &bull; GA4 &amp; GSC</span>
               </div>
               <div>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block">Production Status</span>
-                <span className="text-xs font-bold font-mono text-emerald-500 flex items-center gap-1.5">
+                <span className="text-xs text-[var(--text-muted)] block">Production Status</span>
+                <span className="text-xs font-bold text-emerald-500 flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                   Live in Production
                 </span>
@@ -2267,9 +2207,7 @@ export default function ProjectPage({ params }: Props) {
                 <span>Direct Hospitality Advisory</span>
                 <span>↗</span>
               </a>
-              <Link href="/contact?service=website" className="text-xs font-mono text-[var(--accent-gold)] hover:underline ml-auto">
-                Request a multi-property architecture audit &rarr;
-              </Link>
+              <Link href="/contact?service=website" className="text-xs text-[var(--accent-gold-ink)] hover:underline ml-auto inline-flex items-center gap-1.5"><span>Request a multi-property architecture audit</span><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg></Link>
             </div>
           </div>
         </section>
@@ -2279,14 +2217,14 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
+                <span className="text-eyebrow mb-2 block text-[var(--accent-gold)]">
                   MULTI-PROPERTY PORTFOLIO &bull; 89+ EXIF GEO-TAGGED WEBP ASSETS
                 </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                   Four Distinct Properties Unified Under One Brand Hub
                 </h2>
               </div>
-              <p className="text-xs text-[var(--text-muted)] font-mono max-w-md">
+              <p className="text-xs text-[var(--text-muted)] max-w-md">
                 Each property features dedicated architectural WebP photography with embedded EXIF GPS coordinates and syncs directly with the 2-Column Command Center and Beakim CRM.
               </p>
             </div>
@@ -2296,20 +2234,20 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">28 UNITS &bull; 2 POOLS</span>
-                    <span className="text-[10px] font-mono text-[var(--accent-gold)]">43 New WebP Assets</span>
+                    <span className="text-xs font-bold text-emerald-500">28 UNITS &bull; 2 POOLS</span>
+                    <span className="text-xs text-[var(--accent-gold)]">43 New WebP Assets</span>
                   </div>
                   <h3 className="text-lg font-bold text-[var(--text-core)] mb-2">Beakim Beach Darad</h3>
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     The flagship resort location on Diani Beach Road featuring twin swimming pools, deluxe studio curved balconies, poolside loungers, garden verandas, ensuite marble baths, and 2-bedroom family cottages.
                   </p>
-                  <ul className="space-y-1 text-[11px] text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1 text-xs text-[var(--text-muted)]">
                     <li>&bull; 43 geo-tagged high-res WebP photos</li>
                     <li>&bull; EXIF GPS: -4.2825, 39.5890</li>
                     <li>&bull; Twin pools &amp; chef banquet capacity</li>
                   </ul>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                   <span className="text-[var(--accent-gold)] font-bold">beakim-darad.html</span>
                   <span className="text-emerald-500 font-bold">● Production Live</span>
                 </div>
@@ -2319,20 +2257,20 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">14 UNITS &bull; SEMINAR HALL</span>
-                    <span className="text-[10px] font-mono text-[var(--accent-gold)]">33 New WebP Assets</span>
+                    <span className="text-xs font-bold text-emerald-500">14 UNITS &bull; SEMINAR HALL</span>
+                    <span className="text-xs text-[var(--accent-gold)]">33 New WebP Assets</span>
                   </div>
                   <h3 className="text-lg font-bold text-[var(--text-core)] mb-2">Diani Darling Cottages</h3>
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Boutique holiday cottages and corporate retreat hub featuring deluxe kitchenette studios, private balconies, corporate event seminar halls, executive boardroom, clubhouse, solar carports, and communal chef kitchen.
                   </p>
-                  <ul className="space-y-1 text-[11px] text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1 text-xs text-[var(--text-muted)]">
                     <li>&bull; 33 geo-tagged high-res WebP photos</li>
                     <li>&bull; EXIF GPS: -4.2796, 39.5936</li>
                     <li>&bull; Corporate boardroom &amp; seminar hall</li>
                   </ul>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                   <span className="text-[var(--accent-gold)] font-bold">diani-darling.html</span>
                   <span className="text-emerald-500 font-bold">● Production Live</span>
                 </div>
@@ -2342,20 +2280,20 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">3 COTTAGES &bull; 2-BED</span>
-                    <span className="text-[10px] font-mono text-[var(--accent-gold)]">13 Assets &bull; 7-Stage Arc</span>
+                    <span className="text-xs font-bold text-emerald-500">3 Cottages (2-Bed)</span>
+                    <span className="text-xs text-[var(--accent-gold)]">13 Assets, 7-Stage Arc</span>
                   </div>
                   <h3 className="text-lg font-bold text-[var(--text-core)] mb-2">Tower Cottages</h3>
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Spacious, fully-furnished 2-bedroom self-catering cottages near Naivas Ukunda, restructured in Phase 2 into a <strong className="text-[var(--text-core)]">7-Stage Architectural Arrival Story Arc (#arrival-story)</strong> from gate entrance to master bedroom.
                   </p>
-                  <ul className="space-y-1 text-[11px] text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1 text-xs text-[var(--text-muted)]">
                     <li>&bull; 7-Stage Architectural Arrival Arc</li>
                     <li>&bull; 13 curated WebP catalog photos</li>
                     <li>&bull; Multi-bedroom family &amp; convoy stays</li>
                   </ul>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                   <span className="text-[var(--accent-gold)] font-bold">tower-cottages.html</span>
                   <span className="text-emerald-500 font-bold">● Production Live</span>
                 </div>
@@ -2365,20 +2303,20 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">20 UNITS &bull; CONVOY BLOCKS</span>
-                    <span className="text-[10px] font-mono text-[var(--text-muted)]">Group &amp; Monthly</span>
+                    <span className="text-xs font-bold text-emerald-500">20 UNITS &bull; CONVOY BLOCKS</span>
+                    <span className="text-xs text-[var(--text-muted)]">Group &amp; Monthly</span>
                   </div>
                   <h3 className="text-lg font-bold text-[var(--text-core)] mb-2">Beakim Apartments</h3>
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
-                    Modern 20-unit residential and group accommodation complex serving monthly corporate leases as well as large convoy overflow—proven during the landmark 83-guest Fit Nation Kenya road-trip retreat.
+                    Modern 20-unit residential and group accommodation complex serving monthly corporate leases as well as large convoy overflow, proven during the landmark 83-guest Fit Nation Kenya road-trip retreat.
                   </p>
-                  <ul className="space-y-1 text-[11px] text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-1 text-xs text-[var(--text-muted)]">
                     <li>&bull; 10-unit group retreat block bookings</li>
                     <li>&bull; Long-term monthly tenancy agreements</li>
                     <li>&bull; Secure gated fleet &amp; convoy parking</li>
                   </ul>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                   <span className="text-[var(--accent-gold)] font-bold">Group &amp; Lease Hub</span>
                   <span className="text-emerald-500 font-bold">● Production Live</span>
                 </div>
@@ -2392,7 +2330,7 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Unified Inventory
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-emerald-500 block mb-2">
@@ -2404,19 +2342,19 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Large-Group Authority
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold)] block mb-2">
                   83+ Guests
                 </span>
                 <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                  Fit Nation Kenya mega-retreat hosted across 3 Beakim properties, documented with 10 master photographs on <code className="text-[11px] text-[var(--text-core)]">/insights</code>.
+                  Fit Nation Kenya mega-retreat hosted across 3 Beakim properties, documented with 10 master photographs on <code className="text-xs text-[var(--text-core)]">/insights</code>.
                 </p>
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Geo-Tagged Visuals
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold)] block mb-2">
@@ -2428,7 +2366,7 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Reclaimed Margin
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-emerald-500 block mb-2">
@@ -2440,43 +2378,43 @@ export default function ProjectPage({ params }: Props) {
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Collision Prevention
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-emerald-500 block mb-2">
                   0%
                 </span>
                 <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                  Double-booking date collisions eliminated via mathematical half-open interval engine <code className="text-[11px] text-[var(--text-core)]">[checkIn, checkOut)</code>.
+                  Double-booking date collisions eliminated via mathematical half-open interval engine <code className="text-xs text-[var(--text-core)]">[checkIn, checkOut)</code>.
                 </p>
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Silent CRM Sync
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold)] block mb-2">
                   3,500ms
                 </span>
                 <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                  Non-blocking <code className="text-[11px] text-[var(--text-core)]">AbortController</code> background dispatch to CRM inquiry API with fail-safe WhatsApp handoff.
+                  Non-blocking <code className="text-xs text-[var(--text-core)]">AbortController</code> background dispatch to CRM inquiry API with fail-safe WhatsApp handoff.
                 </p>
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Clean Code Suite
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-emerald-500 block mb-2">
                   10/10 Pass
                 </span>
                 <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                  Zero-dependency <code className="text-[11px] text-[var(--text-core)]">node:assert</code> unit test suites verifying reservation math, +254 normalization, and CRM payloads.
+                  Zero-dependency <code className="text-xs text-[var(--text-core)]">node:assert</code> unit test suites verifying reservation math, +254 normalization, and CRM payloads.
                 </p>
               </div>
 
               <div className="card-brand p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)] block mb-1">
+                <span className="text-xs text-[var(--text-muted)] block mb-1">
                   Phase 2 Velocity
                 </span>
                 <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold)] block mb-2">
@@ -2495,10 +2433,10 @@ export default function ProjectPage({ params }: Props) {
                   Production Ecosystem: Canonical Brand Hub + Next.js 14 CRM + Interactive SEO Portal
                 </h4>
                 <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
-                  Standardized on <strong className="text-[var(--text-core)]">www.beakimhospitalitygroup.co.ke</strong> with Vercel clean URLs, 308 permanent redirects, verified Google Search Console indexing, and active GA4 tracking (<code className="text-[11px] text-[var(--accent-gold)]">G-T5E3SNGQZC</code>).
+                  Standardized on <strong className="text-[var(--text-core)]">www.beakimhospitalitygroup.co.ke</strong> with Vercel clean URLs, 308 permanent redirects, verified Google Search Console indexing, and active GA4 tracking (<code className="text-xs text-[var(--accent-gold)]">G-T5E3SNGQZC</code>).
                 </p>
               </div>
-              <span className="px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-emerald-500/10 border border-emerald-500/30 text-emerald-500 shrink-0">
+              <span className="px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-500/10 border border-emerald-500/30 text-emerald-500 shrink-0">
                 ● GSC &amp; GA4 Verified Live
               </span>
             </div>
@@ -2510,9 +2448,6 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                  THE PRE-INTERVENTION REALITY
-                </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-6">
                   65+ Units, But Disconnected Systems Were Causing Operational Friction
                 </h2>
@@ -2522,8 +2457,8 @@ export default function ProjectPage({ params }: Props) {
 
                 <div className="space-y-4">
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ Disjointed Brand Identity &amp; Scattered Inquiries
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Disjointed Brand Identity &amp; Scattered Inquiries
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Properties operated as disconnected names with no central brand umbrella. Prospective guests looking at Darad had no visibility into Diani Darling or Tower Cottages.
@@ -2531,8 +2466,8 @@ export default function ProjectPage({ params }: Props) {
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ Spreadsheets Vulnerable to Double-Bookings
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Spreadsheets Vulnerable to Double-Bookings
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Walk-ins, WhatsApp chats, and phone reservations were tracked on disparate manual spreadsheets, leaving high-season dates vulnerable to catastrophic double-bookings.
@@ -2540,8 +2475,8 @@ export default function ProjectPage({ params }: Props) {
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ Severe Mobile Lag from 50MB+ Uncompressed Media
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Severe Mobile Lag from 50MB+ Uncompressed Media
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Drone footage and high-res camera photos were uploaded raw (some single images over 6MB), crippling mobile page speed on coastal Kenyan 3G/4G networks.
@@ -2549,8 +2484,8 @@ export default function ProjectPage({ params }: Props) {
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      ⚠️ Likoni Ferry Bottleneck Misunderstandings
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Likoni Ferry Bottleneck Misunderstandings
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Inbound Nairobi and international tourists arriving via the SGR train at Miritini feared the notorious Likoni ferry delays, unaware of the new direct Dongo Kundu bypass highway.
@@ -2561,7 +2496,7 @@ export default function ProjectPage({ params }: Props) {
 
               {/* Solution Overview Card */}
               <div className="p-8 lg:p-10 rounded-3xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] ring-1 ring-[var(--accent-gold)]/20">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] block mb-2 font-bold">
+                <span className="text-xs text-[var(--accent-gold)] block mb-2 font-bold">
                   THE GOLDFISH SOLUTION (PHASE 1 + PHASE 2)
                 </span>
                 <h3 className="text-2xl font-black text-[var(--text-core)] mb-4">
@@ -2571,45 +2506,45 @@ export default function ProjectPage({ params }: Props) {
                   Across Phase 1 and Phase 2, we engineered an end-to-end multi-property digital ecosystem that bridges public-facing discovery and large-group authority with an airtight private property management system:
                 </p>
 
-                <ul className="space-y-3 text-xs text-[var(--text-muted)] font-mono mb-8">
+                <ul className="space-y-3 text-xs text-[var(--text-muted)] mb-8">
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Luxury 2-Column Reservation Command Center (+KSh 1,000/day B&amp;B add-on)</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Silent background CRM sync (3,500ms AbortController) + WhatsApp handoff</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Diani Insights hub &amp; 83-guest Fit Nation mega-retreat case study</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Interactive Client SEO Telemetry Portal (/seo-matrix) + GSC &amp; GA4</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>89+ EXIF GPS-tagged WebP photos &amp; 7-Stage Architectural Arrival Arc</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Next.js 14 4-Role PMS, AES-256 datastore &amp; Pesapal IPN webhook</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-500 font-bold">✔</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
                     <span>Robert C. Martin Clean Code refactor + 10/10 automated unit test suite</span>
                   </li>
                 </ul>
 
                 <div className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex items-center justify-between">
                   <div>
-                    <span className="text-[10px] font-mono uppercase text-[var(--text-muted)] block">Units Under Management</span>
-                    <span className="text-sm font-bold font-mono text-emerald-500">65+ Accommodation Units</span>
+                    <span className="text-xs text-[var(--text-muted)] block">Units Under Management</span>
+                    <span className="text-sm font-bold text-emerald-500">65+ Accommodation Units</span>
                   </div>
                   <div className="text-right">
-                    <span className="text-[10px] font-mono uppercase text-[var(--text-muted)] block">Phase 2 Expansion</span>
-                    <span className="text-sm font-bold font-mono text-[var(--text-core)]">32 Commits &bull; 8,300+ Lines</span>
+                    <span className="text-xs text-[var(--text-muted)] block">Phase 2 Expansion</span>
+                    <span className="text-sm font-bold text-[var(--text-core)]">32 Commits &bull; 8,300+ Lines</span>
                   </div>
                 </div>
               </div>
@@ -2621,14 +2556,14 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl mb-14">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
+              <span className="text-eyebrow mb-2 block text-[var(--accent-gold)]">
                 PHASE 2 EXPANSION (OCTOBER 2026) &bull; 32 ENGINEERING COMMITS
               </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 Transforming Beakim From a Booking Site into a Complete Hospitality Ecosystem
               </h2>
               <p className="text-sm text-[var(--text-muted)] font-light leading-relaxed">
-                Following the initial launch of the property landing pages, our engineering team executed a 32-commit, 8,300+ line expansion across six specialized pillars—delivering interactive reservation customization, large-group retreat authority, verifiable search telemetry, and automated Clean Code testing.
+                Following the initial launch of the property landing pages, our engineering team executed a 32-commit, 8,300+ line expansion across six specialized pillars, delivering interactive reservation customization, large-group retreat authority, verifiable search telemetry, and automated Clean Code testing.
               </p>
             </div>
 
@@ -2637,10 +2572,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider">
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">
                       Pillar 01 &bull; Booking Conversion
                     </span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">Live CRM Sync</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">Live CRM Sync</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     Luxury 2-Column Reservation Command Center
@@ -2648,7 +2583,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Replaced standard form inputs across <code className="text-[var(--text-core)]">index.html</code>, <code className="text-[var(--text-core)]">beakim-darad.html</code>, <code className="text-[var(--text-core)]">diani-darling.html</code>, and <code className="text-[var(--text-core)]">tower-cottages.html</code> with an interactive 2-column command console:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; <strong className="text-[var(--text-core)]">Interactive Residence Cards (.residence-card):</strong> Direct visual unit selection with active state borders, radio sync, and full keyboard accessibility (Enter/Space).</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">Real-Time Coastal Breakfast Add-On:</strong> Built-in +KSh 1,000/person/day calculation updating stay totals instantaneously.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">Stay Preferences Picker:</strong> One-tap tags for early SGR train bag drop, secure gated parking, airport meet &amp; greet, and personal chef services.</li>
@@ -2661,18 +2596,18 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider">
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">
                       Pillar 02 &bull; Brand &amp; Content Engine
                     </span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">83+ Guests Hosted</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">83+ Guests Hosted</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     Diani Insights &amp; Fit Nation 83-Guest Retreat Case Study
                   </h3>
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
-                    Launched an editorial journal and case-study hub (<code className="text-[var(--text-core)]">insights.html</code> with seamless 308 redirect from <code className="text-[var(--text-core)]">/blog</code> to <code className="text-[var(--text-core)]">/insights</code>) to capture corporate and group retreats:
+                    Launched an editorial journal and case-study hub (<code className="text-[var(--text-core)]">insights.html</code> with an automatic 308 redirect from <code className="text-[var(--text-core)]">/blog</code> to <code className="text-[var(--text-core)]">/insights</code>) to capture corporate and group retreats:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; <strong className="text-[var(--text-core)]">Flagship Group Case Study:</strong> <em>&ldquo;Hosting Fit Nation Kenya: How Beakim Welcomed 83+ Road Trippers Across 3 Diani Beach Properties&rdquo;</em> (Darad + Tower Cottages + Beakim Apartments).</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">10 Master Photographs:</strong> High-resolution convoy, poolside chef banquet, and group logistics imagery with Schema.org <code className="text-[var(--accent-gold)]">Blog</code> &amp; <code className="text-[var(--accent-gold)]">Article</code> structured data.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">Authority Travel Guides:</strong> SGR Miritini to Diani via Dongo Kundu Bypass, Cottages vs. Serviced Apartments, and Corporate Retreat planning guides.</li>
@@ -2684,10 +2619,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider">
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">
                       Pillar 03 &bull; Verifiable SEO Proof
                     </span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">/seo-matrix</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">/seo-matrix</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     Contractual SEO Matrix &amp; Interactive Telemetry Portal
@@ -2695,7 +2630,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Prepared under Section 5.3 of the client agreement for Managing Directors Peter &amp; Terri Gitahi, replacing speculative rank promises with deterministic proof:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; <strong className="text-[var(--text-core)]">Interactive Executive Dashboard (/seo-matrix):</strong> Live searchable keyword matrix with Transactional, Informational, and Navigational intent filters.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">Syntax-Highlighted Proof Inspector:</strong> Displays exact on-page <code className="text-[var(--accent-gold)]">&lt;title&gt;</code>, <code className="text-[var(--accent-gold)]">&lt;h1&gt;</code>, meta, and JSON-LD implementations alongside real-time Google SERP snippet previews.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">GSC &amp; Rich Results Verification:</strong> Includes a Google Search Console telemetry simulator and 1-click Google Rich Results test links.</li>
@@ -2707,10 +2642,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider">
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">
                       Pillar 04 &bull; Visual Storytelling
                     </span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">89+ EXIF WebP</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">89+ EXIF WebP</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     89+ Geo-Tagged WebP Assets &amp; 7-Stage Arrival Arc
@@ -2718,7 +2653,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Executed a comprehensive architectural photography overhaul engineered for sub-second visual load times and local Google Image Search dominance:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; <strong className="text-[var(--text-core)]">Property Coverage:</strong> Beakim Beach Darad (43 images), Diani Darling Cottages (33 images including seminar halls &amp; boardroom), and Tower Cottages (13 images).</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">7-Stage Arrival Story (#arrival-story):</strong> Restructured Tower Cottages into a sequential narrative from gate entrance to master suite.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">Embedded EXIF GPS &amp; Accessible Lightbox:</strong> Coordinates (<code className="text-[var(--accent-gold)]">-4.2825, 39.5890</code> &amp; <code className="text-[var(--accent-gold)]">-4.2796, 39.5936</code>) embedded in every asset, paired with a keyboard-navigable (Tab, Shift+Tab, Esc) zoom lightbox.</li>
@@ -2730,10 +2665,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider">
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">
                       Pillar 05 &bull; Marketing Psychology
                     </span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">Value Differentiation</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">Value Differentiation</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     Staycation vs. Hotel Matrix &amp; The Beakim Promise
@@ -2741,7 +2676,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Repositioned Beakim&apos;s private cottages and serviced apartments against cramped traditional hotel rooms through cognitive framing:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; <strong className="text-[var(--text-core)]">Staycation vs. Hotel Value Matrix:</strong> Side-by-side comparison highlighting self-catering kitchens, private verandas, multiple pools, and zero hidden group fees.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">The Beakim Promise:</strong> Dedicated trust block emphasizing 24/7 backup power, high-speed Wi-Fi, gated perimeter security, and spotless coastal linen.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">3-Choice Nav &amp; Luxury 404:</strong> Streamlined header (<code className="text-[var(--accent-gold)]">Home</code>, <code className="text-[var(--accent-gold)]">Our Properties</code>, <code className="text-[var(--accent-gold)]">Insights</code>), custom <code className="text-[var(--accent-gold)]">404.html</code> recovery, and SVG social suite wired to JSON-LD <code className="text-[var(--accent-gold)]">sameAs</code>.</li>
@@ -2753,10 +2688,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider">
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">
                       Pillar 06 &bull; Software Craftsmanship
                     </span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">10/10 Unit Tests</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">10/10 Unit Tests</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     Robert C. Martin Clean Code &amp; Pesapal IPN Gateway
@@ -2764,7 +2699,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Refactored the entire client-side and CRM integration layer around Single Responsibility Principle (SRP) and zero-dependency automated verification:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; <strong className="text-[var(--text-core)]">SRP &amp; Zero Magic Literals:</strong> Centralized immutable <code className="text-[var(--accent-gold)]">APP_CONFIG</code> and isolated <code className="text-[var(--accent-gold)]">CommunicationService</code> / <code className="text-[var(--accent-gold)]">CrmSyncService</code> boundary adapters in <code className="text-[var(--accent-gold)]">assets/js/main.js</code>.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">10/10 Automated Test Suite:</strong> Native Node.js <code className="text-[var(--accent-gold)]">assert</code> suite (<code className="text-[var(--accent-gold)]">test/clean_code.test.js</code>) with 100% coverage of pricing math, Kenyan <code className="text-[var(--accent-gold)]">+254</code> phone normalization, <code className="text-[var(--accent-gold)]">Africa/Nairobi</code> timezones, and CRM payloads.</li>
                     <li>&bull; <strong className="text-[var(--text-core)]">Pesapal IPN Webhook in CRM:</strong> Built <code className="text-[var(--accent-gold)]">/api/public/pesapal/ipn</code> for automated M-Pesa and card payment reconciliations.</li>
@@ -2779,9 +2714,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                ENTERPRISE OPERATIONAL SOFTWARE
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 Beakim CRM: Next.js 14 Enterprise Property Management System
               </h2>
@@ -2794,7 +2726,7 @@ export default function ProjectPage({ params }: Props) {
               {/* PMS Feature 1 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Security &bull; Role-Based Access
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -2803,7 +2735,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Strict separation of duties enforced through cryptographically signed server-issued cookies:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li><strong className="text-[var(--text-core)]">Receptionist:</strong> Occupancy grid, walk-in entry, M-Pesa till logging.</li>
                     <li><strong className="text-[var(--text-core)]">Manager:</strong> Room overrides, quotes, maintenance dispatch.</li>
                     <li><strong className="text-[var(--text-core)]">Accountant:</strong> Ledger verification, till reversals, backups.</li>
@@ -2815,7 +2747,7 @@ export default function ProjectPage({ params }: Props) {
               {/* PMS Feature 2 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Collision Engine &bull; Math Algorithms
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -2824,7 +2756,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Date collisions are mathematically impossible through a half-open interval engine [checkInDate, checkOutDate).
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; Strictly blocks date overlap across all 65+ units</li>
                     <li>&bull; Seamlessly permits same-day checkout &amp; checkin turns</li>
                     <li>&bull; Guarantees maximum occupancy with zero guest conflict</li>
@@ -2835,7 +2767,7 @@ export default function ProjectPage({ params }: Props) {
               {/* PMS Feature 3 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Persistence &bull; Data Integrity
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -2844,7 +2776,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Encrypted with AES-256-CBC, replacing destructive file overwrites with fail-closed behavior (DatabaseLoadError):
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; Prevents data loss during server restarts</li>
                     <li>&bull; Transactional atomic temp-file writes (fs.renameSync)</li>
                     <li>&bull; In-memory mutex locks eliminating concurrency races</li>
@@ -2855,7 +2787,7 @@ export default function ProjectPage({ params }: Props) {
               {/* PMS Feature 4 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Financial Ledger &bull; Pesapal IPN
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -2864,7 +2796,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Financial accuracy enforced by tracking balances in integer minor units (KES cents) alongside automated payment webhooks:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; Balances room &amp; +KSh 1,000/day breakfast charges against M-Pesa logs</li>
                     <li>&bull; Pesapal IPN webhook (<code className="text-[var(--accent-gold)]">/api/public/pesapal/ipn</code>) for automated payment reconciliation</li>
                     <li>&bull; Tracks ancillary upsells (airport transfers, private chefs) with zero leakage</li>
@@ -2875,7 +2807,7 @@ export default function ProjectPage({ params }: Props) {
               {/* PMS Feature 5 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Maintenance &bull; Quality Control
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -2884,7 +2816,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Role-gated work orders with multi-blocker isolation protecting guest satisfaction:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; Units with open repair tickets cannot be marked &ldquo;Available&rdquo;</li>
                     <li>&bull; Requires manager sign-off and contractor quote tracking</li>
                     <li>&bull; Solves the common hotel issue of renting defective rooms</li>
@@ -2895,7 +2827,7 @@ export default function ProjectPage({ params }: Props) {
               {/* PMS Feature 6 */}
               <div className="card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-mono font-bold text-[var(--accent-gold)] uppercase tracking-wider block mb-2">
+                  <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                     Audit Stream &bull; Cryptography
                   </span>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
@@ -2904,7 +2836,7 @@ export default function ProjectPage({ params }: Props) {
                   <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                     Every operational action (check-in, discount, payment reversal, maintenance override) is cryptographically hash-chained:
                   </p>
-                  <ul className="space-y-2 text-xs text-[var(--text-muted)] font-mono">
+                  <ul className="space-y-2 text-xs text-[var(--text-muted)]">
                     <li>&bull; SHA-256 hash-chaining prevents audit record alteration</li>
                     <li>&bull; Strict employee attribution by EMP ID</li>
                     <li>&bull; Fully compliant with Kenya Data Protection Act 2019</li>
@@ -2920,9 +2852,6 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                  LOCALIZED TRANSIT &amp; SGR INTELLIGENCE
-                </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-6">
                   Capturing Nairobi &amp; SGR Holidaymakers via Dongo Kundu Guidance
                 </h2>
@@ -2932,8 +2861,8 @@ export default function ProjectPage({ params }: Props) {
 
                 <div className="space-y-4">
                   <div className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      🚆 45&ndash;60 Minute Direct Transit Guide on /insights
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      45 to 60 Minute Direct Transit Guide on /insights
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       Published an authoritative Miritini SGR to Diani transit guide educating travelers that they can drive directly from the train terminal to Beakim properties via the bypass without stepping foot on the ferry.
@@ -2941,17 +2870,17 @@ export default function ProjectPage({ params }: Props) {
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      🔍 FAQPage Schema &amp; /seo-matrix Verification
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      FAQPage Schema &amp; /seo-matrix Verification
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
-                      Injected structured FAQ rich snippet schema answering high-intent search queries (&ldquo;How to get to Diani from SGR&rdquo; and &ldquo;Dongo Kundu bypass travel time to Diani&rdquo;), verified live inside the <code className="text-[11px] text-[var(--accent-gold)]">/seo-matrix</code> telemetry portal.
+                      Injected structured FAQ rich snippet schema answering high-intent search queries (&ldquo;How to get to Diani from SGR&rdquo; and &ldquo;Dongo Kundu bypass travel time to Diani&rdquo;), verified live inside the <code className="text-xs text-[var(--accent-gold)]">/seo-matrix</code> telemetry portal.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] font-mono mb-1">
-                      🚐 Integrated SGR Early Bag Drop &amp; Transfer Preferences
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
+                      Integrated SGR Early Bag Drop &amp; Transfer Preferences
                     </h4>
                     <p className="text-xs text-[var(--text-muted)]">
                       The Phase 2 2-Column Reservation Command Center allows guests to tag <strong className="text-[var(--text-core)]">Early SGR Train Bag Drop</strong> and <strong className="text-[var(--text-core)]">Airport/SGR Meet &amp; Greet</strong> directly in their reservation payload.
@@ -2962,26 +2891,26 @@ export default function ProjectPage({ params }: Props) {
 
               {/* Transit Map / Visual Card */}
               <div className="p-8 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] ring-1 ring-[var(--accent-gold)]/20">
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold block mb-2">
+                <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                   MODERN COASTAL ACCESS ROUTE
                 </span>
                 <h3 className="text-xl font-black text-[var(--text-core)] mb-4">
                   Miritini SGR &rarr; Dongo Kundu Bypass &rarr; Diani Beach
                 </h3>
                 <div className="p-5 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] space-y-4 mb-6">
-                  <div className="flex items-center justify-between text-xs font-mono">
+                  <div className="flex items-center justify-between text-xs">
                     <span className="text-[var(--text-muted)]">Route:</span>
                     <span className="text-emerald-500 font-bold">New Highway (Likoni Bypass)</span>
                   </div>
-                  <div className="flex items-center justify-between text-xs font-mono">
+                  <div className="flex items-center justify-between text-xs">
                     <span className="text-[var(--text-muted)]">Transit Time:</span>
                     <span className="text-[var(--accent-gold)] font-bold">45 &ndash; 60 Minutes</span>
                   </div>
-                  <div className="flex items-center justify-between text-xs font-mono">
+                  <div className="flex items-center justify-between text-xs">
                     <span className="text-[var(--text-muted)]">Ferry Delays:</span>
                     <span className="text-emerald-500 font-bold">0 Minutes (Ferry Avoided)</span>
                   </div>
-                  <div className="flex items-center justify-between text-xs font-mono">
+                  <div className="flex items-center justify-between text-xs">
                     <span className="text-[var(--text-muted)]">Direct Dropoff:</span>
                     <span className="text-[var(--text-core)] font-bold">All 4 Beakim Properties</span>
                   </div>
@@ -2999,14 +2928,11 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                  PRODUCTION INFRASTRUCTURE &bull; LIVE VERIFIED ENDPOINTS
-                </span>
                 <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                   Consolidated Web, Editorial &amp; Telemetry Footprint
                 </h2>
               </div>
-              <p className="text-xs text-[var(--text-muted)] font-mono max-w-md">
+              <p className="text-xs text-[var(--text-muted)] max-w-md">
                 Formally standardized on <span className="text-[var(--text-core)]">www.beakimhospitalitygroup.co.ke</span> with Vercel clean URLs, 308 redirects, GA4, and Google Search Console verification.
               </p>
             </div>
@@ -3016,15 +2942,15 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">🌐 PRODUCTION BRAND HUB</span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Live</span>
+                    <span className="text-xs font-bold text-emerald-500">Production Brand Hub</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Live</span>
                   </div>
                   <h4 className="text-base font-bold text-[var(--text-core)] mb-2">beakimhospitalitygroup.co.ke</h4>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     Flagship platform featuring the 2-Column Reservation Command Center, Staycation vs. Hotel Value Matrix, The Beakim Promise, and 4-property switcher.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                   <a href="https://www.beakimhospitalitygroup.co.ke/" target="_blank" rel="noopener noreferrer" className="text-[var(--accent-gold)] hover:underline font-bold">
                     Launch Production Hub ↗
                   </a>
@@ -3036,15 +2962,15 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)]">📰 EDITORIAL &amp; CASE STUDIES</span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Live</span>
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">Editorial &amp; Case Studies</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Live</span>
                   </div>
                   <h4 className="text-base font-bold text-[var(--text-core)] mb-2">Diani Insights (/insights)</h4>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     Features the 83-guest Fit Nation Kenya mega-retreat case study (10 master photos), SGR Dongo Kundu transit guide, and corporate group planning hubs.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                   <a href="https://www.beakimhospitalitygroup.co.ke/insights" target="_blank" rel="noopener noreferrer" className="text-[var(--accent-gold)] hover:underline font-bold">
                     Read Diani Insights ↗
                   </a>
@@ -3056,15 +2982,15 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)]">📊 CLIENT TELEMETRY PORTAL</span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Live</span>
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">Client Telemetry Portal</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Live</span>
                   </div>
                   <h4 className="text-base font-bold text-[var(--text-core)] mb-2">SEO Target Matrix (/seo-matrix)</h4>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     Interactive executive dashboard with intent filters, live SERP snippet previews, syntax-highlighted on-page proof inspector, and Rich Results links.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                   <a href="https://www.beakimhospitalitygroup.co.ke/seo-matrix" target="_blank" rel="noopener noreferrer" className="text-[var(--accent-gold)] hover:underline font-bold">
                     Open SEO Matrix Portal ↗
                   </a>
@@ -3076,15 +3002,15 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)]">🏡 PROPERTY EXPERIENCES</span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">89+ WebP</span>
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">Property Experiences</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">89+ WebP</span>
                   </div>
                   <h4 className="text-base font-bold text-[var(--text-core)] mb-2">Darad, Darling &amp; Tower Cottages</h4>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     Tailored property pages featuring 89+ EXIF GPS-tagged WebP assets, keyboard-accessible zoom lightboxes, and Tower Cottages&apos; 7-Stage Arrival Story Arc.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-emerald-500 font-bold">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] text-xs text-emerald-500 font-bold">
                   ● Embedded EXIF Geo-Coordinates Active
                 </div>
               </div>
@@ -3093,15 +3019,15 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-[var(--accent-gold)]">🧪 CLEAN CODE &amp; QA SUITE</span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">10/10 Pass</span>
+                    <span className="text-xs font-bold text-[var(--accent-gold)]">Clean Code &amp; QA Suite</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">10/10 Pass</span>
                   </div>
                   <h4 className="text-base font-bold text-[var(--text-core)] mb-2">SRP Architecture &amp; Automated Tests</h4>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     Refactored <code className="text-[var(--text-core)]">assets/js/main.js</code> with immutable <code className="text-[var(--text-core)]">APP_CONFIG</code>, boundary services, and 10 native Node.js unit test suites (<code className="text-[var(--text-core)]">test/clean_code.test.js</code>).
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-emerald-500 font-bold">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] text-xs text-emerald-500 font-bold">
                   ● 100% Pure Calculation &amp; Payload Coverage
                 </div>
               </div>
@@ -3110,15 +3036,15 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-mono font-bold text-emerald-500">🔒 ENTERPRISE PMS &amp; IPN</span>
-                    <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Verified</span>
+                    <span className="text-xs font-bold text-emerald-500">Enterprise PMS &amp; IPN</span>
+                    <span className="text-xs text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">● Verified</span>
                   </div>
                   <h4 className="text-base font-bold text-[var(--text-core)] mb-2">Next.js 14 PMS &amp; Pesapal Webhook</h4>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     Private 4-role property management console with AES-256 storage, collision prevention, silent public inquiry sync, and <code className="text-[var(--text-core)]">/api/public/pesapal/ipn</code> webhook.
                   </p>
                 </div>
-                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] text-[10px] font-mono text-emerald-500 font-bold">
+                <div className="mt-6 pt-3 border-t border-[var(--border-subtle)] text-xs text-emerald-500 font-bold">
                   ● Private RBAC Operational Console
                 </div>
               </div>
@@ -3130,9 +3056,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                OPERATIONAL TRANSFORMATION &bull; MEASURABLE CLIENT ROI
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
                 Traditional Approach vs. What Goldfish Marketing Engineered
               </h2>
@@ -3144,7 +3067,7 @@ export default function ProjectPage({ params }: Props) {
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs border-collapse">
                 <thead>
-                  <tr className="border-b border-[var(--border-subtle)] text-[var(--accent-gold)] uppercase tracking-wider font-mono">
+                  <tr className="border-b border-[var(--border-subtle)] text-[var(--accent-gold)]">
                     <th className="p-4">Agency Deliverable</th>
                     <th className="p-4">Traditional / Legacy Approach</th>
                     <th className="p-4">What Goldfish Marketing Engineered</th>
@@ -3153,52 +3076,52 @@ export default function ProjectPage({ params }: Props) {
                 </thead>
                 <tbody className="divide-y divide-[var(--border-subtle)] text-[var(--text-muted)]">
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Direct Booking Engine</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Direct Booking Engine</td>
                     <td className="p-4">Static phone numbers or 3rd-party OTAs taking 15%&ndash;20% cut.</td>
                     <td className="p-4">2-Column Reservation Command Center + real-time +KSh 1,000/day breakfast add-on + stay preferences + silent 3,500ms CRM sync.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">Saves 15%&ndash;20% in OTA commissions &amp; captures direct guest data.</td>
+                    <td className="p-4 font-bold text-emerald-500">Saves 15%&ndash;20% in OTA commissions &amp; captures direct guest data.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Large-Group Authority</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Large-Group Authority</td>
                     <td className="p-4">Unlisted group capacity or manual quote emails.</td>
                     <td className="p-4">Launched Diani Insights (<code className="text-[var(--text-core)]">/insights</code>) &amp; published the 83-guest Fit Nation Kenya mega-retreat case study with 10 master photos.</td>
-                    <td className="p-4 font-bold text-[var(--accent-gold)] font-mono">Positions Beakim as #1 coastal venue for convoys &amp; corporate retreats.</td>
+                    <td className="p-4 font-bold text-[var(--accent-gold)]">Positions Beakim as #1 coastal venue for convoys &amp; corporate retreats.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Search Engine Proof</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Search Engine Proof</td>
                     <td className="p-4">Speculative rank promises without code transparency.</td>
                     <td className="p-4">Contractual SEO Target Matrix + Live Interactive Telemetry Portal (<code className="text-[var(--text-core)]">/seo-matrix</code>) + verified GSC &amp; GA4 (<code className="text-[var(--text-core)]">G-T5E3SNGQZC</code>).</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">100% verified on-page proof, active GSC indexing &amp; Rich Results.</td>
+                    <td className="p-4 font-bold text-emerald-500">100% verified on-page proof, active GSC indexing &amp; Rich Results.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Visual Asset Delivery</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Visual Asset Delivery</td>
                     <td className="p-4">50MB+ slow-loading uncompressed raw camera photos.</td>
                     <td className="p-4">89+ high-res WebP images (&gt;90% payload cut) with embedded EXIF GPS coordinates &amp; 7-Stage Architectural Arrival Arc.</td>
-                    <td className="p-4 font-bold text-[var(--accent-gold)] font-mono">Sub-second visual load times &amp; elevated local Google Image Search rank.</td>
+                    <td className="p-4 font-bold text-[var(--accent-gold)]">Sub-second visual load times &amp; elevated local Google Image Search rank.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Code Reliability &amp; QA</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Code Reliability &amp; QA</td>
                     <td className="p-4">Tangled scripts prone to silent breakage.</td>
                     <td className="p-4">Robert C. Martin Clean Code refactor (SRP, immutable <code className="text-[var(--text-core)]">APP_CONFIG</code>) + 10-suite zero-dependency unit test pipeline.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">10/10 automated test pass, zero regression risk &amp; offline fallback.</td>
+                    <td className="p-4 font-bold text-emerald-500">10/10 automated test pass, zero regression risk &amp; offline fallback.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Calendar Integrity</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Calendar Integrity</td>
                     <td className="p-4">Disparate spreadsheets vulnerable to double-bookings.</td>
                     <td className="p-4">Mathematical half-open interval collision engine <code className="text-[var(--text-core)]">[checkInDate, checkOutDate)</code> across all 65+ units.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">0% collision risk &amp; seamless same-day checkout/checkin turns.</td>
+                    <td className="p-4 font-bold text-emerald-500">0% collision risk &amp; zero-gap same-day checkout/checkin turns.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">PMS &amp; Payment Rails</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">PMS &amp; Payment Rails</td>
                     <td className="p-4">Unauthenticated spreadsheets &amp; manual M-Pesa checks.</td>
                     <td className="p-4">Next.js 14 4-Role RBAC PMS, AES-256-CBC fail-closed datastore, integer minor-units folio &amp; Pesapal IPN webhook.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">Automated M-Pesa/card reconciliation &amp; tamper-evident SHA-256 audit log.</td>
+                    <td className="p-4 font-bold text-emerald-500">Automated M-Pesa/card reconciliation &amp; tamper-evident SHA-256 audit log.</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-bold text-[var(--text-core)] font-mono">Transit Guidance</td>
+                    <td className="p-4 font-bold text-[var(--text-core)]">Transit Guidance</td>
                     <td className="p-4">Traveler fear over Likoni Ferry delays from Miritini SGR.</td>
                     <td className="p-4">Direct Dongo Kundu Bypass SGR transit guide, FAQPage schema &amp; SGR Early Bag Drop stay preference tag.</td>
-                    <td className="p-4 font-bold text-emerald-500 font-mono">45&ndash;60 min ferry-free transit clarity driving Nairobi SGR bookings.</td>
+                    <td className="p-4 font-bold text-emerald-500">45&ndash;60 min ferry-free transit clarity driving Nairobi SGR bookings.</td>
                   </tr>
                 </tbody>
               </table>
@@ -3209,9 +3132,6 @@ export default function ProjectPage({ params }: Props) {
         {/* ═══ 10. EXECUTIVE CTA FOR MULTI-PROPERTY HOSPITALITY BRANDS ═══ */}
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)]">
           <div className="max-w-4xl mx-auto text-center">
-            <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-              EXECUTIVE ADVISORY &bull; MULTI-PROPERTY HOSPITALITY
-            </span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
               Managing multiple vacation rentals, cottages, or resort properties in Kenya?
             </h2>
@@ -3229,12 +3149,7 @@ export default function ProjectPage({ params }: Props) {
                 <span>Explore Live Beakim Platform</span>
                 <span>↗</span>
               </a>
-              <Link
-                href="/contact?service=website"
-                className="btn-outline text-xs py-3.5 px-8 w-full sm:w-auto text-center"
-              >
-                Discuss a multi-property hospitality ecosystem &rarr;
-              </Link>
+              <Link href="/contact?service=website" className="btn-outline text-xs py-3.5 px-8 w-full sm:w-auto text-center inline-flex items-center justify-center gap-2"><span>Discuss a multi-property hospitality ecosystem</span><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg></Link>
               <a
                 href={buildWhatsAppUrl("Hi Malack, I read the Beakim Hospitality Group Phase 2 case study and would like to discuss our multi-property booking systems")}
                 target="_blank"
@@ -3246,8 +3161,8 @@ export default function ProjectPage({ params }: Props) {
               </a>
             </div>
 
-            <p className="text-[11px] font-mono text-[var(--text-muted)] mt-6">
-              Based in Diani, Kwale County &bull; Serving hospitality portfolios across coastal Kenya &bull; Direct founder access
+            <p className="text-xs text-[var(--text-muted)] mt-6">
+              Based in Diani, Kwale County, serving hospitality portfolios across coastal Kenya with direct founder access.
             </p>
           </div>
         </section>
@@ -3297,13 +3212,11 @@ export default function ProjectPage({ params }: Props) {
         {/* ═══════════════════════════════════════════════════════════════
             1. EXECUTIVE HERO & KPI TELEMETRY BAR
             ═══════════════════════════════════════════════════════════════ */}
-        <section className="relative pt-14 pb-20 lg:pt-20 lg:pb-24 px-6 lg:px-10 bg-gradient-to-b from-[#070B13] via-[#090D16] to-[var(--bg-primary)] border-b border-[var(--border-subtle)] overflow-hidden">
-          <div className="absolute -top-32 -right-32 w-[36rem] h-[36rem] rounded-full bg-[var(--accent-gold)]/8 blur-[120px] pointer-events-none" />
-          <div className="absolute top-1/2 -left-40 w-[28rem] h-[28rem] rounded-full bg-red-500/5 blur-[100px] pointer-events-none" />
+        <section className="relative pt-14 pb-20 lg:pt-20 lg:pb-24 px-6 lg:px-10 bg-gradient-to-b from-[var(--surface-night)] to-[var(--bg-primary)] border-b border-[var(--border-subtle)] overflow-hidden">
 
           <div className="max-w-7xl mx-auto relative z-10">
             {/* Breadcrumb */}
-            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs font-mono text-[var(--text-muted)] mb-8">
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs text-[var(--text-muted)] mb-8">
               <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
               <span>/</span>
               <Link href="/portfolio" className="hover:text-[var(--accent-gold)] transition-colors">Work &amp; Case Studies</Link>
@@ -3313,23 +3226,23 @@ export default function ProjectPage({ params }: Props) {
 
             {/* Flagship Badges */}
             <div className="flex flex-wrap items-center gap-3 mb-6">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-[11px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-xs text-[var(--accent-gold)] font-bold">
                 <span className="w-2 h-2 rounded-full bg-[var(--accent-gold)] animate-pulse" />
                 Flagship Enterprise Systems &amp; AI Operations Case Study
               </span>
-              <span className="px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[11px] font-mono text-[var(--text-muted)]">
+              <span className="px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                 Las Vegas, Summerlin &amp; Henderson, NV &bull; Est. 1998 (28+ Seasons)
               </span>
-              <span className="px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-[11px] font-mono text-emerald-400">
+              <span className="px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-xs text-emerald-400">
                 ● Official Domain Cutover (www.holidayillumination.com) Scheduled Next Week
               </span>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <div className="lg:col-span-8">
-                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[var(--text-core)] leading-[1.08] mb-6">
-                  Holiday Illumination LLC (&ldquo;Highlights&rdquo;):{' '}
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F3E5AB] via-[#D4AF37] to-[#AA7C11]">
+                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[var(--text-core)] leading-[1.08] mb-6 min-w-0" style={{ overflowWrap: 'break-word' }}>
+                  Holiday Illumination LLC (Highlights):{' '}
+                  <span className="text-[var(--accent-gold)]">
                     Luxury Estate Conversion &amp; Geo-Smart Dispatch CRM
                   </span>
                 </h1>
@@ -3360,52 +3273,52 @@ export default function ProjectPage({ params }: Props) {
 
                 <div className="p-4 rounded-xl bg-[var(--bg-surface)]/90 border border-[var(--border-subtle)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 max-w-3xl">
                   <div className="flex items-start sm:items-center gap-3">
-                    <span className="px-2.5 py-1 rounded bg-amber-500/15 border border-amber-500/30 text-[10px] font-mono uppercase tracking-wider text-amber-300 font-bold shrink-0">
+                    <span className="px-2.5 py-1 rounded bg-amber-500/15 border border-amber-500/30 text-xs text-amber-300 font-bold shrink-0">
                       Deployment Notice
                     </span>
                     <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                      Public staging is live now; final DNS cutover to <span className="font-mono text-[var(--text-core)]">www.holidayillumination.com</span> completes next week upon client registrar login handover. The <strong className="text-[var(--text-core)]">Internal Operations &amp; Dispatch CRM</strong> is a strictly private, zero-indexed (<code className="text-[11px] text-[var(--accent-gold)]">noindex, nofollow</code>), RBAC-protected console and is not publicly linked.
+                      Public staging is live now; final DNS cutover to <span className="text-[var(--text-core)]">www.holidayillumination.com</span> completes next week upon client registrar login handover. The <strong className="text-[var(--text-core)]">Internal Operations &amp; Dispatch CRM</strong> is a strictly private, zero-indexed (<code className="text-xs text-[var(--accent-gold)]">noindex, nofollow</code>), RBAC-protected console and is not publicly linked.
                     </p>
                   </div>
                 </div>
               </div>
 
               {/* Project Metadata Card */}
-              <div className="lg:col-span-4 p-6 sm:p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-2xl space-y-5">
+              <div className="lg:col-span-4 p-6 sm:p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-5">
                 <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
                   <div>
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] block">Client Dossier</span>
+                    <span className="text-xs text-[var(--accent-gold)] block">Client Dossier</span>
                     <h2 className="text-base font-bold text-[var(--text-core)]">Holiday Illumination LLC</h2>
                   </div>
-                  <span className="px-2.5 py-1 rounded-md bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-[10px] font-mono text-[var(--accent-gold)] font-bold">
+                  <span className="px-2.5 py-1 rounded-md bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-xs text-[var(--accent-gold)] font-bold">
                     EST. 1998
                   </span>
                 </div>
 
                 <div className="space-y-3 text-xs">
                   <div className="flex justify-between gap-4 py-1.5 border-b border-[var(--border-subtle)]/60">
-                    <span className="text-[var(--text-muted)] font-mono">Headquarters</span>
+                    <span className="text-[var(--text-muted)]">Headquarters</span>
                     <span className="text-[var(--text-core)] font-medium text-right">3030 Westwood Dr, Las Vegas, NV</span>
                   </div>
                   <div className="flex justify-between gap-4 py-1.5 border-b border-[var(--border-subtle)]/60">
-                    <span className="text-[var(--text-muted)] font-mono">Service Markets</span>
+                    <span className="text-[var(--text-muted)]">Service Markets</span>
                     <span className="text-[var(--text-core)] font-medium text-right">Summerlin, Henderson &amp; LV Valley</span>
                   </div>
                   <div className="flex justify-between gap-4 py-1.5 border-b border-[var(--border-subtle)]/60">
-                    <span className="text-[var(--text-muted)] font-mono">Coverage &amp; Trust</span>
-                    <span className="text-[var(--text-core)] font-medium text-right">$2M Commercial Liability &bull; 4.8★</span>
+                    <span className="text-[var(--text-muted)]">Coverage &amp; Trust</span>
+                    <span className="text-[var(--text-core)] font-medium text-right">$2M Commercial Liability &bull; 4.8 rating</span>
                   </div>
                   <div className="flex justify-between gap-4 py-1.5 border-b border-[var(--border-subtle)]/60">
-                    <span className="text-[var(--text-muted)] font-mono">Core Stack</span>
-                    <span className="text-[var(--text-core)] font-medium text-right">Next.js 16 &bull; React 19 &bull; Supabase</span>
+                    <span className="text-[var(--text-muted)]">Core Stack</span>
+                    <span className="text-[var(--text-core)] font-medium text-right">Next.js 16, React 19, Supabase</span>
                   </div>
                   <div className="flex justify-between gap-4 py-1.5 border-b border-[var(--border-subtle)]/60">
-                    <span className="text-[var(--text-muted)] font-mono">Voice &amp; Edge Auth</span>
+                    <span className="text-[var(--text-muted)]">Voice &amp; Edge Auth</span>
                     <span className="text-[var(--text-core)] font-medium text-right">Retell AI &bull; Web Crypto HMAC-SHA256</span>
                   </div>
                   <div className="flex justify-between gap-4 py-1.5">
-                    <span className="text-[var(--text-muted)] font-mono">Internal CRM Access</span>
-                    <span className="text-emerald-400 font-mono text-[11px] text-right">🔒 Private RBAC Console</span>
+                    <span className="text-[var(--text-muted)]">Internal CRM Access</span>
+                    <span className="text-emerald-400 text-xs text-right">Private RBAC Console</span>
                   </div>
                 </div>
               </div>
@@ -3429,7 +3342,7 @@ export default function ProjectPage({ params }: Props) {
                     {stat.value}
                   </div>
                   <div className="text-xs font-bold text-[var(--text-core)] mt-1">{stat.label}</div>
-                  <div className="text-[10px] font-mono text-[var(--text-muted)] mt-0.5">{stat.sub}</div>
+                  <div className="text-xs text-[var(--text-muted)] mt-0.5">{stat.sub}</div>
                 </div>
               ))}
             </div>
@@ -3442,7 +3355,7 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+              <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                 01 // THE EXECUTIVE DIAGNOSIS
               </span>
               <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-[var(--text-core)] mb-4">
@@ -3486,14 +3399,14 @@ export default function ProjectPage({ params }: Props) {
               ].map((item, idx) => (
                 <div
                   key={idx}
-                  className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between hover:border-[var(--accent-gold)]/30 transition-all"
+                  className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between hover:border-[var(--accent-gold)]/30 transition-colors"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
-                      <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded bg-red-500/10 text-red-400 border border-red-500/20 font-bold">
+                      <span className="text-xs px-2.5 py-1 rounded bg-red-500/10 text-red-400 border border-red-500/20 font-bold">
                         {item.code}
                       </span>
-                      <span className="text-[11px] font-mono text-[var(--text-muted)]">Before → After</span>
+                      <span className="text-xs text-[var(--text-muted)]">Before → After</span>
                     </div>
                     <h3 className="text-lg sm:text-xl font-bold text-[var(--text-core)] mb-3">{item.title}</h3>
                     <p className="text-sm text-[var(--text-muted)] font-light leading-relaxed mb-5">
@@ -3516,7 +3429,7 @@ export default function ProjectPage({ params }: Props) {
         <section id="dual-architecture" className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)]/40 border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+              <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                 02 // DUAL-SYSTEM ENTERPRISE TOPOLOGY
               </span>
               <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-[var(--text-core)] mb-4">
@@ -3532,10 +3445,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="px-3 py-1 rounded-full bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold">
+                    <span className="px-3 py-1 rounded-full bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-xs text-[var(--accent-gold)] font-bold">
                       Pillar A // Public Intake (apps/web)
                     </span>
-                    <span className="text-[11px] font-mono text-emerald-400">Public Web</span>
+                    <span className="text-xs text-emerald-400">Public Web</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     Luxury Marketing &amp; Estate Intake Web App
@@ -3545,33 +3458,33 @@ export default function ProjectPage({ params }: Props) {
                   </p>
                   <ul className="space-y-3 text-xs text-[var(--text-muted)]">
                     <li className="flex items-start gap-2.5 p-3 rounded-xl bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)]">
-                      <span className="text-[var(--accent-gold)] font-mono font-bold">01</span>
+                      <span className="text-[var(--accent-gold)] font-bold">01</span>
                       <span><strong className="text-[var(--text-core)]">Cinema Transformation Hero &amp; Day/Night Slider:</strong> 8s transformation video + interactive C9 LED luminance comparison.</span>
                     </li>
                     <li className="flex items-start gap-2.5 p-3 rounded-xl bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)]">
-                      <span className="text-[var(--accent-gold)] font-mono font-bold">02</span>
+                      <span className="text-[var(--accent-gold)] font-bold">02</span>
                       <span><strong className="text-[var(--text-core)]">Haute Halloween &amp; Christmas Showcases:</strong> Gateway October estate installations + 20-question UHNW/Commercial FAQ.</span>
                     </li>
                     <li className="flex items-start gap-2.5 p-3 rounded-xl bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)]">
-                      <span className="text-[var(--accent-gold)] font-mono font-bold">03</span>
+                      <span className="text-[var(--accent-gold)] font-bold">03</span>
                       <span><strong className="text-[var(--text-core)]">Geo-Smart 3-Step Walkthrough Wizard:</strong> Captures property telemetry, validates 5-digit LV ZIP, and selects arrival window.</span>
                     </li>
                   </ul>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] text-[11px] font-mono text-[var(--accent-gold)] flex items-center justify-between">
+                <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] text-xs text-[var(--accent-gold)] flex items-center justify-between">
                   <span>Commits Validated Lead + Sector</span>
                   <span>→</span>
                 </div>
               </div>
 
               {/* Column 2: Shared Routing & AI Core */}
-              <div className="p-7 rounded-2xl bg-gradient-to-b from-[#101726] to-[var(--bg-surface)] border-2 border-[var(--accent-gold)]/40 flex flex-col justify-between shadow-xl">
+              <div className="p-7 rounded-2xl bg-[var(--surface-night-card)] border border-[var(--accent-gold)]/40 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="px-3 py-1 rounded-full bg-[var(--accent-gold)]/20 border border-[var(--accent-gold)]/40 text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold">
+                    <span className="px-3 py-1 rounded-full bg-[var(--accent-gold)]/20 border border-[var(--accent-gold)]/40 text-xs text-[var(--accent-gold)] font-bold">
                       Shared Domain &amp; Routing Core
                     </span>
-                    <span className="text-[11px] font-mono text-[var(--accent-gold)]">Realtime Hub</span>
+                    <span className="text-xs text-[var(--accent-gold)]">Realtime Hub</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     LV Valley Quadrant Engine, Supabase &amp; Retell AI
@@ -3582,16 +3495,16 @@ export default function ProjectPage({ params }: Props) {
 
                   <div className="space-y-3 text-xs">
                     <div className="p-3.5 rounded-xl bg-[var(--bg-primary)]/80 border border-[var(--accent-gold)]/30">
-                      <div className="font-mono text-[11px] text-[var(--accent-gold)] font-bold mb-1">
+                      <div className="text-xs text-[var(--accent-gold)] font-bold mb-1">
                         LV VALLEY QUADRANT ENGINE
                       </div>
                       <p className="text-[var(--text-muted)] leading-relaxed">
-                        Maps 5-digit ZIP codes into <code className="text-[10px] text-[var(--text-core)]">SUMMERLIN_NW</code>, <code className="text-[10px] text-[var(--text-core)]">HENDERSON_GV</code>, <code className="text-[10px] text-[var(--text-core)]">SW_ENTERPRISE</code>, or <code className="text-[10px] text-[var(--text-core)]">CENTRAL_NLV</code>.
+                        Maps 5-digit ZIP codes into <code className="text-xs text-[var(--text-core)]">SUMMERLIN_NW</code>, <code className="text-xs text-[var(--text-core)]">HENDERSON_GV</code>, <code className="text-xs text-[var(--text-core)]">SW_ENTERPRISE</code>, or <code className="text-xs text-[var(--text-core)]">CENTRAL_NLV</code>.
                       </p>
                     </div>
 
                     <div className="p-3.5 rounded-xl bg-[var(--bg-primary)]/80 border border-[var(--border-subtle)]">
-                      <div className="font-mono text-[11px] text-emerald-400 font-bold mb-1">
+                      <div className="text-xs text-emerald-400 font-bold mb-1">
                         SUPABASE POSTGRES + REALTIME SYNC
                       </div>
                       <p className="text-[var(--text-muted)] leading-relaxed">
@@ -3600,7 +3513,7 @@ export default function ProjectPage({ params }: Props) {
                     </div>
 
                     <div className="p-3.5 rounded-xl bg-[var(--bg-primary)]/80 border border-[var(--border-subtle)]">
-                      <div className="font-mono text-[11px] text-sky-400 font-bold mb-1">
+                      <div className="text-xs text-sky-400 font-bold mb-1">
                         RETELL AI VOICE RECEPTIONIST
                       </div>
                       <p className="text-[var(--text-muted)] leading-relaxed">
@@ -3609,7 +3522,7 @@ export default function ProjectPage({ params }: Props) {
                     </div>
                   </div>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] text-[11px] font-mono text-emerald-400 flex items-center justify-between">
+                <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] text-xs text-emerald-400 flex items-center justify-between">
                   <span>Streams State to 5 Role Workspaces</span>
                   <span>→</span>
                 </div>
@@ -3619,10 +3532,10 @@ export default function ProjectPage({ params }: Props) {
               <div className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[10px] font-mono uppercase tracking-widest text-emerald-400 font-bold">
+                    <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs text-emerald-400 font-bold">
                       Pillar B // Operations CRM (apps/crm)
                     </span>
-                    <span className="text-[11px] font-mono text-[var(--text-muted)]">🔒 Zero-Indexed</span>
+                    <span className="text-xs text-[var(--text-muted)]">Zero-Indexed</span>
                   </div>
                   <h3 className="text-xl font-bold text-[var(--text-core)] mb-3">
                     5-Role Operations &amp; Fleet Dispatch Console
@@ -3633,27 +3546,27 @@ export default function ProjectPage({ params }: Props) {
                   <ul className="space-y-2.5 text-xs text-[var(--text-muted)]">
                     <li className="p-2.5 rounded-lg bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)] flex items-center justify-between">
                       <span><strong className="text-[var(--text-core)]">1. Owner Command:</strong> KPIs, Cluster Manifests, Audit CSV</span>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)]">HH-EEID-001</span>
+                      <span className="text-xs text-[var(--accent-gold)]">HH-EEID-001</span>
                     </li>
                     <li className="p-2.5 rounded-lg bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)] flex items-center justify-between">
                       <span><strong className="text-[var(--text-core)]">2. Reception Desk:</strong> AI Call Triage &amp; 2-Person Bank Custody</span>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)]">HH-EEID-002</span>
+                      <span className="text-xs text-[var(--accent-gold)]">HH-EEID-002</span>
                     </li>
                     <li className="p-2.5 rounded-lg bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)] flex items-center justify-between">
                       <span><strong className="text-[var(--text-core)]">3. Estimator Suite:</strong> Live On-Site Quoter &amp; Slot Dispatcher</span>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)]">HH-EEID-003</span>
+                      <span className="text-xs text-[var(--accent-gold)]">HH-EEID-003</span>
                     </li>
                     <li className="p-2.5 rounded-lg bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)] flex items-center justify-between">
                       <span><strong className="text-[var(--text-core)]">4. Warranty Route:</strong> Anti-Zigzag Same-Quadrant Care</span>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)]">HH-EEID-004</span>
+                      <span className="text-xs text-[var(--accent-gold)]">HH-EEID-004</span>
                     </li>
                     <li className="p-2.5 rounded-lg bg-[var(--bg-primary)]/60 border border-[var(--border-subtle)] flex items-center justify-between">
                       <span><strong className="text-[var(--text-core)]">5. Field Crews:</strong> Trucks 1–3 Photo Proof &amp; Takedowns</span>
-                      <span className="font-mono text-[10px] text-[var(--accent-gold)]">HH-EEID-005..007</span>
+                      <span className="text-xs text-[var(--accent-gold)]">HH-EEID-005..007</span>
                     </li>
                   </ul>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] text-[11px] font-mono text-[var(--text-muted)] flex items-center justify-between">
+                <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] text-xs text-[var(--text-muted)] flex items-center justify-between">
                   <span>Internal RBAC Deployment</span>
                   <span className="text-emerald-400">100% Audit Traceable</span>
                 </div>
@@ -3668,9 +3581,6 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
-                03 // PILLAR A — PUBLIC CONVERSION ARCHITECTURE
-              </span>
               <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-[var(--text-core)] mb-4">
                 Midnight Luxe &amp; Champagne Gold (60-30-10) Public Web Platform
               </h2>
@@ -3720,10 +3630,10 @@ export default function ProjectPage({ params }: Props) {
               ].map((card, idx) => (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between hover:border-[var(--accent-gold)]/40 transition-all"
+                  className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between hover:border-[var(--accent-gold)]/40 transition-colors"
                 >
                   <div>
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+                    <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                       {card.badge}
                     </span>
                     <h3 className="text-lg font-bold text-[var(--text-core)] mb-3">{card.title}</h3>
@@ -3731,7 +3641,7 @@ export default function ProjectPage({ params }: Props) {
                       {card.desc}
                     </p>
                   </div>
-                  <div className="pt-3 border-t border-[var(--border-subtle)] text-[11px] font-mono text-emerald-400">
+                  <div className="pt-3 border-t border-[var(--border-subtle)] text-xs text-emerald-400">
                     ● {card.metrics}
                   </div>
                 </div>
@@ -3747,18 +3657,18 @@ export default function ProjectPage({ params }: Props) {
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
               <div className="max-w-3xl">
-                <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+                <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                   04 // PILLAR B — PRIVATE INTERNAL OPERATIONS &amp; DISPATCH CRM
                 </span>
                 <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-[var(--text-core)] mb-4">
                   Five Role-Isolated Workspaces Built for Zero Eye Fatigue
                 </h2>
                 <p className="text-sm sm:text-base text-[var(--text-muted)] font-light leading-relaxed">
-                  To protect proprietary operational telemetry and client estate records, the internal CRM operates as a standalone, zero-indexed (<code className="text-xs text-[var(--accent-gold)]">noindex, nofollow</code>) Midnight Luxe Dark Console. Staff authenticate via <strong className="text-[var(--text-core)]">4-digit Role PINs</strong> verified at the Next.js Edge layer, unlocking only their authorized operational workspace.
+                  To protect proprietary operational telemetry and client estate records, the internal CRM operates as a standalone, zero-indexed (<code className="text-xs text-[var(--accent-gold)]">noindex, nofollow</code>) Midnight Luxe Dark Console. Staff authenticate via <strong className="text-[var(--text-core)]">4-digit Role PINs</strong> verified at the Next.js Edge layer, granting access strictly to their authorized operational workspace.
                 </p>
               </div>
-              <div className="px-4 py-3 rounded-xl bg-[var(--bg-surface)] border border-emerald-500/30 text-xs font-mono text-emerald-400 shrink-0">
-                🔒 Private Internal Deployment (URL Restricted to Authorized Staff)
+              <div className="px-4 py-3 rounded-xl bg-[var(--bg-surface)] border border-emerald-500/30 text-xs text-emerald-400 shrink-0">
+                Private Internal Deployment (URL Restricted to Authorized Staff)
               </div>
             </div>
 
@@ -3827,14 +3737,14 @@ export default function ProjectPage({ params }: Props) {
               ].map((ws, idx) => (
                 <div
                   key={idx}
-                  className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between hover:border-[var(--accent-gold)]/30 transition-all"
+                  className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between hover:border-[var(--accent-gold)]/30 transition-colors"
                 >
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                      <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold">
+                      <span className="text-xs text-[var(--accent-gold)] font-bold">
                         {ws.role}
                       </span>
-                      <span className="px-2.5 py-0.5 rounded bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-[10px] font-mono text-[var(--text-muted)]">
+                      <span className="px-2.5 py-0.5 rounded bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
                         {ws.eeid}
                       </span>
                     </div>
@@ -3860,7 +3770,7 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+              <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                 05 // ALGORITHMIC &amp; SECURITY DEEP-DIVES
               </span>
               <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-[var(--text-core)] mb-4">
@@ -3874,7 +3784,7 @@ export default function ProjectPage({ params }: Props) {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               {/* Spotlight 1: 4-Quadrant LV Valley Matrix */}
               <div className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+                <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                   SPOTLIGHT A // GEO-ROUTING ENGINE
                 </span>
                 <h3 className="text-lg font-bold text-[var(--text-core)] mb-3">
@@ -3883,29 +3793,29 @@ export default function ProjectPage({ params }: Props) {
                 <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-5">
                   Automatically resolves 5-digit ZIP codes into dedicated operational sectors radiating from 3030 Westwood Drive:
                 </p>
-                <div className="space-y-2.5 text-xs font-mono">
+                <div className="space-y-2.5 text-xs">
                   <div className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
                     <div className="text-[var(--accent-gold)] font-bold">SUMMERLIN_NW (Truck 1 Anchor)</div>
-                    <div className="text-[var(--text-muted)] text-[11px] mt-0.5">The Ridges, Red Rock, Queensridge, Centennial (89134, 89135, 89138, 89144...)</div>
+                    <div className="text-[var(--text-muted)] text-xs mt-0.5">The Ridges, Red Rock, Queensridge, Centennial (89134, 89135, 89138, 89144...)</div>
                   </div>
                   <div className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
                     <div className="text-emerald-400 font-bold">HENDERSON_GV (Truck 2 Anchor)</div>
-                    <div className="text-[var(--text-muted)] text-[11px] mt-0.5">MacDonald Highlands, Ascaya, Anthem, Seven Hills, Lake Las Vegas (89012, 89052...)</div>
+                    <div className="text-[var(--text-muted)] text-xs mt-0.5">MacDonald Highlands, Ascaya, Anthem, Seven Hills, Lake Las Vegas (89012, 89052...)</div>
                   </div>
                   <div className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
                     <div className="text-sky-400 font-bold">SW_ENTERPRISE (Truck 3 Anchor)</div>
-                    <div className="text-[var(--text-muted)] text-[11px] mt-0.5">Southern Highlands, Spanish Trail, Rhodes Ranch, Mountains Edge (89141, 89148...)</div>
+                    <div className="text-[var(--text-muted)] text-xs mt-0.5">Southern Highlands, Spanish Trail, Rhodes Ranch, Mountains Edge (89141, 89148...)</div>
                   </div>
                   <div className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
                     <div className="text-purple-400 font-bold">CENTRAL_NLV (HQ Radius Hub)</div>
-                    <div className="text-[var(--text-muted)] text-[11px] mt-0.5">3030 Westwood Corridor, Scotch 80s, Las Vegas Country Club, Aliante</div>
+                    <div className="text-[var(--text-muted)] text-xs mt-0.5">3030 Westwood Corridor, Scotch 80s, Las Vegas Country Club, Aliante</div>
                   </div>
                 </div>
               </div>
 
               {/* Spotlight 2: 2-Person Bank Custody State Machine */}
               <div className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+                <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                   SPOTLIGHT B // FINANCIAL CUSTODY
                 </span>
                 <h3 className="text-lg font-bold text-[var(--text-core)] mb-3">
@@ -3916,21 +3826,21 @@ export default function ProjectPage({ params }: Props) {
                 </p>
                 <div className="space-y-3 text-xs">
                   <div className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <span className="font-mono text-[10px] text-amber-400 font-bold block">STEP 1 // FIELD COLLECTION (WITH_VANESSA)</span>
+                    <span className="text-xs text-amber-400 font-bold block">STEP 1 // FIELD COLLECTION (WITH_VANESSA)</span>
                     <p className="text-[var(--text-muted)] mt-1">
                       Estimator logs exact-cent 50% deposit collected on-site via Cash or Check. Job enters <code className="text-amber-300">WITH_VANESSA</code> custody state; installation scheduling remains locked.
                     </p>
                   </div>
                   <div className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <span className="font-mono text-[10px] text-sky-400 font-bold block">STEP 2 // FRONT-DESK BANK DROP VERIFICATION</span>
+                    <span className="text-xs text-sky-400 font-bold block">STEP 2 // FRONT-DESK BANK DROP VERIFICATION</span>
                     <p className="text-[var(--text-muted)] mt-1">
                       Receptionist (<code className="text-sky-300">HH-EEID-002</code>) reconciles the physical bank deposit slip against online banking records.
                     </p>
                   </div>
                   <div className="p-3 rounded-xl bg-[var(--bg-primary)] border border-emerald-500/30">
-                    <span className="font-mono text-[10px] text-emerald-400 font-bold block">STEP 3 // DISPATCH UNLOCK (VERIFIED_IN_BANK)</span>
+                    <span className="text-xs text-emerald-400 font-bold block">STEP 3 // DISPATCH UNLOCK (VERIFIED_IN_BANK)</span>
                     <p className="text-[var(--text-muted)] mt-1">
-                      Only after dual-employee verification does <code className="text-emerald-300">depositPaid</code> unlock for Truck 1–3 installation dispatch, stamping both employee IDs to the audit log.
+                      Only after dual-employee verification does <code className="text-emerald-300">depositPaid</code> clear for Trucks 1 to 3 installation dispatch, stamping both employee IDs to the audit log.
                     </p>
                   </div>
                 </div>
@@ -3938,7 +3848,7 @@ export default function ProjectPage({ params }: Props) {
 
               {/* Spotlight 3: Edge Auth & Privacy Hardening */}
               <div className="p-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+                <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                   SPOTLIGHT C // ZERO-TRUST SECURITY
                 </span>
                 <h3 className="text-lg font-bold text-[var(--text-core)] mb-3">
@@ -3949,15 +3859,15 @@ export default function ProjectPage({ params }: Props) {
                 </p>
                 <ul className="space-y-3 text-xs text-[var(--text-muted)]">
                   <li className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <strong className="text-[var(--text-core)] block mb-0.5 font-mono text-[11px]">Edge-Verified JWT Sessions</strong>
+                    <strong className="text-[var(--text-core)] block mb-0.5 text-xs">Edge-Verified JWT Sessions</strong>
                     Zero-dependency Web Crypto API HMAC-SHA256 tokens stored in <code className="text-[var(--accent-gold)]">HttpOnly; SameSite=Lax</code> cookies, verified inside Next.js Edge Middleware.
                   </li>
                   <li className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <strong className="text-[var(--text-core)] block mb-0.5 font-mono text-[11px]">Public Employee Anonymity</strong>
-                    Zero internal staff names are exposed on the public website—protecting key personnel from competitor poaching while maintaining full Employee ID (<code className="text-[var(--accent-gold)]">HH-EEID-001..007</code>) accountability inside the private CRM.
+                    <strong className="text-[var(--text-core)] block mb-0.5 text-xs">Public Employee Anonymity</strong>
+                    Zero internal staff names are exposed on the public website, protecting key personnel from competitor poaching while maintaining full Employee ID (<code className="text-[var(--accent-gold)]">HH-EEID-001..007</code>) accountability inside the private CRM.
                   </li>
                   <li className="p-3 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
-                    <strong className="text-[var(--text-core)] block mb-0.5 font-mono text-[11px]">Strict Search Engine Isolation</strong>
+                    <strong className="text-[var(--text-core)] block mb-0.5 text-xs">Strict Search Engine Isolation</strong>
                     Every CRM route enforces <code className="text-[var(--accent-gold)]">X-Robots-Tag: noindex, nofollow</code> and role-scoped API guards.
                   </li>
                 </ul>
@@ -3972,14 +3882,14 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)]/40 border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+              <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                 06 // THE 8-PHASE DELIVERY ROADMAP
               </span>
               <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-[var(--text-core)] mb-4">
-                How We Took Holiday Illumination From Legacy Static to Enterprise Grade
+                How We Took Holiday Illumination From Legacy Static to Production Operations
               </h2>
               <p className="text-sm sm:text-base text-[var(--text-muted)] font-light leading-relaxed">
-                Executed across eight disciplined engineering sprints—from monorepo decomposition and luxury brand positioning to behavioral UX telemetry and Robert C. Martin Clean Code verification.
+                Executed across eight disciplined engineering sprints, from monorepo decomposition and luxury brand positioning to behavioral UX telemetry and Robert C. Martin Clean Code verification.
               </p>
             </div>
 
@@ -4031,7 +3941,7 @@ export default function ProjectPage({ params }: Props) {
                   className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded bg-[var(--accent-gold)]/10 text-[var(--accent-gold)] border border-[var(--accent-gold)]/30 font-bold inline-block mb-3">
+                    <span className="text-xs px-2.5 py-1 rounded bg-[var(--accent-gold)]/10 text-[var(--accent-gold)] border border-[var(--accent-gold)]/30 font-bold inline-block mb-3">
                       {step.phase}
                     </span>
                     <h3 className="text-base font-bold text-[var(--text-core)] mb-2">{step.title}</h3>
@@ -4049,7 +3959,7 @@ export default function ProjectPage({ params }: Props) {
         <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl mb-12">
-              <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
+              <span className="text-xs text-[var(--accent-gold)] font-bold block mb-2">
                 07 // TECHNICAL VERIFICATION &amp; QUALITY ASSURANCE
               </span>
               <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-[var(--text-core)] mb-4">
@@ -4064,10 +3974,10 @@ export default function ProjectPage({ params }: Props) {
               {/* Stack Table */}
               <div className="lg:col-span-7 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] overflow-hidden">
                 <div className="px-6 py-4 border-b border-[var(--border-subtle)] flex items-center justify-between">
-                  <span className="text-xs font-mono uppercase tracking-wider text-[var(--accent-gold)] font-bold">
+                  <span className="text-xs text-[var(--accent-gold)] font-bold">
                     Enterprise Architecture Stack
                   </span>
-                  <span className="text-[11px] font-mono text-emerald-400">Zero Build Errors</span>
+                  <span className="text-xs text-emerald-400">Zero Build Errors</span>
                 </div>
                 <div className="divide-y divide-[var(--border-subtle)] text-xs">
                   {[
@@ -4079,7 +3989,7 @@ export default function ProjectPage({ params }: Props) {
                     { layer: 'UX & Accessibility Standard', tech: 'WCAG AAA Contrast, 44×44px Apple HIG Touch Targets, Reduced Motion' },
                   ].map((row, idx) => (
                     <div key={idx} className="px-6 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                      <span className="font-mono text-[var(--text-muted)]">{row.layer}</span>
+                      <span className="text-[var(--text-muted)]">{row.layer}</span>
                       <span className="font-medium text-[var(--text-core)] sm:text-right">{row.tech}</span>
                     </div>
                   ))}
@@ -4113,12 +4023,12 @@ export default function ProjectPage({ params }: Props) {
                   <div key={idx} className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
                     <div className="flex items-center justify-between mb-1.5">
                       <code className="text-xs font-mono text-[var(--accent-gold)] font-bold">{t.suite}</code>
-                      <span className="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 font-mono text-[10px] font-bold">
+                      <span className="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-xs font-bold">
                         PASS
                       </span>
                     </div>
                     <div className="text-xs font-bold text-[var(--text-core)] mb-1">{t.focus}</div>
-                    <p className="text-[11px] text-[var(--text-muted)] font-light leading-relaxed">{t.details}</p>
+                    <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">{t.details}</p>
                   </div>
                 ))}
               </div>
@@ -4129,9 +4039,9 @@ export default function ProjectPage({ params }: Props) {
         {/* ═══════════════════════════════════════════════════════════════
             9. CONVERSION CLOSER & ADVISORY CTA
             ═══════════════════════════════════════════════════════════════ */}
-        <section className="section-padding px-6 lg:px-10 bg-gradient-to-b from-[var(--bg-primary)] to-[#070B13] border-b border-[var(--border-subtle)]">
+        <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
           <div className="max-w-4xl mx-auto text-center">
-            <span className="text-xs font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-3">
+            <span className="text-xs text-[var(--accent-gold)] font-bold block mb-3">
               READY TO ELIMINATE OPERATIONAL BOTTLENECKS?
             </span>
             <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[var(--text-core)] mb-5">
@@ -4162,7 +4072,7 @@ export default function ProjectPage({ params }: Props) {
               </a>
             </div>
 
-            <p className="text-[11px] font-mono text-[var(--text-muted)] mt-6">
+            <p className="text-xs text-[var(--text-muted)] mt-6">
               Official client domain cutover (www.holidayillumination.com) scheduled next week &bull; Internal Operations CRM kept private by NDA &amp; security policy
             </p>
           </div>
@@ -4182,7 +4092,7 @@ export default function ProjectPage({ params }: Props) {
     <main className="w-full flex flex-col min-h-screen">
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
         <div className="max-w-4xl mx-auto">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-mono text-[var(--text-muted)] mb-6">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-6">
             <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
             <span>/</span>
             <Link href="/portfolio" className="hover:text-[var(--accent-gold)] transition-colors">Work</Link>
@@ -4192,12 +4102,12 @@ export default function ProjectPage({ params }: Props) {
 
           {project ? (
             <>
-              <span className="text-xs font-mono uppercase tracking-wider font-bold text-[var(--accent-gold)] block mb-2">
+              <span className="text-xs font-bold text-[var(--accent-gold)] block mb-2">
                 {project.sector} &bull; DIANI BASE
               </span>
               <h1 className="text-h1 font-black tracking-tight mb-4">{project.name}</h1>
               {project.tagline && (
-                <p className="text-sm font-mono text-[var(--text-muted)] mb-6 font-semibold">
+                <p className="text-sm text-[var(--text-muted)] mb-6 font-semibold">
                   {project.tagline}
                 </p>
               )}
@@ -4223,7 +4133,7 @@ export default function ProjectPage({ params }: Props) {
                         <span className="text-xl font-black font-mono text-[var(--accent-gold)] block">
                           {m.value}
                         </span>
-                        <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider">
+                        <span className="text-xs text-[var(--text-muted)]">
                           {m.label}
                         </span>
                       </div>
@@ -4242,9 +4152,7 @@ export default function ProjectPage({ params }: Props) {
                   <span>Visit Client Website</span>
                   <span>↗</span>
                 </a>
-                <Link className="btn-outline text-xs py-3 px-6" href="/contact?service=website">
-                  Discuss a Similar Project &rarr;
-                </Link>
+                <Link className="btn-outline text-xs py-3 px-6 inline-flex items-center gap-2" href="/contact?service=website"><span>Discuss a Similar Project</span><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg></Link>
               </div>
             </>
           ) : (
@@ -4253,9 +4161,7 @@ export default function ProjectPage({ params }: Props) {
               <p className="text-body-lg text-[var(--text-muted)] mb-8">
                 This case study is currently being compiled. Visit our main portfolio to explore current live platforms.
               </p>
-              <Link className="btn-primary text-xs py-3 px-6" href="/portfolio">
-                &larr; View all client work
-              </Link>
+              <Link className="btn-primary text-xs py-3 px-6 inline-flex items-center gap-2" href="/portfolio"><svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" /></svg><span>View all client work</span></Link>
             </>
           )}
         </div>
