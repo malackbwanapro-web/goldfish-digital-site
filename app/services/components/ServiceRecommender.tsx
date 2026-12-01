@@ -22,25 +22,25 @@ export default function ServiceRecommender() {
       { id: 'bookings', label: 'High OTA Commissions & Low Direct Bookings' },
       { id: 'speed', label: 'Slow Mobile Website on Safaricom 4G Networks' },
       { id: 'inquiries', label: 'Missing After-Hours International Inquiries' },
-      { id: 'custom', label: '✍️ Custom / Unique Challenge...' },
+      { id: 'custom', label: 'Custom / Unique Challenge…' },
     ],
     realestate: [
       { id: 'leads', label: 'Poor Quality Leads from Meta/Google Ads' },
       { id: 'followup', label: 'Slow WhatsApp Follow-up & Manual CRM Intake' },
       { id: 'trust', label: 'Lack of Brand Authority for High-Ticket Buyers' },
-      { id: 'custom', label: '✍️ Custom / Unique Challenge...' },
+      { id: 'custom', label: 'Custom / Unique Challenge…' },
     ],
     sme: [
       { id: 'manual', label: 'Drowning in Repetitive WhatsApp Messages & Orders' },
       { id: 'visibility', label: 'Invisible on Google & AI Search (ChatGPT/Perplexity)' },
       { id: 'conversion', label: 'Website Traffic Arrives but Never Converts' },
-      { id: 'custom', label: '✍️ Custom / Unique Challenge...' },
+      { id: 'custom', label: 'Custom / Unique Challenge…' },
     ],
     corporate: [
       { id: 'compliance', label: 'Kenya DPA 2019 / Data Privacy Compliance Needed' },
       { id: 'authority', label: 'Outdated Corporate Identity Hurting Board Pitches' },
       { id: 'workflows', label: 'Fragmented Internal Software & Admin Workflows' },
-      { id: 'custom', label: '✍️ Custom / Unique Challenge...' },
+      { id: 'custom', label: 'Custom / Unique Challenge…' },
     ],
   };
 
