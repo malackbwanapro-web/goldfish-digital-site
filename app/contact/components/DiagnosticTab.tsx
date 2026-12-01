@@ -7,25 +7,25 @@ import { SITE_CONFIG } from '@/lib/constants';
 import type { LeadSubmissionPayload } from '@/lib/leads-api';
 
 export const HURDLE_OPTIONS = [
-  '🏨 High OTA Commissions (18-25% leak)',
-  '📱 Sluggish Mobile Load Speeds on 4G',
-  '📍 Low Google Maps & Local Search Ranking',
-  '💬 Slow Lead Response & No After-Hours Automation',
-  '💸 High Ad Spend with Unclear ROAS / Attribution',
-  '🎨 Outdated Brand Identity Hurting Pricing Power',
+  'High OTA commissions (18 to 25% leak)',
+  'Sluggish mobile load speeds on 4G',
+  'Low Google Maps and local search ranking',
+  'Slow lead response and no after-hours automation',
+  'High ad spend with unclear ROAS or attribution',
+  'Outdated brand identity hurting pricing power',
 ];
 
 const BUDGET_TIERS_KES = [
-  'KShs 15,000 – 25,000',
-  'KShs 50,000 – 80,000',
-  'KShs 80,000 – 100,000',
+  'KShs 15,000 to 25,000',
+  'KShs 50,000 to 80,000',
+  'KShs 80,000 to 100,000',
   'KShs 100,000+',
   'I need guidance',
 ];
 
 const BUDGET_TIERS_USD = [
-  '$150 – $400',
-  '$400 – $800',
+  '$150 to $400',
+  '$400 to $800',
   '$800+',
   'I need guidance',
 ];
@@ -111,41 +111,44 @@ export default function DiagnosticTab({
   };
 
   return (
-    <div className="card-brand p-8 lg:p-12 border border-[var(--border-subtle)] bg-[var(--bg-surface)] shadow-xl rounded-2xl">
+    <div className="card-brand p-8 lg:p-12">
       {hasSubmittedDiagnostic ? (
-        <div className="p-10 text-center rounded-2xl border border-green-500/30 bg-green-500/5 my-4">
-          <div className="w-12 h-12 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center mx-auto mb-4 text-2xl">
-            🛡️
+        <div className="p-8 text-center rounded-2xl border border-emerald-600/30 bg-emerald-500/5 my-4">
+          <div className="w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-700 flex items-center justify-center mx-auto mb-4">
+            <svg aria-hidden="true" className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
           </div>
-          <div className="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 text-xs font-mono font-bold mb-3">
+          <div className="inline-block px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-600/30 text-emerald-800 text-xs font-bold mb-3">
             Reference ID: {lastRequestId || 'GFM-PENDING'}
           </div>
           <h3 className="text-2xl font-black text-[var(--text-core)] mb-2">
             Confidential Diagnostic Intake Received
           </h3>
-          <p className="text-sm text-[var(--text-muted)] font-light max-w-lg mx-auto mb-4 leading-relaxed">
+          <p className="text-sm text-[var(--text-muted)] max-w-lg mx-auto mb-4 leading-relaxed">
             Thank you, <strong className="text-[var(--text-core)]">{clientName}</strong>. We will
             review your enquiry for <strong className="text-[var(--text-core)]">{companyName}</strong>.
           </p>
-          <div className="bg-[var(--bg-primary)] p-4 rounded-xl border border-[var(--border-subtle)] max-w-md mx-auto mb-6 text-xs text-[var(--text-muted)] text-left font-mono space-y-2">
+          <div className="bg-[var(--bg-primary)] p-4 rounded-xl border border-[var(--border-subtle)] max-w-md mx-auto mb-6 text-xs text-[var(--text-muted)] text-left space-y-2">
             <p>
-              📌 <strong>Status:</strong> Accepted by our email provider; delivery pending.
+              <strong>Status:</strong> Accepted by our email provider; delivery pending.
             </p>
             <p>
-              📬 <strong>Delivery:</strong> We will follow up at{' '}
-              <span className="text-[var(--accent-gold)]">{email}</span> to agree the next steps.
+              <strong>Delivery:</strong> We will follow up at{' '}
+              <span className="text-[var(--accent-gold-ink)]">{email}</span> to agree the next steps.
             </p>
             <p>
-              📞 <strong>Need Urgent Support?</strong> Direct line:{' '}
+              <strong>Need Urgent Support?</strong> Direct line:{' '}
               <a
                 href={`tel:+${SITE_CONFIG.WHATSAPP_NUMBER}`}
-                className="text-[var(--accent-gold)] font-bold underline"
+                className="text-[var(--accent-gold-ink)] font-bold underline"
               >
                 {SITE_CONFIG.PHONE_DISPLAY}
               </a>
             </p>
           </div>
           <button
+            type="button"
             onClick={() => {
               setHasSubmittedDiagnostic(false);
               setCurrentStep(1);
@@ -160,26 +163,31 @@ export default function DiagnosticTab({
           {/* Stepper Header */}
           <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
             <div>
-              <span className="text-eyebrow text-xs font-mono block mb-1">PROBLEM &amp; SCOPE INTAKE</span>
+              <p className="text-xs font-semibold text-[var(--accent-gold-ink)] mb-1">
+                Problem and scope intake
+              </p>
               <h2 className="text-2xl font-black tracking-tight text-[var(--text-core)]">
                 Tell us the problem. We’ll engineer the outcome.
               </h2>
             </div>
             <div className="flex items-center gap-2">
               {[1, 2, 3].map((stepNum) => (
-                <div
+                <button
+                  type="button"
                   key={stepNum}
+                  aria-label={`Step ${stepNum}`}
+                  aria-current={currentStep === stepNum ? 'step' : undefined}
                   onClick={() => setCurrentStep(stepNum as 1 | 2 | 3)}
-                  className={`w-7 h-7 rounded-full flex items-center justify-center font-mono text-xs cursor-pointer transition-all ${
+                  className={`w-8 h-8 rounded-full flex items-center justify-center font-mono text-xs cursor-pointer transition-colors ${
                     currentStep === stepNum
-                      ? 'bg-[var(--accent-gold)] text-[#0D0D0D] font-bold shadow-sm'
+                      ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)] font-bold'
                       : currentStep > stepNum
-                      ? 'bg-green-500/20 text-green-400 border border-green-500/30'
+                      ? 'bg-emerald-500/15 text-emerald-700 border border-emerald-600/30'
                       : 'bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-[var(--text-muted)]'
                   }`}
                 >
                   {stepNum}
-                </div>
+                </button>
               ))}
             </div>
           </div>
@@ -205,10 +213,10 @@ export default function DiagnosticTab({
                       onNameChange(e.target.value);
                       if (step1HasErrors) setStep1HasErrors(false);
                     }}
-                    placeholder="Your Full Name *"
-                    className={`p-3.5 rounded-xl bg-[var(--bg-primary)] border text-xs font-mono text-[var(--text-core)] focus:outline-none focus:border-[var(--accent-gold)] ${
+                    placeholder="Your full name *"
+                    className={`w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border text-sm text-[var(--text-core)] ${
                       step1HasErrors && !clientName
-                        ? 'border-red-500 bg-red-500/5'
+                        ? 'border-red-600 bg-red-500/5'
                         : 'border-[var(--border-subtle)]'
                     }`}
                   />
@@ -227,10 +235,10 @@ export default function DiagnosticTab({
                       setCompanyName(e.target.value);
                       if (step1HasErrors) setStep1HasErrors(false);
                     }}
-                    placeholder="Business / Company Name *"
-                    className={`p-3.5 rounded-xl bg-[var(--bg-primary)] border text-xs font-mono text-[var(--text-core)] focus:outline-none focus:border-[var(--accent-gold)] ${
+                    placeholder="Business / Company name *"
+                    className={`w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border text-sm text-[var(--text-core)] ${
                       step1HasErrors && !companyName
-                        ? 'border-red-500 bg-red-500/5'
+                        ? 'border-red-600 bg-red-500/5'
                         : 'border-[var(--border-subtle)]'
                     }`}
                   />
@@ -251,10 +259,10 @@ export default function DiagnosticTab({
                       setEmail(e.target.value);
                       if (step1HasErrors) setStep1HasErrors(false);
                     }}
-                    placeholder="Your Business Email *"
-                    className={`p-3.5 rounded-xl bg-[var(--bg-primary)] border text-xs font-mono text-[var(--text-core)] focus:outline-none focus:border-[var(--accent-gold)] ${
+                    placeholder="Your business email *"
+                    className={`w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border text-sm text-[var(--text-core)] ${
                       step1HasErrors && !email
-                        ? 'border-red-500 bg-red-500/5'
+                        ? 'border-red-600 bg-red-500/5'
                         : 'border-[var(--border-subtle)]'
                     }`}
                   />
@@ -273,10 +281,10 @@ export default function DiagnosticTab({
                       onPhoneChange(e.target.value);
                       if (step1HasErrors) setStep1HasErrors(false);
                     }}
-                    placeholder="Phone / WhatsApp Number *"
-                    className={`p-3.5 rounded-xl bg-[var(--bg-primary)] border text-xs font-mono text-[var(--text-core)] focus:outline-none focus:border-[var(--accent-gold)] ${
+                    placeholder="Phone / WhatsApp number *"
+                    className={`w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border text-sm text-[var(--text-core)] ${
                       step1HasErrors && !clientPhone
-                        ? 'border-red-500 bg-red-500/5'
+                        ? 'border-red-600 bg-red-500/5'
                         : 'border-[var(--border-subtle)]'
                     }`}
                   />
@@ -292,14 +300,14 @@ export default function DiagnosticTab({
                   type="url"
                   value={website}
                   onChange={(e) => setWebsite(e.target.value)}
-                  placeholder="Website or Social Link (e.g. https://yourbusiness.co.ke)"
-                  className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] focus:outline-none focus:border-[var(--accent-gold)]"
+                  placeholder="Website or social link (e.g. https://yourbusiness.co.ke)"
+                  className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm text-[var(--text-core)]"
                 />
               </div>
 
               {step1HasErrors && (
-                <p className="text-xs font-mono text-red-400 bg-red-500/10 border border-red-500/20 p-2.5 rounded-lg">
-                  ⚠️ Please provide your full name, company, email, and phone/WhatsApp to continue.
+                <p role="alert" className="text-xs text-red-700 bg-red-500/10 border border-red-500/30 p-3 rounded-lg">
+                  Please provide your full name, company, email, and phone or WhatsApp to continue.
                 </p>
               )}
 
@@ -314,9 +322,9 @@ export default function DiagnosticTab({
                     setStep1HasErrors(false);
                     setCurrentStep(2);
                   }}
-                  className="btn-primary text-xs py-3 px-8"
+                  className="btn-primary text-sm py-3 px-8 whitespace-nowrap"
                 >
-                  Continue to Step 2: Key Hurdles →
+                  Continue to Step 2: Key Hurdles
                 </button>
               </div>
             </div>
@@ -328,7 +336,7 @@ export default function DiagnosticTab({
               <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
                 Step 2: What Are Your Core Operational Bottlenecks?
               </h3>
-              <p className="text-xs text-[var(--text-muted)] font-light">
+              <p className="text-sm text-[var(--text-muted)]">
                 Select all that currently apply to your business:
               </p>
 
@@ -340,33 +348,35 @@ export default function DiagnosticTab({
                       type="button"
                       key={idx}
                       onClick={() => toggleHurdle(hurdle)}
-                      className={`p-4 rounded-xl border text-left text-xs font-mono transition-all flex items-center justify-between ${
+                      className={`min-h-[48px] p-4 rounded-xl border text-left text-xs font-medium transition-colors flex items-center justify-between gap-3 ${
                         isSelected
-                          ? 'bg-[var(--accent-gold)]/10 border-[var(--accent-gold)] text-[var(--text-core)] shadow-sm'
-                          : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-muted)] hover:border-[var(--accent-gold)]/30'
+                          ? 'bg-[var(--accent-gold)]/10 border-[var(--accent-gold)] text-[var(--text-core)]'
+                          : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-muted)] hover:border-[var(--accent-gold)]/50'
                       }`}
                     >
                       <span>{hurdle}</span>
-                      <span className="text-sm font-bold ml-2">{isSelected ? '✓' : '+'}</span>
+                      <span className="text-sm font-bold shrink-0" aria-hidden="true">
+                        {isSelected ? 'Selected' : '+'}
+                      </span>
                     </button>
                   );
                 })}
               </div>
 
-              <div className="pt-6 flex items-center justify-between">
+              <div className="pt-6 flex flex-wrap items-center justify-between gap-3">
                 <button
                   type="button"
                   onClick={() => setCurrentStep(1)}
-                  className="btn-outline text-xs py-2.5 px-6"
+                  className="btn-outline text-sm py-2.5 px-6 whitespace-nowrap"
                 >
-                  ← Back to Step 1
+                  Back to Step 1
                 </button>
                 <button
                   type="button"
                   onClick={() => setCurrentStep(3)}
-                  className="btn-primary text-xs py-3 px-8"
+                  className="btn-primary text-sm py-3 px-8 whitespace-nowrap"
                 >
-                  Continue to Step 3: Budget &amp; Scope →
+                  Continue to Step 3: Budget &amp; Scope
                 </button>
               </div>
             </div>
@@ -375,20 +385,20 @@ export default function DiagnosticTab({
           {/* STEP 3: SME BUDGET CALIBRATION */}
           {currentStep === 3 && (
             <div className="space-y-6">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-4 flex-wrap">
                 <h3 className="text-base font-bold text-[var(--text-core)]">
                   Step 3: SME Budget Band &amp; Additional Context
                 </h3>
-                <div className="inline-flex rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-1 text-xs font-mono">
+                <div className="inline-flex rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-1 text-xs">
                   <button
                     type="button"
                     onClick={() => {
                       setCurrency('KES');
                       setSelectedBudget('');
                     }}
-                    className={`px-3 py-1 rounded transition-all ${
+                    className={`min-h-[36px] px-3 py-1 rounded transition-colors ${
                       currency === 'KES'
-                        ? 'bg-[var(--accent-gold)] text-[#0D0D0D] font-bold'
+                        ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)] font-bold'
                         : 'text-[var(--text-muted)]'
                     }`}
                   >
@@ -400,9 +410,9 @@ export default function DiagnosticTab({
                       setCurrency('USD');
                       setSelectedBudget('');
                     }}
-                    className={`px-3 py-1 rounded transition-all ${
+                    className={`min-h-[36px] px-3 py-1 rounded transition-colors ${
                       currency === 'USD'
-                        ? 'bg-[var(--accent-gold)] text-[#0D0D0D] font-bold'
+                        ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)] font-bold'
                         : 'text-[var(--text-muted)]'
                     }`}
                   >
@@ -418,10 +428,10 @@ export default function DiagnosticTab({
                     type="button"
                     key={tier}
                     onClick={() => setSelectedBudget(tier)}
-                    className={`p-3.5 rounded-xl border text-center text-xs font-mono transition-all ${
+                    className={`min-h-[44px] p-3.5 rounded-xl border text-center text-xs font-mono transition-colors ${
                       selectedBudget === tier
-                        ? 'bg-[var(--accent-gold)] border-[var(--accent-gold)] text-[#0D0D0D] font-bold shadow-sm'
-                        : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-core)] hover:border-[var(--accent-gold)]/40'
+                        ? 'bg-[var(--accent-gold)] border-[var(--accent-gold)] text-[var(--ink-on-gold)] font-bold'
+                        : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-core)] hover:border-[var(--accent-gold)]/50'
                     }`}
                   >
                     {tier}
@@ -430,12 +440,9 @@ export default function DiagnosticTab({
               </div>
 
               <div>
-                <label className="text-xs font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-2">
-                  Any specific notes or questions for our engineering audit?
-                </label>
                 <div className="min-w-0">
                   <label className="field-label" htmlFor="diagNotes">
-                    Project notes
+                    Any specific notes or questions for our engineering audit?
                   </label>
                   <textarea
                     id="diagNotes"
@@ -443,8 +450,8 @@ export default function DiagnosticTab({
                     value={projectNotes}
                     onChange={(e) => setProjectNotes(e.target.value)}
                     rows={3}
-                    placeholder="e.g. We want to stop relying on Booking.com for 80% of our guests and need direct M-Pesa bookings..."
-                    className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] focus:outline-none focus:border-[var(--accent-gold)] leading-relaxed"
+                    placeholder="e.g. We want to stop relying on Booking.com for 80% of our guests and need direct M-Pesa bookings…"
+                    className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm text-[var(--text-core)] leading-relaxed"
                   />
                 </div>
               </div>
@@ -453,19 +460,19 @@ export default function DiagnosticTab({
                 <button
                   type="button"
                   onClick={() => setCurrentStep(2)}
-                  className="btn-outline text-xs py-2.5 px-6"
+                  className="btn-outline text-sm py-2.5 px-6 whitespace-nowrap"
                 >
-                  ← Back to Step 2
+                  Back to Step 2
                 </button>
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full sm:w-auto btn-primary text-xs py-3.5 px-8 shadow-md flex items-center justify-center gap-2"
+                  className="w-full sm:w-auto btn-primary text-sm py-3.5 px-8 whitespace-nowrap"
                 >
                   {isSubmitting ? (
-                    <span>Submitting...</span>
+                    <span>Submitting…</span>
                   ) : (
-                    <span>Submit project enquiry →</span>
+                    <span>Submit project enquiry</span>
                   )}
                 </button>
               </div>

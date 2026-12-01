@@ -150,7 +150,7 @@ export default function ContactClient() {
             rel="noopener noreferrer"
             className="btn-primary mb-6"
           >
-            Continue in WhatsApp — press Send to send your message
+            Continue in WhatsApp: press Send to send your message
           </a>
         )}
       </div>
@@ -160,47 +160,53 @@ export default function ContactClient() {
         <div className="card-brand p-5 mb-6">
           <h2 className="text-lg font-bold">{currentServiceOffer.title}</h2>
           <p>
-            {currentServiceOffer.price} · {currentServiceOffer.period}
+            {currentServiceOffer.price} ({currentServiceOffer.period})
           </p>
           <p className="text-sm mt-2">{currentServiceOffer.exclusions}</p>
         </div>
       )}
 
       {/* Tri-Modal Tab Switcher */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 p-1.5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-md mb-10 max-w-2xl mx-auto">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 p-1.5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-sm mb-10 max-w-2xl mx-auto">
         <button
           onClick={() => setActiveTab('whatsapp')}
-          className={`py-3 px-3 rounded-xl text-xs font-mono uppercase tracking-wider font-bold transition-all flex items-center justify-center gap-2 ${
+          className={`min-h-[44px] py-2.5 px-4 rounded-xl text-sm font-semibold transition-colors flex items-center justify-center gap-2 ${
             activeTab === 'whatsapp'
-              ? 'bg-emerald-600 text-white shadow-md'
+              ? 'bg-emerald-700 text-[var(--text-inverse)]'
               : 'text-[var(--text-muted)] hover:text-[var(--text-core)]'
           }`}
         >
-          <span>💬</span>
+          <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+          </svg>
           <span>1-Tap WhatsApp</span>
         </button>
 
         <button
           onClick={() => setActiveTab('calendar')}
-          className={`py-3 px-3 rounded-xl text-xs font-mono uppercase tracking-wider font-bold transition-all flex items-center justify-center gap-2 ${
+          className={`min-h-[44px] py-2.5 px-4 rounded-xl text-sm font-semibold transition-colors flex items-center justify-center gap-2 ${
             activeTab === 'calendar'
-              ? 'bg-[var(--accent-gold)] text-[#0D0D0D] shadow-md'
+              ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]'
               : 'text-[var(--text-muted)] hover:text-[var(--text-core)]'
           }`}
         >
-          <span>📅</span>
+          <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
           <span>15-Min Slot</span>
         </button>
 
         <button
           onClick={() => setActiveTab('diagnostic')}
-          className={`py-3 px-3 rounded-xl text-xs font-mono uppercase tracking-wider font-bold transition-all flex items-center justify-center gap-2 ${
+          className={`min-h-[44px] py-2.5 px-4 rounded-xl text-sm font-semibold transition-colors flex items-center justify-center gap-2 ${
             activeTab === 'diagnostic'
-              ? 'bg-[var(--accent-gold)] text-[#0D0D0D] shadow-md'
+              ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)]'
               : 'text-[var(--text-muted)] hover:text-[var(--text-core)]'
           }`}
         >
-          <span>🛡️</span>
+          <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
           <span>Project enquiry</span>
         </button>
       </div>

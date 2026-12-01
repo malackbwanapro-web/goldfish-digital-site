@@ -18,18 +18,15 @@ export default function PortfolioPage() {
       {/* ═══ HERO SECTION ═══ */}
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
         <div className="max-w-7xl mx-auto">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-mono text-[var(--text-muted)] mb-4">
-            <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
-            <span>/</span>
-            <span className="text-[var(--accent-gold)] font-bold">Work</span>
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-4">
+            <Link href="/" className="hover:text-[var(--accent-gold-ink)] transition-colors">Home</Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-[var(--accent-gold-ink)] font-semibold">Work</span>
           </nav>
 
-          <div className="flex items-center gap-2 mb-4">
-            <span className="w-2.5 h-2.5 rounded-full bg-[var(--accent-gold)]" />
-            <span className="text-[11px] font-mono uppercase tracking-wider font-bold text-[var(--accent-gold)]">
-              GOLDFISH MARKETING PORTFOLIO &amp; CASE STUDIES
-            </span>
-          </div>
+          <p className="text-xs font-semibold text-[var(--accent-gold-ink)] mb-4">
+            Goldfish Marketing portfolio and case studies
+          </p>
 
           <h1 className="text-h1 font-black tracking-tight mb-5 max-w-4xl">
             See the work. Verified systems that drive real revenue.
@@ -40,10 +37,10 @@ export default function PortfolioPage() {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <Link className="btn-primary text-xs py-3 px-6 shadow-sm" href="/contact?service=website">
-              Discuss your project with Malack →
+            <Link className="btn-primary text-xs py-3 px-6 whitespace-nowrap" href="/contact?service=website">
+              Discuss your project with Malack
             </Link>
-            <Link className="btn-outline text-xs py-3 px-6" href="/services">
+            <Link className="btn-outline text-xs py-3 px-6 whitespace-nowrap" href="/services">
               Explore all 6 service capabilities
             </Link>
           </div>
@@ -55,14 +52,11 @@ export default function PortfolioPage() {
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div>
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                FEATURED WORK
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                 In-Depth Client Case Studies
               </h2>
             </div>
-            <p className="text-xs text-[var(--text-muted)] font-mono max-w-md">
+            <p className="text-xs text-[var(--text-muted)] max-w-md">
               Every project is backed by verified client delivery, live production URLs, and empirical operational architecture.
             </p>
           </div>
@@ -71,30 +65,30 @@ export default function PortfolioPage() {
             {PUBLISHED_PROJECTS.map((project, idx) => (
               <ScrollReveal
                 key={project.slug}
-                delay={idx * 0.1}
+                delay={idx * 0.05}
                 className={project.isFlagship ? 'md:col-span-2 flex' : 'flex'}
               >
                 <article
-                  className={`card-brand p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between w-full ${
-                    project.isFlagship ? 'ring-1 ring-[var(--accent-gold)]/30' : ''
+                  className={`card-brand p-8 bg-[var(--bg-primary)] flex flex-col justify-between w-full ${
+                    project.isFlagship ? 'border-[var(--accent-gold)]/50' : ''
                   }`}
                 >
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                      <span className="text-xs font-mono text-[var(--accent-gold)] uppercase tracking-wider font-bold">
+                      <span className="text-xs text-[var(--accent-gold-ink)] font-semibold">
                         {project.sector}
                       </span>
                       {project.isFlagship && (
-                        <span className="px-3 py-1 rounded-full text-[10px] font-mono font-bold bg-[var(--accent-gold)]/15 border border-[var(--accent-gold)]/40 text-[var(--accent-gold)]">
-                          ● FLAGSHIP{' '}
+                        <span className="px-3 py-1 rounded-full text-xs font-semibold bg-[var(--accent-gold)]/15 border border-[var(--accent-gold)]/40 text-[var(--accent-gold-ink)]">
+                          Flagship{' '}
                           {project.slug === 'holiday-illumination-las-vegas'
-                            ? 'INTERNATIONAL ENTERPRISE & AI CRM'
+                            ? 'International Enterprise & AI CRM'
                             : project.sector.includes('Multi-Property')
-                              ? 'MULTI-PROPERTY HOSPITALITY'
+                              ? 'Multi-Property Hospitality'
                               : project.sector.includes('Dining') || project.sector.includes('Restaurant') || project.sector.includes('Nightlife')
-                                ? 'DINING & NIGHTLIFE'
-                                : 'HOSPITALITY'}{' '}
-                          CASE STUDY
+                                ? 'Dining & Nightlife'
+                                : 'Hospitality'}{' '}
+                          Case Study
                         </span>
                       )}
                     </div>
@@ -104,7 +98,7 @@ export default function PortfolioPage() {
                     </h3>
 
                     {project.tagline && (
-                      <p className="text-sm font-mono font-semibold text-[var(--text-muted)] mb-4">
+                      <p className="text-sm font-semibold text-[var(--text-muted)] mb-4">
                         {project.tagline}
                       </p>
                     )}
@@ -115,13 +109,13 @@ export default function PortfolioPage() {
 
                     {/* Metrics strip for flagship */}
                     {project.metrics && (
-                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] mb-6">
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-y border-[var(--border-subtle)] mb-6">
                         {project.metrics.map((metric, metricIndex) => (
                           <div key={metricIndex} className="flex flex-col">
-                            <span className="text-lg lg:text-xl font-black font-mono text-[var(--accent-gold)]">
+                            <span className="text-lg lg:text-xl font-black font-mono text-[var(--accent-gold-ink)]">
                               {metric.value}
                             </span>
-                            <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider mt-0.5">
+                            <span className="text-xs text-[var(--text-muted)] mt-0.5">
                               {metric.label}
                             </span>
                           </div>
@@ -135,7 +129,7 @@ export default function PortfolioPage() {
                         {project.tags.map((tag, tagIndex) => (
                           <span
                             key={tagIndex}
-                            className="px-2.5 py-1 rounded-md text-[10px] font-mono bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]"
+                            className="px-2.5 py-1 rounded-md text-xs bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-core)]"
                           >
                             {tag}
                           </span>
@@ -146,23 +140,25 @@ export default function PortfolioPage() {
 
                   <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-[var(--border-subtle)]">
                     <Link
-                      className="btn-primary text-xs py-2.5 px-5 shadow-sm"
+                      className="btn-primary text-xs py-2.5 px-5 whitespace-nowrap"
                       href={`/portfolio/${project.slug}`}
                     >
-                      Explore Deep-Dive Case Study →
+                      Explore Deep-Dive Case Study
                     </Link>
                     <a
-                      className="text-xs font-mono font-bold text-[var(--text-muted)] hover:text-[var(--accent-gold)] transition-colors inline-flex items-center gap-1"
+                      className="text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--accent-gold-ink)] transition-colors inline-flex items-center gap-1.5 whitespace-nowrap"
                       href={project.url}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
                       <span>
                         {project.slug === 'holiday-illumination-las-vegas'
-                          ? 'Preview Public Staging (www.holidayillumination.com Cutover Next Week)'
+                          ? 'Preview Public Staging (www.holidayillumination.com)'
                           : 'Visit Live Platform'}
                       </span>
-                      <span>↗</span>
+                      <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                      </svg>
                     </a>
                   </div>
                 </article>
@@ -173,9 +169,6 @@ export default function PortfolioPage() {
           {/* More Client Platforms Grid */}
           <div className="pt-12 border-t border-[var(--border-subtle)]">
             <div className="mb-8">
-              <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-                EXPANDED CLIENT ROSTER
-              </span>
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                 More Live Client Platforms
               </h2>
@@ -188,10 +181,10 @@ export default function PortfolioPage() {
               {ACTUAL_CLIENTS.map((client) => (
                 <article
                   key={client.id}
-                  className="card-brand p-6 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between hover:border-[var(--accent-gold)]/40 transition-all duration-300"
+                  className="card-brand p-6 bg-[var(--bg-primary)] flex flex-col justify-between hover:border-[var(--accent-gold)]/50 transition-colors duration-300"
                 >
                   <div>
-                    <span className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-wider block mb-2 font-bold">
+                    <span className="text-xs text-[var(--accent-gold-ink)] block mb-2 font-semibold">
                       {client.sector}
                     </span>
                     <h3 className="text-lg font-bold text-[var(--text-core)] mb-2">
@@ -200,28 +193,30 @@ export default function PortfolioPage() {
                     <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed mb-4">
                       {client.tagline}
                     </p>
-                    <div className="p-3 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] mb-4">
-                      <span className="text-xs font-black font-mono text-[var(--accent-gold)] block">
+                    <div className="pt-3 border-t border-[var(--border-subtle)] mb-4">
+                      <span className="text-sm font-bold font-mono text-[var(--accent-gold-ink)] block">
                         {client.metrics.value}
                       </span>
-                      <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                      <span className="text-xs text-[var(--text-muted)]">
                         {client.metrics.label}
                       </span>
                     </div>
                   </div>
 
-                  <div className="pt-4 border-t border-[var(--border-subtle)] flex items-center justify-between">
-                    <span className="text-[10px] font-mono text-[var(--text-muted)]">
+                  <div className="pt-4 border-t border-[var(--border-subtle)] flex items-center justify-between gap-2">
+                    <span className="text-xs text-[var(--text-muted)]">
                       {client.domain}
                     </span>
                     <a
                       href={client.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs font-mono font-bold text-[var(--accent-gold)] hover:underline inline-flex items-center gap-1"
+                      className="text-xs font-semibold text-[var(--accent-gold-ink)] hover:underline inline-flex items-center gap-1 whitespace-nowrap"
                     >
                       <span>Visit Site</span>
-                      <span>↗</span>
+                      <svg aria-hidden="true" className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                      </svg>
                     </a>
                   </div>
                 </article>
@@ -241,10 +236,10 @@ export default function PortfolioPage() {
             Whether you run a luxury resort looking to slash OTA commissions or an established Kenyan SME needing measurable search dominance, work directly with Malack to agree on a practical scope.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link className="btn-primary text-xs py-3 px-8 shadow-sm w-full sm:w-auto" href="/contact?service=website">
-              Discuss your project →
+            <Link className="btn-primary text-xs py-3 px-8 w-full sm:w-auto whitespace-nowrap" href="/contact?service=website">
+              Discuss your project
             </Link>
-            <Link className="btn-outline text-xs py-3 px-8 w-full sm:w-auto" href="/diani">
+            <Link className="btn-outline text-xs py-3 px-8 w-full sm:w-auto whitespace-nowrap" href="/diani">
               Explore Diani local hub
             </Link>
           </div>

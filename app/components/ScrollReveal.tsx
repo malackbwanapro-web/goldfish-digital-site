@@ -8,37 +8,40 @@ interface ScrollRevealProps {
   delay?: number;
   duration?: number;
   yOffset?: number;
+  immediate?: boolean;
   className?: string;
 }
 
 /**
- * ScrollReveal: Design Spells Ethereal Rise Entrance
- * GPU-accelerated entrance with quintic ease-out curve.
- * Automatically respects OS prefers-reduced-motion preferences.
+ * ScrollReveal: Subtle Entrance Motion
+ * Ships visible at rest in SSR and with scripting off (Floor Gate 62),
+ * and respects OS prefers-reduced-motion preferences.
  */
 export default function ScrollReveal({
   children,
   delay = 0,
-  duration = 0.65,
-  yOffset = 22,
+  duration = 0.45,
+  yOffset = 10,
+  immediate = false,
   className = '',
 }: ScrollRevealProps) {
   const shouldReduceMotion = useReducedMotion();
 
-  if (shouldReduceMotion) {
+  if (shouldReduceMotion || immediate) {
     return <div className={className}>{children}</div>;
   }
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: yOffset }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
       transition={{
         duration,
         delay,
-        ease: [0.16, 1, 0.3, 1], // Quintic ease-out for luxury editorial feel
+        ease: [0.16, 1, 0.3, 1],
       }}
+      style={{ willChange: yOffset ? 'transform' : 'auto' }}
       className={className}
     >
       {children}

@@ -72,7 +72,7 @@ export default function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
+      className={`sticky top-0 z-50 w-full transition-[background-color,border-color,box-shadow] duration-300 ${
         scrolled || isOpen
           ? 'bg-[var(--bg-primary)] border-b border-[var(--border-accent)]/30 shadow-lg'
           : 'bg-[var(--bg-primary)]/90 backdrop-blur-md border-b border-transparent'
@@ -81,10 +81,10 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between relative z-50">
         {/* Brand Logo - Design Spell: Crest Gyroscopic Micro-Gleam */}
         <Link href="/" onClick={() => setIsOpen(false)} className="flex items-center gap-3 group text-decoration-none">
-          <div className="w-10 h-10 rounded-full border-2 border-[var(--accent-gold)] flex items-center justify-center bg-[var(--bg-surface)] overflow-hidden shadow-sm group-hover:scale-110 group-hover:rotate-6 group-hover:border-[var(--accent-gold)] group-hover:shadow-[0_0_15px_rgba(var(--accent-gold-rgb),0.35)] transition-all duration-300">
-            <span className="text-[var(--accent-gold)] font-black text-lg tracking-tighter group-hover:scale-105 transition-transform duration-200">G</span>
+          <div className="w-10 h-10 rounded-full border-2 border-[var(--accent-gold)] flex items-center justify-center bg-[var(--bg-surface)] overflow-hidden shadow-sm group-hover:scale-110 group-hover:rotate-6 group-hover:border-[var(--accent-gold)] transition-[transform,border-color] duration-300">
+            <span className="text-[var(--accent-gold-ink)] font-black text-lg tracking-tighter group-hover:scale-105 transition-transform duration-200">G</span>
           </div>
-          <span className="font-extrabold text-lg tracking-wider text-[var(--text-core)] uppercase group-hover:text-[var(--accent-gold)] transition-colors duration-200">
+          <span className="font-extrabold text-lg text-[var(--text-core)] group-hover:text-[var(--accent-gold-ink)] transition-colors duration-200">
             Goldfish Marketing
           </span>
         </Link>
@@ -117,7 +117,7 @@ export default function Header() {
             aria-label="Toggle theme"
           >
             {theme === 'light' ? (
-              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -126,7 +126,7 @@ export default function Header() {
                 />
               </svg>
             ) : (
-              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -137,7 +137,7 @@ export default function Header() {
             )}
           </button>
 
-          <Link href="/contact" className="btn-primary text-xs py-2.5 px-6 shadow-sm">
+          <Link href="/contact" className="btn-primary text-sm py-2.5 px-6">
             Request an Audit
           </Link>
         </div>
@@ -151,16 +151,16 @@ export default function Header() {
             aria-label="Toggle theme"
           >
             {theme === 'light' ? (
-              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   strokeWidth={2}
-                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
                 />
               </svg>
             ) : (
-              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -174,7 +174,7 @@ export default function Header() {
           {/* Mobile Hamburger Toggle - 48px Touch Target */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="w-12 h-12 min-w-[48px] min-h-[48px] flex flex-col justify-center items-center gap-1.5 focus:outline-none bg-[var(--bg-surface)] rounded-full border border-[var(--border-subtle)] active:scale-95 transition-transform"
+            className="w-12 h-12 min-w-[48px] min-h-[48px] flex flex-col justify-center items-center gap-1.5 bg-[var(--bg-surface)] rounded-full border border-[var(--border-subtle)] active:scale-95 transition-transform"
             aria-label="Toggle navigation menu"
             aria-expanded={isOpen}
           >
@@ -199,7 +199,7 @@ export default function Header() {
 
       {/* Mobile Menu Drawer (Opaque Solid Surface Container) */}
       <div
-        className={`fixed inset-x-0 top-20 bottom-0 bg-[var(--bg-primary)] z-40 transition-all duration-300 ease-in-out lg:hidden flex flex-col justify-between overflow-y-auto px-6 py-8 border-t border-[var(--border-subtle)] ${
+        className={`fixed inset-x-0 top-20 bottom-0 bg-[var(--bg-primary)] z-40 transition-[opacity,transform] duration-300 ease-in-out lg:hidden flex flex-col justify-between overflow-y-auto px-6 py-8 border-t border-[var(--border-subtle)] ${
           isOpen ? 'opacity-100 translate-y-0 pointer-events-auto' : 'opacity-0 -translate-y-4 pointer-events-none'
         }`}
       >
@@ -211,18 +211,18 @@ export default function Header() {
                 key={link.label}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className={`p-4 rounded-xl border transition-all duration-200 flex flex-col gap-1 ${
+                className={`p-4 rounded-xl border transition-colors duration-200 flex flex-col gap-1 ${
                   isActive
                     ? 'bg-[var(--bg-surface)] border-[var(--accent-gold)] shadow-sm'
                     : 'bg-[var(--bg-surface)]/60 border-[var(--border-subtle)] hover:border-[var(--accent-gold)]/50'
                 }`}
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-lg font-bold text-[var(--text-core)] tracking-wide flex items-center gap-2">
+                  <span className="text-lg font-bold text-[var(--text-core)] flex items-center gap-2">
                     {isActive && <span className="w-2 h-2 rounded-full bg-[var(--accent-gold)]" />}
                     {link.label}
                   </span>
-                  <svg className="w-5 h-5 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg aria-hidden="true" className="w-5 h-5 text-[var(--accent-gold-ink)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
                 </div>
@@ -234,23 +234,23 @@ export default function Header() {
           <Link
             href="/contact"
             onClick={() => setIsOpen(false)}
-            className="btn-primary w-full text-center text-sm shadow-md py-4 mt-2"
+            className="btn-primary w-full text-center text-sm py-4 mt-2"
           >
-            Request a Free Audit →
+            Request a Free Audit
           </Link>
         </nav>
 
         {/* Mobile Drawer Footer Contacts */}
         <div className="max-w-md mx-auto w-full pt-6 mt-6 border-t border-[var(--border-subtle)] text-center space-y-2">
-          <p className="text-xs font-mono text-[var(--text-muted)] tracking-wider">
-            Based in Diani, Kwale County • Working across Kenya
+          <p className="text-xs text-[var(--text-muted)]">
+            Based in Diani, Kwale County, working across Kenya
           </p>
-          <div className="flex items-center justify-center gap-4 text-xs font-mono">
-            <a href={`tel:+${SITE_CONFIG.WHATSAPP_NUMBER}`} className="text-[var(--accent-gold)] hover:underline">
-              📞 {SITE_CONFIG.PHONE_DISPLAY}
+          <div className="flex items-center justify-center gap-4 text-xs">
+            <a href={`tel:+${SITE_CONFIG.WHATSAPP_NUMBER}`} className="text-[var(--accent-gold-ink)] hover:underline">
+              {SITE_CONFIG.PHONE_DISPLAY}
             </a>
-            <a href={buildWhatsAppUrl()} target="_blank" rel="noopener noreferrer" className="text-emerald-500 hover:underline">
-              💬 WhatsApp
+            <a href={buildWhatsAppUrl()} target="_blank" rel="noopener noreferrer" className="text-[var(--text-core)] font-semibold hover:underline">
+              WhatsApp Direct
             </a>
           </div>
         </div>
@@ -259,7 +259,7 @@ export default function Header() {
       {/* Design Spell: The Horizon Glow reading progress bar */}
       <motion.div
         style={{ scaleX }}
-        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[var(--accent-gold)] via-[#F3E5AB] to-[var(--accent-gold)] origin-left z-50 pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[var(--accent-gold)] via-[var(--accent-gold-light)] to-[var(--accent-gold)] origin-left z-50 pointer-events-none"
       />
     </header>
   );

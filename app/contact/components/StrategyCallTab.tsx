@@ -94,39 +94,42 @@ export default function StrategyCallTab({
   };
 
   return (
-    <div className="card-brand p-8 lg:p-12 border border-[var(--border-subtle)] bg-[var(--bg-surface)] shadow-xl rounded-2xl">
+    <div className="card-brand p-8 lg:p-12">
       {hasBookedSlot ? (
-        <div className="p-10 text-center rounded-2xl border border-green-500/30 bg-green-500/5 my-4">
-          <div className="w-12 h-12 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center mx-auto mb-4 text-2xl">
-            ✓
+        <div className="p-8 text-center rounded-2xl border border-emerald-600/30 bg-emerald-500/5 my-4">
+          <div className="w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-700 flex items-center justify-center mx-auto mb-4">
+            <svg aria-hidden="true" className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
           </div>
-          <div className="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 text-xs font-mono font-bold mb-3">
+          <div className="inline-block px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-600/30 text-emerald-800 text-xs font-bold mb-3">
             Reference ID: {lastRequestId || 'GFM-PENDING'}
           </div>
           <h3 className="text-2xl font-black text-[var(--text-core)] mb-2">
-            Strategy Call Request Received!
+            Strategy Call Request Received
           </h3>
-          <p className="text-sm text-[var(--text-muted)] font-light max-w-lg mx-auto mb-4 leading-relaxed">
+          <p className="text-sm text-[var(--text-muted)] max-w-lg mx-auto mb-4 leading-relaxed">
             Thank you, <strong className="text-[var(--text-core)]">{clientName}</strong>. Your
             request for{' '}
-            <span className="text-[var(--accent-gold)] font-mono font-bold">
+            <span className="text-[var(--accent-gold-ink)] font-semibold">
               {selectedDay} at {selectedTime} (EAT)
             </span>{' '}
             has been accepted by our email provider for delivery. It is not a confirmed
             appointment.
           </p>
-          <div className="bg-[var(--bg-primary)] p-4 rounded-xl border border-[var(--border-subtle)] max-w-md mx-auto mb-6 text-xs text-[var(--text-muted)] text-left font-mono space-y-2">
+          <div className="bg-[var(--bg-primary)] p-4 rounded-xl border border-[var(--border-subtle)] max-w-md mx-auto mb-6 text-xs text-[var(--text-muted)] text-left space-y-2">
             <p>
-              📌 <strong>Status:</strong> Email delivery pending; our team will confirm availability.
+              <strong>Status:</strong> Email delivery pending; our team will confirm availability.
             </p>
             <p>
-              ℹ️ <strong>Note:</strong> Strategy slots are pending confirmation by our team. If
+              <strong>Note:</strong> Strategy slots are pending confirmation by our team. If
               WhatsApp did not open, we will contact you at{' '}
               <span className="text-[var(--text-core)]">{email}</span> or{' '}
               <span className="text-[var(--text-core)]">{clientPhone}</span>.
             </p>
           </div>
           <button
+            type="button"
             onClick={() => setHasBookedSlot(false)}
             className="btn-outline text-xs py-2 px-6"
           >
@@ -136,13 +139,13 @@ export default function StrategyCallTab({
       ) : (
         <form onSubmit={handleSlotBooking} className="space-y-8">
           <div>
-            <span className="text-eyebrow text-xs font-mono block mb-2">
-              DIRECT TECHNICAL EVALUATION
-            </span>
+            <p className="text-xs font-semibold text-[var(--accent-gold-ink)] mb-1.5">
+              Direct technical evaluation
+            </p>
             <h2 className="text-2xl lg:text-3xl font-black tracking-tight text-[var(--text-core)] mb-3">
               Schedule a 15-Minute Strategy Slot
             </h2>
-            <p className="text-sm text-[var(--text-muted)] font-light leading-relaxed">
+            <p className="text-sm text-[var(--text-muted)] leading-relaxed">
               No sales pitch. A focused 15-minute diagnostic session with our technical team to
               analyze your website latency, booking engine friction, or AI automation scope.
             </p>
@@ -150,9 +153,9 @@ export default function StrategyCallTab({
 
           {/* Day Selection */}
           <div>
-            <label className="text-xs font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-3">
-              1. Select Preferred Day:
-            </label>
+            <span className="text-sm font-semibold text-[var(--text-core)] block mb-3">
+              1. Select preferred day
+            </span>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               {dateOptions.map((opt) => (
                 <button
@@ -162,19 +165,19 @@ export default function StrategyCallTab({
                     setSelectedDay(opt.id);
                     setSelectedTime(null);
                   }}
-                  className={`p-4 rounded-xl border text-left transition-all ${
+                  className={`p-4 rounded-xl border text-left transition-colors ${
                     selectedDay === opt.id
-                      ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)]/10 shadow-sm'
-                      : 'border-[var(--border-subtle)] bg-[var(--bg-primary)]/50 hover:border-[var(--accent-gold)]/30'
+                      ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)]/10'
+                      : 'border-[var(--border-subtle)] bg-[var(--bg-primary)]/50 hover:border-[var(--accent-gold)]/50'
                   }`}
                 >
-                  <span className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-widest block mb-1">
+                  <span className="text-xs font-medium text-[var(--accent-gold-ink)] block mb-1">
                     {opt.badge}
                   </span>
                   <span className="text-sm font-bold text-[var(--text-core)] block">
                     {opt.label}
                   </span>
-                  <span className="text-xs text-[var(--text-muted)] font-mono">{opt.sub}</span>
+                  <span className="text-xs text-[var(--text-muted)]">{opt.sub}</span>
                 </button>
               ))}
             </div>
@@ -182,19 +185,19 @@ export default function StrategyCallTab({
 
           {/* Time Slots */}
           <div>
-            <label className="text-xs font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-3">
-              2. Select Time Window (East Africa Time - EAT / UTC+3):
-            </label>
+            <span className="text-sm font-semibold text-[var(--text-core)] block mb-3">
+              2. Select time window (East Africa Time, EAT / UTC+3)
+            </span>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {availableTimeSlots.map((slot) => (
                 <button
                   type="button"
                   key={slot}
                   onClick={() => setSelectedTime(slot)}
-                  className={`py-3 px-4 rounded-xl text-xs font-mono border transition-all text-center ${
+                  className={`min-h-[44px] py-3 px-4 rounded-xl text-xs font-mono border transition-colors text-center ${
                     selectedTime === slot
-                      ? 'bg-[var(--accent-gold)] text-[#0D0D0D] border-[var(--accent-gold)] shadow-sm font-bold'
-                      : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-core)] hover:border-[var(--accent-gold)]/40'
+                      ? 'bg-[var(--accent-gold)] text-[var(--ink-on-gold)] border-[var(--accent-gold)] font-bold'
+                      : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-core)] hover:border-[var(--accent-gold)]/50'
                   }`}
                 >
                   {slot}
@@ -205,9 +208,9 @@ export default function StrategyCallTab({
 
           {/* Contact Information */}
           <div className="space-y-4 pt-4 border-t border-[var(--border-subtle)]">
-            <label className="text-xs font-mono text-[var(--text-muted)] uppercase tracking-wider block">
-              3. Your Details for Google Meet Invite:
-            </label>
+            <span className="text-sm font-semibold text-[var(--text-core)] block">
+              3. Your details for Google Meet invite
+            </span>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="min-w-0">
                 <label className="field-label" htmlFor="calName">
@@ -220,8 +223,8 @@ export default function StrategyCallTab({
                   required
                   value={clientName}
                   onChange={(e) => onNameChange(e.target.value)}
-                  placeholder="Your Full Name *"
-                  className="p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] placeholder:text-[var(--text-muted)]/50 focus:outline-none focus:border-[var(--accent-gold)]"
+                  placeholder="Your full name *"
+                  className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm text-[var(--text-core)] placeholder:text-[var(--text-muted)]/70"
                 />
               </div>
               <div className="min-w-0">
@@ -235,8 +238,8 @@ export default function StrategyCallTab({
                   required
                   value={clientPhone}
                   onChange={(e) => onPhoneChange(e.target.value)}
-                  placeholder="WhatsApp / Phone Number *"
-                  className="p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] placeholder:text-[var(--text-muted)]/50 focus:outline-none focus:border-[var(--accent-gold)]"
+                  placeholder="WhatsApp / Phone number *"
+                  className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm text-[var(--text-core)] placeholder:text-[var(--text-muted)]/70"
                 />
               </div>
             </div>
@@ -252,8 +255,8 @@ export default function StrategyCallTab({
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Corporate Email Address *"
-                  className="p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] placeholder:text-[var(--text-muted)]/50 focus:outline-none focus:border-[var(--accent-gold)]"
+                  placeholder="Corporate email address *"
+                  className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm text-[var(--text-core)] placeholder:text-[var(--text-muted)]/70"
                 />
               </div>
               <div className="min-w-0">
@@ -265,15 +268,15 @@ export default function StrategyCallTab({
                   autoComplete="off"
                   value={discussionTopic}
                   onChange={(e) => onTopicChange(e.target.value)}
-                  className="p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] focus:outline-none focus:border-[var(--accent-gold)]"
+                  className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm text-[var(--text-core)]"
                 >
                   <option value="Direct Booking Engine">Direct Booking Engine / OTA Leak</option>
                   <option value="WhatsApp AI Automation">WhatsApp AI Customer Assistant</option>
-                  <option value="Local SEO & Google Maps">Local SEO & Google Maps Visibility</option>
+                  <option value="Local SEO & Google Maps">Local SEO &amp; Google Maps Visibility</option>
                   <option value="High-Speed Web Replatforming">Next.js Web Replatforming</option>
                   <option value="Websites for growing businesses">Website project</option>
                   <option value="Social media management">Social media management</option>
-                  <option value="Photography &amp; video content">Photography &amp; video content</option>
+                  <option value="Photography & video content">Photography &amp; video content</option>
                   <option value="General Digital Strategy">General Digital Systems Strategy</option>
                 </select>
               </div>
@@ -281,19 +284,19 @@ export default function StrategyCallTab({
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-[var(--border-subtle)]">
-            <span className="text-[10px] font-mono text-[var(--text-muted)]">
+            <span className="text-xs text-[var(--text-muted)]">
               Submit your request, then optionally continue in WhatsApp. Availability requires
               confirmation.
             </span>
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full sm:w-auto btn-primary text-xs py-3.5 px-8 shadow-md flex items-center justify-center gap-2"
+              className="w-full sm:w-auto btn-primary text-sm py-3.5 px-8 whitespace-nowrap"
             >
               {isSubmitting ? (
-                <span>Submitting...</span>
+                <span>Submitting…</span>
               ) : (
-                <span>Submit preferred call time →</span>
+                <span>Submit preferred call time</span>
               )}
             </button>
           </div>

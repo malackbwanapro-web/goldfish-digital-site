@@ -29,16 +29,16 @@ export const metadata: Metadata = {
 const values = [
   {
     icon: (
-      <svg className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+      <svg aria-hidden="true" className="w-6 h-6 text-[var(--accent-gold-ink)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
     title: 'Results Over Promises',
-    desc: 'We measure ourselves by what actually moves for your business — direct bookings, qualified leads, and operational hours saved. Not vanity impressions.',
+    desc: 'We measure ourselves by what actually moves for your business: direct bookings, qualified leads, and operational hours saved, not vanity impressions.',
   },
   {
     icon: (
-      <svg className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+      <svg aria-hidden="true" className="w-6 h-6 text-[var(--accent-gold-ink)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
       </svg>
@@ -48,7 +48,7 @@ const values = [
   },
   {
     icon: (
-      <svg className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+      <svg aria-hidden="true" className="w-6 h-6 text-[var(--accent-gold-ink)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
       </svg>
     ),
@@ -57,7 +57,7 @@ const values = [
   },
   {
     icon: (
-      <svg className="w-6 h-6 text-[var(--accent-gold)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+      <svg aria-hidden="true" className="w-6 h-6 text-[var(--accent-gold-ink)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
@@ -264,36 +264,31 @@ export default function AboutPage() {
 
       {/* ═══ HERO SECTION ═══ */}
       <section className="relative overflow-hidden py-24 px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
-        <div className="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] bg-[var(--accent-gold)]/8 rounded-full filter blur-[120px] pointer-events-none" />
-
         <div className="max-w-5xl mx-auto relative z-10">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[12px] font-mono text-[var(--text-muted)] mb-4">
-            <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
-            <span>/</span>
-            <span className="text-[var(--accent-gold)] font-bold">About</span>
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-4">
+            <Link href="/" className="hover:text-[var(--accent-gold-ink)] transition-colors">Home</Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-[var(--accent-gold-ink)] font-semibold">About</span>
           </nav>
 
-          <div className="flex items-center gap-2 mb-4">
-            <span className="w-2.5 h-2.5 rounded-full bg-[var(--accent-gold)]" />
-            <span className="text-[11px] font-mono uppercase tracking-wider font-bold text-[var(--accent-gold)]">
-              SOLVING PROBLEMS • DELIVERING OUTCOMES
-            </span>
-          </div>
+          <p className="text-xs font-semibold text-[var(--accent-gold-ink)] mb-4">
+            Solving problems. Delivering outcomes.
+          </p>
 
           <h1 className="text-h1 font-black tracking-tight leading-tight mb-6">
             Website Development, Branding &amp; AI Systems.<br />
-            <span className="text-[var(--accent-gold)]">Delivering real outcomes in Diani &amp; across Kenya.</span>
+            <span className="text-[var(--accent-gold-ink)]">Delivering real outcomes in Diani &amp; across Kenya.</span>
           </h1>
 
           <p className="text-body-lg text-[var(--text-muted)] max-w-2xl leading-relaxed font-light mb-8">
-            Goldfish Marketing is based in <Link href="/diani" className="underline hover:text-[var(--accent-gold)] transition-colors">Diani, Kwale County</Link>, working with businesses across <Link href="/kenya" className="underline hover:text-[var(--accent-gold)] transition-colors">Kenya</Link>. We build high-speed <Link href="/services/smart-web-app-ecosystems" className="underline hover:text-[var(--accent-gold)] transition-colors">websites</Link>, manage <Link href="/services/brand-identity-content-creation" className="underline hover:text-[var(--accent-gold)] transition-colors">social media and content</Link>, and deliver tailored <Link href="/services" className="underline hover:text-[var(--accent-gold)] transition-colors">digital growth services</Link> with client meetings arranged by appointment.
+            Goldfish Marketing is based in <Link href="/diani" className="underline hover:text-[var(--accent-gold-ink)] transition-colors">Diani, Kwale County</Link>, working with businesses across <Link href="/kenya" className="underline hover:text-[var(--accent-gold-ink)] transition-colors">Kenya</Link>. We build high-speed <Link href="/services/smart-web-app-ecosystems" className="underline hover:text-[var(--accent-gold-ink)] transition-colors">websites</Link>, manage <Link href="/services/brand-identity-content-creation" className="underline hover:text-[var(--accent-gold-ink)] transition-colors">social media and content</Link>, and deliver tailored <Link href="/services" className="underline hover:text-[var(--accent-gold-ink)] transition-colors">digital growth services</Link> with client meetings arranged by appointment.
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <Link href="/services" className="btn-primary text-xs py-3 px-6 shadow-sm">
-              Explore Our Capabilities →
+            <Link href="/services" className="btn-primary text-xs py-3 px-6 whitespace-nowrap">
+              Explore Our Capabilities
             </Link>
-            <Link href="/contact" className="btn-outline text-xs py-3 px-6">
+            <Link href="/contact" className="btn-outline text-xs py-3 px-6 whitespace-nowrap">
               Request a Confidential Audit
             </Link>
           </div>
@@ -303,44 +298,40 @@ export default function AboutPage() {
       {/* ═══ FOUNDER SECTION ═══ */}
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
         <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
           {/* Founder Profile Card */}
           <div className="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left">
             <div className="relative mb-6">
-              {/* Styled portrait frame */}
-              <div className="w-48 h-48 rounded-2xl bg-gradient-to-br from-[#1C1A14] to-[#0D0D0D] border-2 border-[var(--accent-gold)]/50 p-3 shadow-2xl flex flex-col items-center justify-center relative overflow-hidden">
-                <div className="absolute inset-0 bg-[radial-gradient(#D4AF37_1px,transparent_1px)] [background-size:12px_12px] opacity-15 pointer-events-none" />
-                <div className="w-24 h-24 rounded-full bg-[var(--accent-gold)]/20 border border-[var(--accent-gold)]/40 flex items-center justify-center mb-3">
+              <div className="w-48 h-48 rounded-2xl bg-[var(--surface-code)] border-2 border-[var(--border-accent)] p-3 shadow-lg flex flex-col items-center justify-center relative overflow-hidden">
+                <div className="w-24 h-24 rounded-full bg-[var(--accent-tint-soft)] border border-[var(--border-accent)] flex items-center justify-center mb-3">
                   <span className="text-3xl font-black font-mono text-[var(--accent-gold)]">MB</span>
                 </div>
-                <span className="text-xs font-mono font-bold text-white tracking-wide">
+                <span className="text-xs font-bold text-[var(--text-inverse)]">
                   Malack Bwana
                 </span>
-                <span className="text-[10px] font-mono text-[var(--accent-gold)] uppercase tracking-wider text-center">
+                <span className="text-xs text-[var(--accent-gold)] text-center mt-0.5">
                   Company Director &amp; Head Strategist
                 </span>
               </div>
-              <div className="absolute -bottom-3 -right-3 px-3 py-1 rounded-full bg-[var(--bg-primary)] border border-[var(--accent-gold)] text-[10px] font-mono text-[var(--accent-gold)] font-bold shadow-md">
-                ● DIANI BASE
+              <div className="mt-3 text-xs font-semibold text-[var(--accent-gold-ink)]">
+                Based in Diani, Kwale County
               </div>
             </div>
 
             <div className="space-y-1 mb-6">
               <h2 className="text-2xl font-black text-[var(--text-core)]">Malack Bwana</h2>
-              <p className="text-xs text-[var(--accent-gold)] font-mono uppercase tracking-wider font-bold">
+              <p className="text-xs text-[var(--accent-gold-ink)] font-semibold">
                 Company Director &amp; Head Strategist
               </p>
               <p className="text-xs text-[var(--text-muted)] font-light">
-                Based in Diani • Working across Kenya
+                Based in Diani, working across Kenya
               </p>
               <a
                 href="https://www.linkedin.com/in/malack-bwana"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[11px] font-mono text-[var(--accent-gold)] hover:underline inline-flex items-center gap-1 mt-1 font-bold"
+                className="text-xs text-[var(--accent-gold-ink)] hover:underline inline-flex items-center gap-1 mt-1 font-semibold whitespace-nowrap"
               >
                 <span>LinkedIn Verified Profile</span>
-                <span>↗</span>
               </a>
             </div>
 
@@ -349,26 +340,26 @@ export default function AboutPage() {
                 href={buildWhatsAppUrl("Hi Malack, I read your about page and I'd like to discuss our business systems")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary text-xs py-3 px-6 w-full text-center flex items-center justify-center gap-2 shadow-sm"
+                className="btn-primary text-xs py-3 px-6 w-full text-center flex items-center justify-center gap-2 whitespace-nowrap"
               >
-                <span>Direct Executive Advisory Line (WhatsApp)</span>
+                <span>Direct Executive Advisory Line</span>
               </a>
-              <span className="text-[10px] font-mono text-[var(--text-muted)] text-center block">
-                Strict 24h Response SLA • Direct founder communication
+              <span className="text-xs text-[var(--text-muted)] text-center block">
+                Strict 24h response SLA, direct founder communication
               </span>
             </div>
           </div>
 
           {/* Founder Narrative */}
           <div className="lg:col-span-7 space-y-5 text-body text-[var(--text-muted)] leading-relaxed font-light">
-            <span className="text-eyebrow text-xs block font-mono text-[var(--accent-gold)]">
-              THE GOLDFISH THESIS
-            </span>
+            <h2 className="text-sm font-semibold text-[var(--accent-gold-ink)]">
+              The Goldfish Thesis
+            </h2>
             <blockquote className="text-2xl lg:text-3xl font-black text-[var(--text-core)] tracking-tight border-l-2 border-[var(--accent-gold)] pl-4 italic">
               &ldquo;Kenyan SMEs deserve software that prints profit, not pretty digital paperweights.&rdquo;
             </blockquote>
             <p>
-              I founded Goldfish Marketing because I watched brilliant Kenyan entrepreneurs — boutique hotel owners, doctors, lawyers, logistics operators, and retail founders — suffer from the exact same digital dilemma:
+              I founded Goldfish Marketing because I watched Kenyan entrepreneurs (boutique hotel owners, doctors, lawyers, logistics operators, and retail founders) suffer from the exact same digital dilemma:
             </p>
             <p>
               Either they were quoted millions by monolithic Nairobi agencies for enterprise bloat they didn’t need, or they paid freelance hobbyists for sluggish WordPress templates that took 8 seconds to load on Safaricom 4G and lost 60% of their mobile visitors before checkout.
@@ -387,14 +378,11 @@ export default function AboutPage() {
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="text-eyebrow mb-2 block font-mono text-[var(--accent-gold)]">
-              ENGINEERING &amp; CREATIVE BENCH
-            </span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
               Specialized Talent Working Hand-in-Hand with Malack
             </h2>
             <p className="text-sm text-[var(--text-muted)] font-light mt-3 leading-relaxed">
-              While Malack directs client strategy and technical architecture, our specialized delivery partners work in the background to ensure every system is fortified, lightning-fast, visually compelling, and built to rank. A high-calibre multidisciplinary bench without the agency bloat.
+              While Malack directs client strategy and technical architecture, our specialized delivery partners work in the background to ensure every system is fortified, lightning-fast, visually compelling, and built to rank. A multidisciplinary bench without the agency bloat.
             </p>
           </div>
 
@@ -402,16 +390,16 @@ export default function AboutPage() {
             {teamMembers.map((member) => (
               <div
                 key={member.name}
-                className="p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--accent-gold)]/40 transition-all duration-300 flex flex-col justify-between"
+                className="p-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--accent-gold)]/50 transition-colors duration-300 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <div className="w-12 h-12 rounded-xl bg-[var(--accent-gold)]/15 border border-[var(--accent-gold)]/30 flex items-center justify-center">
-                      <span className="text-sm font-black font-mono text-[var(--accent-gold)]">
+                      <span className="text-sm font-black text-[var(--accent-gold-ink)]">
                         {member.initials}
                       </span>
                     </div>
-                    <span className="text-[10px] font-mono px-2.5 py-1 rounded-full bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-[var(--text-muted)] tracking-wider">
+                    <span className="text-xs px-2.5 py-1 rounded-full bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-[var(--text-muted)]">
                       {member.tag}
                     </span>
                   </div>
@@ -419,10 +407,10 @@ export default function AboutPage() {
                   <h3 className="text-base font-bold text-[var(--text-core)]">
                     {member.name}
                   </h3>
-                  <p className="text-xs text-[var(--accent-gold)] font-mono font-medium mb-1">
+                  <p className="text-xs text-[var(--accent-gold-ink)] font-semibold mb-1">
                     {member.role}
                   </p>
-                  <p className="text-[11px] text-[var(--text-muted)] font-mono tracking-tight mb-3">
+                  <p className="text-xs text-[var(--text-muted)] mb-3">
                     {member.discipline}
                   </p>
 
@@ -436,8 +424,10 @@ export default function AboutPage() {
 
           {/* Single Point of Accountability Reassurance */}
           <div className="mt-10 p-5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
-            <div className="w-10 h-10 rounded-full bg-[var(--accent-gold)]/20 border border-[var(--accent-gold)]/40 flex items-center justify-center shrink-0">
-              <span className="text-sm font-bold text-[var(--accent-gold)]">✓</span>
+            <div className="w-10 h-10 rounded-full bg-[var(--accent-gold)]/15 border border-[var(--accent-gold)]/40 flex items-center justify-center shrink-0">
+              <svg aria-hidden="true" className="w-5 h-5 text-[var(--accent-gold-ink)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
             </div>
             <div>
               <p className="text-xs font-bold text-[var(--text-core)]">
@@ -455,7 +445,6 @@ export default function AboutPage() {
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
         <div className="max-w-5xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <span className="text-eyebrow mb-2 block font-mono">CONTRARIAN LOCATION</span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
               Why Diani Beach Over Nairobi?
             </h2>
@@ -467,36 +456,43 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
               <div>
-                <span className="text-2xl mb-4 block">🌊</span>
+                <svg aria-hidden="true" className="w-7 h-7 text-[var(--accent-gold-ink)] mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                </svg>
                 <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
                   Zero Nairobi Agency Bloat
                 </h3>
                 <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
-                  We don’t maintain flashy commercial office suites in Upper Hill or pass bloated executive overhead onto your project invoices. Our investment goes 100% into elite technical talent and infrastructure.
+                  We don’t maintain flashy commercial office suites in Upper Hill or pass bloated executive overhead onto your project invoices. Our investment goes 100% into technical talent and infrastructure.
                 </p>
               </div>
             </div>
 
             <div className="p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
               <div>
-                <span className="text-2xl mb-4 block">⚡</span>
+                <svg aria-hidden="true" className="w-7 h-7 text-[var(--accent-gold-ink)] mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
                 <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
-                  Uninterrupted Focus & Deep Work
+                  Uninterrupted Focus &amp; Deep Work
                 </h3>
                 <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
-                  Away from city traffic and endless corporate posturing, our engineers operate in uninterrupted focus cycles. This allows us to ship enterprise-grade Next.js systems in weeks rather than quarters.
+                  Away from city traffic and endless corporate posturing, our engineers operate in uninterrupted focus cycles. This allows us to ship production-grade Next.js systems in weeks rather than quarters.
                 </p>
               </div>
             </div>
 
             <div className="p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] flex flex-col justify-between">
               <div>
-                <span className="text-2xl mb-4 block">📍</span>
+                <svg aria-hidden="true" className="w-7 h-7 text-[var(--accent-gold-ink)] mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
                 <h3 className="text-base font-bold text-[var(--text-core)] mb-2">
-                  Frontline Tourism & SME Ground Truth
+                  Frontline Tourism &amp; SME Ground Truth
                 </h3>
                 <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
-                  Living and working alongside world-class resorts, safari operators, and regional exporters gives us firsthand intuition for cross-border guest psychology and local payment dynamics that city agencies only read about in slide decks.
+                  Living and working alongside established resorts, safari operators, and regional exporters gives us firsthand intuition for cross-border guest psychology and local payment dynamics that city agencies only read about in slide decks.
                 </p>
               </div>
             </div>
@@ -510,10 +506,10 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             {stats.map((s, i) => (
               <div key={i} className="flex flex-col gap-1">
-                <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold)]">
+                <span className="text-3xl lg:text-4xl font-black font-mono text-[var(--accent-gold-ink)]">
                   {s.value}
                 </span>
-                <span className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)]">
+                <span className="text-xs text-[var(--text-muted)]">
                   {s.label}
                 </span>
               </div>
@@ -526,7 +522,6 @@ export default function AboutPage() {
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
         <div className="max-w-5xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <span className="text-eyebrow mb-2 block font-mono">ACCOUNTABILITY FRAMEWORK</span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
               Our Enforced Operating Standards (SLAs)
             </h2>
@@ -539,10 +534,10 @@ export default function AboutPage() {
             {slas.map((s, i) => (
               <div
                 key={i}
-                className="p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] hover:border-[var(--accent-gold)]/40 transition-all duration-300 flex flex-col justify-between"
+                className="p-8 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] hover:border-[var(--accent-gold)]/50 transition-colors duration-300 flex flex-col justify-between"
               >
                 <div>
-                  <span className="text-[10px] font-mono text-[var(--accent-gold)] font-bold uppercase tracking-widest block mb-2">
+                  <span className="text-xs font-mono text-[var(--accent-gold-ink)] font-bold block mb-2">
                     {s.code}
                   </span>
                   <h3 className="text-lg font-bold text-[var(--text-core)] mb-2">
@@ -562,30 +557,30 @@ export default function AboutPage() {
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
         <div className="max-w-5xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <span className="text-eyebrow mb-2 block font-mono">RADICAL TRANSPARENCY</span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
               Are We the Right Fit for Your Brand?
             </h2>
             <p className="text-sm text-[var(--text-muted)] font-light mt-3">
-              We do not accept every project that lands on our desk. Protecting our standard of execution requires working only with businesses where we can generate undeniable ROI.
+              We do not accept every project that lands on our desk. Protecting our standard of execution requires working only with businesses where we can generate clear ROI.
             </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-
             {/* Not For */}
-            <div className="p-8 rounded-2xl border border-red-500/20 bg-red-500/5">
+            <div className="p-8 rounded-2xl border border-red-600/20 bg-red-500/5">
               <div className="flex items-center gap-2 mb-6">
-                <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                <h3 className="text-sm font-mono uppercase tracking-wider font-bold text-red-400">
-                  Who We Are NOT For:
+                <h3 className="text-sm font-bold text-red-700">
+                  Who We Are Not For:
                 </h3>
               </div>
               <div className="space-y-5">
                 {notFor.map((item, idx) => (
                   <div key={idx} className="border-b border-red-500/10 pb-4 last:border-0 last:pb-0">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
-                      ✗ {item.title}
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1 flex items-center gap-2">
+                      <svg aria-hidden="true" className="w-3.5 h-3.5 text-red-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                      </svg>
+                      <span>{item.title}</span>
                     </h4>
                     <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
                       {item.desc}
@@ -596,18 +591,20 @@ export default function AboutPage() {
             </div>
 
             {/* For Who */}
-            <div className="p-8 rounded-2xl border border-green-500/30 bg-green-500/5">
+            <div className="p-8 rounded-2xl border border-emerald-600/30 bg-emerald-500/5">
               <div className="flex items-center gap-2 mb-6">
-                <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
-                <h3 className="text-sm font-mono uppercase tracking-wider font-bold text-green-400">
-                  Who We Produce Massive Results For:
+                <h3 className="text-sm font-bold text-emerald-700">
+                  Who We Produce Strong Results For:
                 </h3>
               </div>
               <div className="space-y-5">
                 {forWho.map((item, idx) => (
-                  <div key={idx} className="border-b border-green-500/10 pb-4 last:border-0 last:pb-0">
-                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1">
-                      ✓ {item.title}
+                  <div key={idx} className="border-b border-emerald-500/10 pb-4 last:border-0 last:pb-0">
+                    <h4 className="text-xs font-bold text-[var(--text-core)] mb-1 flex items-center gap-2">
+                      <svg aria-hidden="true" className="w-3.5 h-3.5 text-emerald-700 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                      <span>{item.title}</span>
                     </h4>
                     <p className="text-xs text-[var(--text-muted)] font-light leading-relaxed">
                       {item.desc}
@@ -616,7 +613,6 @@ export default function AboutPage() {
                 ))}
               </div>
             </div>
-
           </div>
         </div>
       </section>
@@ -625,16 +621,15 @@ export default function AboutPage() {
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <span className="text-eyebrow mb-3 block font-mono">OUR FOUNDING ETHOS</span>
-            <h2 className="text-h2 font-black tracking-tight">How We Think & Operate</h2>
+            <h2 className="text-h2 font-black tracking-tight">How We Think &amp; Operate</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {values.map((v, i) => (
               <div
                 key={i}
-                className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)]/40 transition-colors duration-300 flex gap-5"
+                className="p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] hover:border-[var(--accent-gold)]/50 transition-colors duration-300 flex gap-5"
               >
-                <span className="text-3xl flex-shrink-0">{v.icon}</span>
+                <span className="shrink-0 mt-0.5">{v.icon}</span>
                 <div>
                   <h3 className="font-bold text-[var(--text-core)] mb-2">{v.title}</h3>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed font-light">{v.desc}</p>

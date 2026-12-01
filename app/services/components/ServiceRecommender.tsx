@@ -182,14 +182,14 @@ export default function ServiceRecommender() {
   const customRecommendation: GrowthVector = {
     pillarTitle: 'Bespoke Multi-Disciplinary Systems Sprint',
     pillarSlug: 'smart-web-app-ecosystems',
-    expectedTimeline: '14–30 Day Tailored Sprint',
+    expectedTimeline: '14 to 30 Day Tailored Sprint',
     coreDeliverables: [
       'Forensic tech stack audit & workflow bottleneck extraction',
       'Custom architecture blueprint & zero-bloat system design',
       'Direct founder strategy & scoping session with Malack Bwana',
     ],
     rationale: customRequirement.trim()
-      ? `Tailored to your specific challenge: "${customRequirement.trim().slice(0, 110)}${customRequirement.trim().length > 110 ? '...' : ''}"`
+      ? `Tailored to your specific challenge: "${customRequirement.trim().slice(0, 110)}${customRequirement.trim().length > 110 ? '…' : ''}"`
       : 'Custom operational bottlenecks require precision engineering without bloated third-party plugin dependencies.',
   };
 
@@ -212,15 +212,8 @@ export default function ServiceRecommender() {
     : `Hi Goldfish! I ran your diagnostic for ${industryLabels[industry]} regarding "${selectedHurdleLabel}". I'd like to discuss this growth vector.`;
 
   return (
-    <div className="w-full max-w-5xl mx-auto my-12 p-6 lg:p-10 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-accent)]/40 shadow-2xl relative overflow-hidden">
-      
-      {/* Subtle Glow */}
-      <div className="absolute -top-20 -right-20 w-60 h-60 bg-[var(--accent-gold)]/10 rounded-full blur-3xl pointer-events-none" />
-
+    <div className="w-full max-w-5xl mx-auto my-12 p-6 lg:p-10 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-accent)]/50 relative overflow-hidden">
       <div className="text-center max-w-2xl mx-auto mb-8 relative z-10">
-        <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
-          INTERACTIVE FIT DIAGNOSTIC
-        </span>
         <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
           Find Your Recommended Growth Vector
         </h2>
@@ -231,31 +224,30 @@ export default function ServiceRecommender() {
 
       {/* Step 1: Industry Selector */}
       <div className="mb-6 relative z-10">
-        <label className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-core)] font-bold block mb-2">
-          Step 1: Your Industry Sector
-        </label>
+        <span className="text-sm font-semibold text-[var(--text-core)] block mb-2">
+          Step 1: Your industry sector
+        </span>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
           {[
-            { id: 'hospitality', label: 'Boutique Hospitality', icon: '🏨' },
-            { id: 'realestate', label: 'Prime Real Estate', icon: '🏡' },
-            { id: 'sme', label: 'Growing SME / Retail', icon: '🚀' },
-            { id: 'corporate', label: 'Corporate & Legal', icon: '⚖️' },
+            { id: 'hospitality', label: 'Boutique Hospitality' },
+            { id: 'realestate', label: 'Prime Real Estate' },
+            { id: 'sme', label: 'Growing SME / Retail' },
+            { id: 'corporate', label: 'Corporate & Legal' },
           ].map((item) => (
             <button
               key={item.id}
               type="button"
               onClick={() => {
-                setIndustry(item.id as any);
+                setIndustry(item.id as 'hospitality' | 'realestate' | 'sme' | 'corporate');
                 setHurdle(industryHurdles[item.id][0].id);
               }}
-              className={`p-3 rounded-xl border text-left transition-all flex items-center gap-2.5 ${
+              className={`min-h-[44px] p-3 rounded-xl border text-left transition-colors flex items-center justify-center sm:justify-start ${
                 industry === item.id
-                  ? 'bg-[var(--accent-gold)]/15 border-[var(--accent-gold)] text-[var(--text-core)] font-bold ring-1 ring-[var(--accent-gold)]/50'
-                  : 'bg-[var(--bg-primary)]/30 border-[var(--border-subtle)] text-[var(--text-muted)] hover:border-[var(--accent-gold)]/40'
+                  ? 'bg-[var(--accent-gold)]/15 border-[var(--accent-gold)] text-[var(--text-core)] font-bold'
+                  : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-muted)] hover:border-[var(--accent-gold)]/50'
               }`}
             >
-              <span className="text-lg">{item.icon}</span>
-              <span className="text-xs">{item.label}</span>
+              <span className="text-xs sm:text-sm">{item.label}</span>
             </button>
           ))}
         </div>
@@ -263,22 +255,21 @@ export default function ServiceRecommender() {
 
       {/* Step 2: Primary Hurdle */}
       <div className="mb-8 relative z-10">
-        <label className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-core)] font-bold block mb-2">
-          Step 2: Primary Operational Hurdle
-        </label>
+        <span className="text-sm font-semibold text-[var(--text-core)] block mb-2">
+          Step 2: Primary operational hurdle
+        </span>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
           {industryHurdles[industry]?.map((item) => (
             <button
               key={item.id}
               type="button"
               onClick={() => setHurdle(item.id)}
-              className={`p-3.5 rounded-xl border text-left text-xs transition-all flex items-start gap-2 ${
+              className={`min-h-[44px] p-3.5 rounded-xl border text-left text-xs transition-colors flex items-center ${
                 hurdle === item.id
-                  ? 'bg-[var(--accent-gold)] text-black font-bold shadow-md'
-                  : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-core)] hover:border-[var(--accent-gold)]/40'
+                  ? 'bg-[var(--accent-gold)] border-[var(--accent-gold)] text-[var(--ink-on-gold)] font-bold'
+                  : 'bg-[var(--bg-primary)]/40 border-[var(--border-subtle)] text-[var(--text-core)] hover:border-[var(--accent-gold)]/50'
               }`}
             >
-              <span className="mt-0.5">•</span>
               <span>{item.label}</span>
             </button>
           ))}
@@ -286,50 +277,51 @@ export default function ServiceRecommender() {
 
         {/* Step 2 Custom Input CTA Area */}
         {hurdle === 'custom' && (
-          <div className="mt-4 p-5 rounded-2xl bg-[var(--bg-primary)]/90 border border-[var(--accent-gold)]/50 shadow-inner">
+          <div className="mt-4 pt-4 border-t border-[var(--border-subtle)]">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-              <label className="text-xs font-mono text-[var(--accent-gold)] uppercase tracking-wider font-bold">
-                Tell Us What You&apos;d Like to Discuss:
+              <label htmlFor="customRequirement" className="text-sm font-semibold text-[var(--accent-gold-ink)]">
+                Tell us what you would like to discuss
               </label>
-              <span className="text-[10px] font-mono text-[var(--text-muted)]">
-                Bespoke Systems Scoping
+              <span className="text-xs text-[var(--text-muted)]">
+                Bespoke systems scoping
               </span>
             </div>
             <textarea
+              id="customRequirement"
               rows={3}
               value={customRequirement}
               onChange={(e) => setCustomRequirement(e.target.value)}
               placeholder={
                 industry === 'hospitality'
-                  ? "e.g. We have 10 luxury safari cottages in Tsavo and need a direct booking engine linked to our PMS with M-Pesa STK push and a multi-agent WhatsApp concierge..."
+                  ? "e.g. We have 10 luxury safari cottages in Tsavo and need a direct booking engine linked to our PMS with M-Pesa STK push and a multi-agent WhatsApp concierge…"
                   : industry === 'realestate'
-                  ? "e.g. We are marketing beachfront villas in Diani and need an automated WhatsApp lead qualification bot with high-net-worth investor deck tracking..."
+                  ? "e.g. We are marketing beachfront villas in Diani and need an automated WhatsApp lead qualification bot with high-net-worth investor deck tracking…"
                   : industry === 'sme'
-                  ? "e.g. We receive 200 orders weekly on Instagram/WhatsApp and need automated inventory sync, M-Pesa till payment validation, and delivery dispatch alerts..."
-                  : "e.g. We need a Kenya DPA 2019-compliant client portal, automated billing intake, and executive board reporting dashboards..."
+                  ? "e.g. We receive 200 orders weekly on Instagram/WhatsApp and need automated inventory sync, M-Pesa till payment validation, and delivery dispatch alerts…"
+                  : "e.g. We need a Kenya DPA 2019-compliant client portal, automated billing intake, and executive board reporting dashboards…"
               }
-              className="w-full p-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-core)] placeholder:text-[var(--text-muted)]/50 focus:outline-none focus:border-[var(--accent-gold)] leading-relaxed"
+              className="w-full p-3.5 rounded-xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] text-sm text-[var(--text-core)] placeholder:text-[var(--text-muted)]/60 leading-relaxed"
             />
-            <p className="text-[10px] font-mono text-[var(--text-muted)] mt-2">
-              💡 Your custom details will automatically pre-fill into WhatsApp and our Contact Desk below.
+            <p className="text-xs text-[var(--text-muted)] mt-2">
+              Your custom details will pre-fill into WhatsApp and our Contact Desk below.
             </p>
           </div>
         )}
       </div>
 
-      {/* Step 3: Recommendation Card */}
-      <div className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-accent)]/50 relative z-10 space-y-4">
+      {/* Step 3: Recommendation Summary (flattened cleanly without nested card borders) */}
+      <div className="pt-6 border-t border-[var(--border-subtle)] relative z-10 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[var(--border-subtle)]">
           <div>
-            <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-1">
-              RECOMMENDED GROWTH VECTOR
-            </span>
+            <p className="text-xs font-semibold text-[var(--accent-gold-ink)] mb-1">
+              Recommended growth vector
+            </p>
             <h3 className="text-lg font-bold text-[var(--text-core)]">
               {activeRecommendation.pillarTitle}
             </h3>
           </div>
-          <div className="px-3 py-1.5 rounded-full bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-[11px] font-mono text-[var(--accent-gold)] font-bold self-start sm:self-auto">
-            ⏱️ {activeRecommendation.expectedTimeline}
+          <div className="px-3 py-1.5 rounded-full bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 text-xs text-[var(--accent-gold-ink)] font-semibold self-start sm:self-auto">
+            {activeRecommendation.expectedTimeline}
           </div>
         </div>
 
@@ -338,13 +330,15 @@ export default function ServiceRecommender() {
         </p>
 
         <div>
-          <span className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-core)] font-bold block mb-2">
-            Target Deliverables in this Sprint:
+          <span className="text-sm font-semibold text-[var(--text-core)] block mb-2">
+            Target deliverables in this sprint
           </span>
-          <ul className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <ul className="grid grid-cols-1 sm:grid-cols-3 gap-4 list-none p-0 m-0">
             {activeRecommendation.coreDeliverables.map((d, i) => (
-              <li key={i} className="p-3 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs text-[var(--text-core)] flex items-start gap-2">
-                <span className="text-emerald-500 font-bold">✓</span>
+              <li key={i} className="pt-2 border-t border-[var(--border-subtle)] text-xs text-[var(--text-core)] flex items-start gap-2">
+                <svg aria-hidden="true" className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
                 <span>{d}</span>
               </li>
             ))}
@@ -354,29 +348,28 @@ export default function ServiceRecommender() {
         <div className="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-[var(--border-subtle)]">
           <Link
             href={`/services/${activeRecommendation.pillarSlug}`}
-            className="text-xs font-mono font-bold text-[var(--accent-gold)] hover:underline uppercase tracking-wider"
+            className="text-sm font-semibold text-[var(--accent-gold-ink)] hover:underline whitespace-nowrap"
           >
-            Explore Detailed Capability Specs →
+            Explore detailed capability specs
           </Link>
           <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
             <Link
               href={`/contact?topic=${encodeURIComponent(`Custom Scope (${industryLabels[industry]})`)}&message=${encodeURIComponent(customRequirement.trim() || `Hi Malack, I ran the Growth Vector tool for ${industryLabels[industry]} regarding ${selectedHurdleLabel} and would like to discuss a custom scope.`)}`}
-              className="btn-outline text-xs py-2.5 px-4 w-full sm:w-auto text-center"
+              className="btn-outline text-xs py-2.5 px-4 w-full sm:w-auto text-center whitespace-nowrap"
             >
-              Submit via Contact Desk →
+              Submit via Contact Desk
             </Link>
             <a
               href={buildWhatsAppUrl(waPrefillMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-primary text-xs py-2.5 px-5 w-full sm:w-auto text-center"
+              className="btn-primary text-xs py-2.5 px-5 w-full sm:w-auto text-center whitespace-nowrap"
             >
-              Discuss on WhatsApp →
+              Discuss on WhatsApp
             </a>
           </div>
         </div>
       </div>
-
     </div>
   );
 }

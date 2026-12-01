@@ -134,17 +134,14 @@ export default function ServicesHub() {
       {/* SECTION 1: CONTEXT HERO */}
       <section className="section-padding px-6 relative overflow-hidden">
         <div className="max-w-4xl mx-auto text-center relative z-10">
-          <nav aria-label="Breadcrumb" className="mb-6 flex items-center justify-center gap-2 text-xs font-mono text-[var(--text-muted)]">
-            <Link href="/" className="hover:text-[var(--accent-gold)] transition-colors">Home</Link>
-            <span>/</span>
-            <span className="text-[var(--text-core)] font-bold">Services</span>
+          <nav aria-label="Breadcrumb" className="mb-6 flex items-center justify-center gap-2 text-xs text-[var(--text-muted)]">
+            <Link href="/" className="hover:text-[var(--accent-gold-ink)] transition-colors">Home</Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-[var(--text-core)] font-semibold">Services</span>
           </nav>
 
-          <span className="text-eyebrow text-[var(--accent-gold)] mb-4 block font-mono">
-            LOCAL EXPERTS · GLOBAL STANDARDS
-          </span>
           <h1 className="text-h1 font-black tracking-tight text-[var(--text-core)] mb-6 leading-tight">
-            High-Velocity Digital Ecosystems &amp; AI Infrastructure Engineered to Dominate.
+            High-Velocity Digital Ecosystems &amp; AI Infrastructure Built to Scale.
           </h1>
           <p className="text-body-lg text-[var(--text-muted)] leading-relaxed max-w-3xl mx-auto font-light mb-8">
             From Diani to Nairobi and beyond: We build high-converting web applications, establish search &amp; AI authority (GEO), run high-ROAS ad campaigns, and deploy autonomous WhatsApp workflows for Kenya&apos;s growing SMEs and hospitality brands.
@@ -156,7 +153,7 @@ export default function ServicesHub() {
               <a
                 key={idx}
                 href={`#${s.slug}`}
-                className="text-[11px] font-mono font-medium px-3 py-1.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] transition-all"
+                className="text-xs font-medium px-3.5 py-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold-ink)] transition-colors whitespace-nowrap"
               >
                 {s.title}
               </a>
@@ -174,12 +171,11 @@ export default function ServicesHub() {
       <section className="py-16 px-6 bg-[var(--bg-surface)] border-y border-[var(--border-subtle)]">
         <div className="max-w-7xl mx-auto flex flex-col gap-16">
           <div className="text-center max-w-2xl mx-auto mb-4">
-            <span className="text-eyebrow text-[var(--accent-gold)] mb-2 block font-mono">THE CORE ENGINES</span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
               Six Specialized Capability Practices
             </h2>
             <p className="text-caption text-[var(--text-muted)] mt-2">
-              Each discipline operates as a dedicated engineering unit—standalone or integrated into a full commercial growth engine.
+              Each discipline operates as a dedicated engineering unit, standalone or integrated into a full commercial growth engine.
             </p>
           </div>
 
@@ -187,22 +183,22 @@ export default function ServicesHub() {
             <div
               key={idx}
               id={service.slug}
-              className="card-brand p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center border border-[var(--border-subtle)] hover:border-[var(--accent-gold)]/40 transition-all duration-300 scroll-mt-24"
+              className="card-brand p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center scroll-mt-24"
             >
               {/* Left Column: Details & Capabilities (7 cols) */}
               <div className="lg:col-span-7 flex flex-col justify-between h-full">
                 <div>
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold px-2 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
-                      ENGINE 0{idx + 1}
+                    <span className="text-xs text-[var(--accent-gold-ink)] font-bold px-2.5 py-0.5 rounded bg-[var(--bg-primary)] border border-[var(--border-subtle)]">
+                      Engine 0{idx + 1}
                     </span>
-                    <span className="text-[11px] font-mono text-[var(--text-muted)]">
-                      Production Tier
+                    <span className="text-xs text-[var(--text-muted)]">
+                      Production tier
                     </span>
                   </div>
 
                   <h3 className="text-h2 font-black tracking-tight text-[var(--text-core)] leading-snug mb-3">
-                    <Link href={`/services/${service.slug}`} className="hover:text-[var(--accent-gold)] transition-colors">
+                    <Link href={`/services/${service.slug}`} className="hover:text-[var(--accent-gold-ink)] transition-colors">
                       {service.title}
                     </Link>
                   </h3>
@@ -211,15 +207,16 @@ export default function ServicesHub() {
                     {service.hookLine}
                   </p>
 
-                  <div className="bg-[var(--bg-primary)]/40 border border-[var(--border-subtle)] rounded-xl p-6 mb-8">
-                    <h4 className="text-[11px] font-mono uppercase tracking-widest text-[var(--text-core)] font-bold mb-4 flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent-gold)]" />
-                      Core Deliverables &amp; Infrastructure
+                  <div className="pt-4 border-t border-[var(--border-subtle)] mb-8">
+                    <h4 className="text-sm font-bold text-[var(--text-core)] mb-4">
+                      Core deliverables and infrastructure
                     </h4>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 list-none p-0 m-0">
                       {service.capabilities.map((capability, cIdx) => (
                         <li key={cIdx} className="flex items-start gap-2.5 text-caption leading-relaxed text-[var(--text-core)]">
-                          <span className="text-[var(--accent-gold)] font-bold font-mono">✓</span>
+                          <svg aria-hidden="true" className="w-4 h-4 text-[var(--accent-gold-ink)] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                          </svg>
                           <span>{capability}</span>
                         </li>
                       ))}
@@ -227,16 +224,16 @@ export default function ServicesHub() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4 pt-2">
+                <div className="flex flex-wrap items-center gap-4 pt-2">
                   <Link
                     href={`/services/${service.slug}`}
-                    className="btn-primary text-xs py-3 px-6 shadow-sm"
+                    className="btn-primary text-xs py-3 px-6 whitespace-nowrap"
                   >
-                    Explore {service.title} →
+                    Explore {service.title}
                   </Link>
                   <Link
                     href="/contact"
-                    className="btn-outline text-xs py-3 px-5"
+                    className="btn-outline text-xs py-3 px-5 whitespace-nowrap"
                   >
                     Request Audit
                   </Link>
@@ -258,7 +255,6 @@ export default function ServicesHub() {
       <section className="section-padding px-6 bg-[var(--bg-primary)]">
         <div className="max-w-5xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-eyebrow text-[var(--accent-gold)] mb-3 block">RADICAL TRANSPARENCY</span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
               The Commodity Agency Way vs. The Goldfish Standard
             </h2>
@@ -267,25 +263,29 @@ export default function ServicesHub() {
             </p>
           </div>
 
-          <div className="rounded-2xl border border-[var(--border-subtle)] overflow-hidden shadow-xl bg-[var(--bg-surface)]">
-            <div className="grid grid-cols-1 md:grid-cols-12 bg-[var(--bg-primary)]/60 border-b border-[var(--border-subtle)] text-xs font-mono font-bold uppercase tracking-wider py-4 px-6 text-[var(--text-core)]">
-              <div className="md:col-span-3">Capability Area</div>
-              <div className="md:col-span-4 text-red-400">The Commodity Way</div>
-              <div className="md:col-span-5 text-[var(--accent-gold)]">The Goldfish Standard</div>
+          <div className="rounded-2xl border border-[var(--border-subtle)] overflow-hidden shadow-md bg-[var(--bg-surface)]">
+            <div className="grid grid-cols-1 md:grid-cols-12 bg-[var(--bg-primary)]/60 border-b border-[var(--border-subtle)] text-xs font-bold py-4 px-6 text-[var(--text-core)]">
+              <div className="md:col-span-3">Capability area</div>
+              <div className="md:col-span-4 text-red-700">The commodity way</div>
+              <div className="md:col-span-5 text-[var(--accent-gold-ink)]">The Goldfish standard</div>
             </div>
 
             <div className="divide-y divide-[var(--border-subtle)]">
               {comparisonMatrix.map((item, idx) => (
                 <div key={idx} className="grid grid-cols-1 md:grid-cols-12 gap-3 p-6 text-caption items-start">
-                  <div className="md:col-span-3 font-mono font-bold text-[var(--text-core)] text-xs">
+                  <div className="md:col-span-3 font-bold text-[var(--text-core)] text-xs">
                     {item.dimension}
                   </div>
                   <div className="md:col-span-4 text-[var(--text-muted)] flex items-start gap-2">
-                    <span className="text-red-400 font-bold">✕</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-red-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
                     <span>{item.commodity}</span>
                   </div>
                   <div className="md:col-span-5 text-[var(--text-core)] font-medium flex items-start gap-2">
-                    <span className="text-emerald-500 font-bold">✓</span>
+                    <svg aria-hidden="true" className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
                     <span>{item.goldfish}</span>
                   </div>
                 </div>
@@ -301,7 +301,6 @@ export default function ServicesHub() {
       <section className="section-padding px-6 bg-[var(--bg-primary)]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <span className="text-eyebrow text-[var(--accent-gold)] mb-3 block">OPERATIONAL VELOCITY</span>
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
               The Sprint &amp; Scale Framework
             </h2>
@@ -314,7 +313,7 @@ export default function ServicesHub() {
             {sprintPhases.map((phase, idx) => (
               <div key={idx} className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                 <div>
-                  <span className="text-3xl font-black font-mono text-[var(--accent-gold)] mb-3 block">
+                  <span className="text-3xl font-black font-mono text-[var(--accent-gold-ink)] mb-3 block">
                     {phase.num}
                   </span>
                   <h3 className="text-sm font-bold tracking-tight mb-2 text-[var(--text-core)]">
@@ -333,9 +332,6 @@ export default function ServicesHub() {
       {/* SECTION 7: DUAL-TRACK FRICTIONLESS CONVERSION CLOSER */}
       <section className="py-20 px-6 bg-[var(--bg-surface)] border-t border-[var(--border-subtle)] relative overflow-hidden">
         <div className="max-w-4xl mx-auto text-center relative z-10">
-          <span className="text-[10px] font-mono uppercase tracking-widest text-[var(--accent-gold)] font-bold block mb-2">
-            START WITH CLARITY
-          </span>
           <h2 className="text-h2 font-black tracking-tight mb-4 text-[var(--text-core)]">
             Ready to Turn Your Digital Presence into a High-Yield Revenue Asset?
           </h2>
@@ -348,37 +344,39 @@ export default function ServicesHub() {
               href={buildWhatsAppUrl("Hi Goldfish! I'd like to discuss our growth requirements.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-6 rounded-2xl border border-emerald-500/40 bg-[var(--bg-primary)]/40 hover:bg-emerald-500/10 transition-all flex flex-col items-center justify-center text-center group"
+              className="p-6 rounded-2xl border border-emerald-600/40 bg-[var(--bg-primary)]/40 hover:bg-emerald-500/10 transition-colors flex flex-col items-center justify-center text-center group"
             >
-              <span className="text-3xl mb-2">💬</span>
-              <span className="font-bold text-sm text-[var(--text-core)] group-hover:text-emerald-400 transition-colors">
+              <svg aria-hidden="true" className="w-7 h-7 text-emerald-700 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+              <span className="font-bold text-sm text-[var(--text-core)] group-hover:text-emerald-700 transition-colors">
                 Direct WhatsApp Channel
               </span>
-              <span className="text-[11px] text-[var(--text-muted)] mt-1 font-mono">
-                Instant async chat with Lead Strategist. No form required.
+              <span className="text-xs text-[var(--text-muted)] mt-1">
+                Instant chat with Lead Strategist. No form required.
               </span>
             </a>
 
             <Link
               href="/contact"
-              className="p-6 rounded-2xl border border-[var(--accent-gold)]/50 bg-[var(--bg-primary)]/40 hover:bg-[var(--accent-gold)]/10 transition-all flex flex-col items-center justify-center text-center group"
+              className="p-6 rounded-2xl border border-[var(--accent-gold)]/50 bg-[var(--bg-primary)]/40 hover:bg-[var(--accent-gold)]/10 transition-colors flex flex-col items-center justify-center text-center group"
             >
-              <span className="text-3xl mb-2">📊</span>
-              <span className="font-bold text-sm text-[var(--text-core)] group-hover:text-[var(--accent-gold)] transition-colors">
+              <svg aria-hidden="true" className="w-7 h-7 text-[var(--accent-gold-ink)] mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+              </svg>
+              <span className="font-bold text-sm text-[var(--text-core)] group-hover:text-[var(--accent-gold-ink)] transition-colors">
                 Request a Growth &amp; SEO Audit
               </span>
-              <span className="text-[11px] text-[var(--text-muted)] mt-1 font-mono">
+              <span className="text-xs text-[var(--text-muted)] mt-1">
                 12-point diagnostic of your site speed, SEO &amp; booking funnel.
               </span>
             </Link>
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-6 mt-8 text-xs font-mono text-[var(--text-muted)]">
-            <span>🔒 Strict Mutual NDA</span>
-            <span>•</span>
-            <span>⚡ Response within 24h</span>
-            <span>•</span>
-            <span>📍 Diani HQ · Coast &amp; Nairobi</span>
+          <div className="flex flex-wrap items-center justify-center gap-6 mt-8 text-xs text-[var(--text-muted)]">
+            <span>Strict mutual NDA</span>
+            <span>Response within 24 hours</span>
+            <span>Diani HQ, Coast and Nairobi</span>
           </div>
         </div>
       </section>
