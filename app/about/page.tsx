@@ -6,22 +6,24 @@ import { buildWhatsAppUrl } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'About Malack Bwana & Goldfish Marketing | Diani Beach Agency',
+    absolute: 'Malack Bwana & Goldfish Marketing | Web, SEO & AI Kenya',
   },
   description:
-    'Meet Malack Bwana, founder of Goldfish Marketing. Based in Diani, Kwale County, working with businesses across Kenya. Client meetings by appointment.',
+    'Meet Malack Bwana, founder of Goldfish Marketing in Diani Beach. We build high-converting websites, local SEO & WhatsApp AI systems for Kenyan SMEs.',
   alternates: { canonical: 'https://www.goldfishmarketing.co.ke/about' },
   openGraph: {
-    title: 'About Malack Bwana & Goldfish Marketing | Diani Beach Agency',
-    description: 'Based in Diani, Kwale County. Working with businesses across Kenya.',
+    title: 'Malack Bwana & Goldfish Marketing | Web, SEO & AI Kenya',
+    description:
+      'Meet Malack Bwana, founder of Goldfish Marketing in Diani Beach. We build high-converting websites, local SEO & WhatsApp AI systems for Kenyan SMEs.',
     url: 'https://www.goldfishmarketing.co.ke/about',
     locale: 'en_KE',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Malack Bwana - Goldfish Marketing Diani Beach' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Malack Bwana & Goldfish Marketing | Diani Beach Agency',
-    description: 'Based in Diani, Kwale County. Working with businesses across Kenya.',
+    title: 'Malack Bwana & Goldfish Marketing | Web, SEO & AI Kenya',
+    description:
+      'Meet Malack Bwana, founder of Goldfish Marketing in Diani Beach. We build high-converting websites, local SEO & WhatsApp AI systems for Kenyan SMEs.',
     images: ['/og-image.png'],
   },
 };

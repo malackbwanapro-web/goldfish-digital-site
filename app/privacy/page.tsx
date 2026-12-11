@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import FooterCloser from '../components/FooterCloser';
 
 export const metadata: Metadata = {
   title: {
@@ -15,7 +16,8 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="w-full flex flex-col relative py-20 px-6 lg:px-10 max-w-5xl mx-auto">
+    <main className="w-full flex flex-col relative">
+      <div className="w-full py-20 px-6 lg:px-10 max-w-5xl mx-auto">
       <div className="mb-12">
         <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent-gold)] hover:underline mb-4">
           <svg
@@ -79,7 +81,27 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section className="bg-[var(--bg-surface)] p-8 rounded-2xl border border-[var(--border-subtle)]">
-          <h2 className="text-h3 font-bold mb-4 text-[var(--accent-gold)]">5. Contact Our Privacy Lead</h2>
+          <h2 className="text-h3 font-bold mb-4 text-[var(--accent-gold)]">5. Cookies, Analytics &amp; Third-Party Processors</h2>
+          <p className="mb-4">
+            We use Google Analytics 4 (GA4) to understand aggregate traffic patterns, page performance, and referral sources. Our web infrastructure is hosted on global edge networks (Vercel and Netlify) with HTTPS/TLS encryption, and client communications may route through WhatsApp Business or email providers solely to fulfill your requests.
+          </p>
+          <p>
+            You can control or disable cookies at any time through your browser settings or opt out of Google Analytics tracking via Google&apos;s official browser add-on.
+          </p>
+        </section>
+
+        <section className="bg-[var(--bg-surface)] p-8 rounded-2xl border border-[var(--border-subtle)]">
+          <h2 className="text-h3 font-bold mb-4 text-[var(--accent-gold)]">6. Data Retention &amp; Security Safeguards</h2>
+          <p className="mb-4">
+            All data transmitted to Goldfish Marketing is encrypted in transit using HTTPS/TLS. Inquiry, diagnostic, and audit records are retained only for as long as necessary to deliver requested services, maintain active client engagements, or satisfy Kenyan statutory obligations.
+          </p>
+          <p>
+            In accordance with the Kenyan Data Protection Act (KDPA 2019), we maintain strict access controls and will notify affected parties and the Office of the Data Protection Commissioner (ODPC) in the unlikely event of a personal data breach.
+          </p>
+        </section>
+
+        <section className="bg-[var(--bg-surface)] p-8 rounded-2xl border border-[var(--border-subtle)]">
+          <h2 className="text-h3 font-bold mb-4 text-[var(--accent-gold)]">7. Contact Our Privacy Lead</h2>
           <p>
             For privacy inquiries, data access requests, or regulatory questions, contact us directly at:
           </p>
@@ -90,6 +112,8 @@ export default function PrivacyPolicyPage() {
           </div>
         </section>
       </div>
+      </div>
+      <FooterCloser />
     </main>
   );
 }

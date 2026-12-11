@@ -60,9 +60,6 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Goldfish Marketing', url: 'https://www.goldfishmarketing.co.ke' }],
   creator: 'Goldfish Marketing',
-  alternates: {
-    canonical: siteUrl,
-  },
   openGraph: {
     type: 'website',
     locale: 'en_KE',

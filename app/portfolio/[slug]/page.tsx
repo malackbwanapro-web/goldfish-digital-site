@@ -88,6 +88,24 @@ export function generateMetadata({ params }: Props): Metadata {
     };
   }
 
+  if (params.slug === 'big-door-villas-diani') {
+    return {
+      title: { absolute: 'Big Door Villas Diani: Direct Booking & SEO Case Study' },
+      description:
+        'How we launched Big Door Villas by KJ in Diani: 6-suite /reserve engine, dual-currency rates, verified Google Business Profile & 65 Geo-SEO WebP images.',
+      alternates: {
+        canonical: 'https://www.goldfishmarketing.co.ke/portfolio/big-door-villas-diani',
+      },
+      openGraph: {
+        title: 'Big Door Villas Diani: Direct Booking & SEO Case Study',
+        description:
+          'How we launched Big Door Villas by KJ in Diani: 6-suite /reserve engine, dual-currency rates, verified Google Business Profile & 65 Geo-SEO WebP images.',
+        url: 'https://www.goldfishmarketing.co.ke/portfolio/big-door-villas-diani',
+        type: 'article',
+      },
+    };
+  }
+
   if (publishedProject) {
     return {
       title: { absolute: `${publishedProject.name} Project Summary | Goldfish Marketing` },

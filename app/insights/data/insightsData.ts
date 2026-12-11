@@ -4,6 +4,8 @@ export interface InsightArticle {
   categorySlug: string;
   title: string;
   excerpt: string;
+  seoTitle?: string;
+  seoDescription?: string;
   readTime: string;
   isFeatured: boolean;
   tags: string[];
@@ -104,6 +106,8 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     categorySlug: 'smart-web-app-ecosystems',
     title: 'Direct Bookings vs. OTAs in Kenya: Why New Hotels Need Both, and Established Resorts Must Break Free',
     excerpt: 'Should Kenyan hotels abandon OTAs? Goldfish Marketing breaks down why new properties need OTAs + a 2-way channel manager, and how established resorts reclaim direct revenue and eliminate commission waste.',
+    seoTitle: 'Direct Bookings vs. OTAs in Kenya (2026 Hotel Guide)',
+    seoDescription: 'Stop losing 15–20% per stay to Booking.com & Airbnb. See how Kenyan hotels combine OTAs with a 2-way channel manager to win commission-free bookings.',
     readTime: '11 Min Read',
     isFeatured: true,
     tags: ['Hospitality Tech', 'Direct Bookings', 'OTA Commissions', 'Channel Manager', 'Diani & Mombasa Hotels'],
@@ -121,6 +125,8 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'How to Rank on Google for Diani Beach Tourism & Safari Inquiries: A Local Authority Blueprint',
     excerpt:
       'Targeting international holiday planners 6 months ahead vs Nairobi weekenders booking on Friday afternoon. How to dominate Google Local 3-Packs and earn high-intent safari bookings.',
+    seoTitle: 'Rank #1 for Diani Beach Tourism & Safari SEO (2026)',
+    seoDescription: 'Win Google Maps 3-Pack & organic bookings for Diani hotels, villas & safaris. A practical local SEO blueprint for international & Nairobi guests.',
     readTime: '10 Min Read',
     isFeatured: true,
     tags: ['Diani SEO', 'Tourism Search', 'Google Maps 3-Pack', 'Hospitality'],
@@ -207,6 +213,8 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'Social Media Marketing for Hotels & Villas in Diani: Turning Likes into Confirmed Direct Guests',
     excerpt:
       'Why pretty Instagram sunset photos don’t pay bills. The exact paid Meta ad funnels, WhatsApp click-to-chat targeting, and retargeting loops that generate real villa deposits.',
+    seoTitle: 'Social Media Marketing for Diani Hotels & Villas (ROI)',
+    seoDescription: 'Turn Instagram & TikTok views into direct villa deposits. Proven Meta ad funnels, WhatsApp click-to-chat & retargeting systems for Diani hospitality.',
     readTime: '8 Min Read',
     isFeatured: true,
     tags: ['Social Media', 'Meta Ads', 'Diani Hotels', 'WhatsApp Funnel'],
@@ -276,6 +284,8 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
       'WhatsApp AI Chatbots in Kenya: Setup Costs, Monthly Subscriptions & Measurable SME ROI',
     excerpt:
       'What does an intelligent WhatsApp AI assistant actually cost in Kenya? Meta Cloud API conversation fees, webhook engineering, CRM sync, and operational cost savings explained in KES.',
+    seoTitle: 'WhatsApp AI Chatbot Pricing in Kenya (2026 KES Guide)',
+    seoDescription: 'See real KES setup costs, Meta Cloud API fees & monthly ROI for WhatsApp AI chatbots in Kenya. Automate 24/7 bookings, FAQs & CRM lead capture.',
     readTime: '10 Min Read',
     isFeatured: false,
     tags: ['WhatsApp Chatbot Pricing', 'Kenya AI', 'Cloud API', 'SME ROI'],

@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import FooterCloser from '../components/FooterCloser';
 
 export const metadata: Metadata = {
   title: {
@@ -15,7 +16,8 @@ export const metadata: Metadata = {
 
 export default function TermsOfServicePage() {
   return (
-    <main className="w-full flex flex-col relative py-20 px-6 lg:px-10 max-w-5xl mx-auto">
+    <main className="w-full flex flex-col relative">
+      <div className="w-full py-20 px-6 lg:px-10 max-w-5xl mx-auto">
       <div className="mb-12">
         <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent-gold)] hover:underline mb-4">
           <svg
@@ -79,6 +81,8 @@ export default function TermsOfServicePage() {
           </div>
         </section>
       </div>
+      </div>
+      <FooterCloser />
     </main>
   );
 }

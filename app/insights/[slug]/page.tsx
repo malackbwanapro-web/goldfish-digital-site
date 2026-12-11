@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import {
   INSIGHT_ARTICLES,
   getArticleBySlug,
+  getArticlesByCategory,
   getCategoryBySlug,
 } from '../data/insightsData';
 import { ARTICLE_CONTENT } from '../data/articleContent';
@@ -16,6 +17,33 @@ interface PageProps {
   params: { slug: string };
 }
 
+const CATEGORY_TO_SERVICE_PATH: Record<string, { href: string; label: string }> = {
+  'smart-web-app-ecosystems': {
+    href: '/services/smart-web-app-ecosystems',
+    label: 'Smart Web & App Ecosystems',
+  },
+  'advanced-visibility-engineering': {
+    href: '/services/advanced-visibility-engineering',
+    label: 'Advanced Visibility Engineering (SEO & GEO)',
+  },
+  'brand-identity-content-creation': {
+    href: '/services/brand-identity-content-creation',
+    label: 'Brand Identity & Content Creation',
+  },
+  'digital-presence-paid-growth': {
+    href: '/services/digital-presence-paid-growth-management',
+    label: 'Digital Presence & Paid Growth',
+  },
+  'ai-automation-sme': {
+    href: '/services/ai-automation-sme',
+    label: 'AI Automation for SMEs',
+  },
+  'strategic-analytics-audits': {
+    href: '/services/strategic-analytics-audits',
+    label: 'Strategic Analytics & Audits',
+  },
+};
+
 export function generateStaticParams() {
   return INSIGHT_ARTICLES.map((article) => ({
     slug: article.slug,
@@ -25,19 +53,24 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: PageProps): Metadata {
   const article = getArticleBySlug(params.slug);
   if (!article) {
-    return { title: 'Article Not Found | Goldfish Marketing' };
+    return {
+      title: 'Article Not Found | Goldfish Marketing',
+      robots: { index: false, follow: false },
+    };
   }
+  const metaTitle = article.seoTitle ?? `${article.title} | Goldfish Marketing`;
+  const metaDescription = article.seoDescription ?? article.excerpt;
   return {
     title: {
-      absolute: `${article.title} | Goldfish Marketing Briefing`,
+      absolute: metaTitle,
     },
-    description: article.excerpt,
+    description: metaDescription,
     alternates: {
       canonical: `https://www.goldfishmarketing.co.ke/insights/${params.slug}`,
     },
     openGraph: {
-      title: article.title,
-      description: article.excerpt,
+      title: metaTitle,
+      description: metaDescription,
       url: `https://www.goldfishmarketing.co.ke/insights/${params.slug}`,
       locale: 'en_KE',
     },
@@ -55,9 +88,18 @@ export default function InsightArticlePage({ params }: PageProps) {
   const articleHtml = ARTICLE_CONTENT[params.slug]?.replace(/<table>/g,
     '<div class="article-table-scroll" role="region" aria-label="Comparison table: scroll horizontally for more columns" tabindex="0"><table>')
     .replace(/<\/table>/g, '</table></div>');
+  const relatedArticles = getArticlesByCategory(article.categorySlug)
+    .filter((a) => a.slug !== article.slug)
+    .slice(0, 3);
+  const matchingService = CATEGORY_TO_SERVICE_PATH[article.categorySlug] ?? {
+    href: '/services',
+    label: 'Our Services',
+  };
   const articleSchema = {
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: article.title, description: article.excerpt,
+    datePublished: '2026-09-12',
+    dateModified: '2026-12-11',
     mainEntityOfPage: `https://www.goldfishmarketing.co.ke/insights/${article.slug}`,
     author: { '@type': 'Organization', name: 'Goldfish Marketing', url: 'https://www.goldfishmarketing.co.ke/about' },
     publisher: { '@id': 'https://www.goldfishmarketing.co.ke/#organization' },
@@ -183,22 +225,73 @@ export default function InsightArticlePage({ params }: PageProps) {
 
 
           {/* Contextual Micro-Bridge to Services */}
-          <div className="card-brand p-8 rounded-2xl border border-[var(--accent-gold)]/40 bg-[var(--bg-surface)] mt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 shadow-lg">
-            <div>
-              <h3 className="text-lg font-black text-[var(--text-core)] mb-2">
-                Want This Implemented for Your Brand?
-              </h3>
-              <p className="text-xs text-[var(--text-muted)] font-light max-w-lg leading-relaxed">
-                Skip the trial-and-error. Goldfish designs, builds, and deploys high-converting web engines, local SEO authority, and 24/7 WhatsApp AI systems for businesses across Kenya.
-              </p>
+          <div className="card-brand p-8 rounded-2xl border border-[var(--accent-gold)]/40 bg-[var(--bg-surface)] mt-12 flex flex-col gap-6 shadow-lg">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+              <div>
+                <h3 className="text-lg font-black text-[var(--text-core)] mb-2">
+                  Want This Implemented for Your Brand?
+                </h3>
+                <p className="text-xs text-[var(--text-muted)] font-light max-w-lg leading-relaxed">
+                  Skip the trial-and-error. Goldfish designs, builds, and deploys high-converting web engines, local SEO authority, and 24/7 WhatsApp AI systems for businesses across Kenya.
+                </p>
+              </div>
+              <Link
+                href="/contact"
+                className="btn-primary text-xs py-3 px-6 whitespace-nowrap shadow-md flex-shrink-0"
+              >
+                Request Free Growth Audit
+              </Link>
             </div>
-            <Link
-              href="/contact"
-              className="btn-primary text-xs py-3 px-6 whitespace-nowrap shadow-md flex-shrink-0"
-            >
-              Request Free Growth Audit
-            </Link>
+            <div className="pt-4 border-t border-[var(--border-subtle)] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs">
+              <span className="text-[var(--text-muted)] font-medium">Related capabilities &amp; proof:</span>
+              <Link
+                href={matchingService.href}
+                className="font-semibold text-[var(--accent-gold-ink)] hover:underline"
+              >
+                {matchingService.label} →
+              </Link>
+              <Link
+                href="/portfolio"
+                className="font-semibold text-[var(--text-core)] hover:text-[var(--accent-gold-ink)] hover:underline"
+              >
+                Client Case Studies →
+              </Link>
+              {(article.categorySlug === 'smart-web-app-ecosystems' ||
+                article.categorySlug === 'advanced-visibility-engineering') && (
+                <Link
+                  href="/portfolio/beakim-hospitality-group"
+                  className="font-semibold text-[var(--text-core)] hover:text-[var(--accent-gold-ink)] hover:underline"
+                >
+                  Beakim Hospitality Case Study →
+                </Link>
+              )}
+            </div>
           </div>
+
+          {/* Related Briefings */}
+          {relatedArticles.length > 0 && (
+            <div className="mt-12">
+              <h3 className="text-base font-black tracking-tight text-[var(--text-core)] mb-4">
+                Related {article.category} Briefings
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {relatedArticles.map((rel) => (
+                  <Link
+                    key={rel.slug}
+                    href={`/insights/${rel.slug}`}
+                    className="p-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--accent-gold)] transition-colors flex flex-col justify-between gap-2"
+                  >
+                    <span className="text-xs font-bold text-[var(--text-core)] leading-snug line-clamp-3">
+                      {rel.title}
+                    </span>
+                    <span className="text-[11px] font-medium text-[var(--accent-gold-ink)]">
+                      {rel.readTime} →
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
@@ -210,7 +303,7 @@ export default function InsightArticlePage({ params }: PageProps) {
               Explore More Strategic Briefings
             </h3>
             <p className="text-sm text-[var(--text-muted)] font-light">
-              18 in-depth guides covering web speed, AI search, WhatsApp bots, and local SEO in Kenya.
+              {INSIGHT_ARTICLES.length} in-depth guides covering web speed, AI search, WhatsApp bots, and local SEO in Kenya.
             </p>
           </div>
           <div className="flex items-center gap-4">
@@ -228,7 +321,7 @@ export default function InsightArticlePage({ params }: PageProps) {
               >
                 <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
               </svg>
-              <span>All 18 Briefings</span>
+              <span>All {INSIGHT_ARTICLES.length} Briefings</span>
             </Link>
             <Link
               href="/contact"
