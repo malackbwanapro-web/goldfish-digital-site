@@ -118,6 +118,7 @@ import { isSlotAvailable, validBooking, bookingOptions } from '../lib/booking.ts
 import { DEFAULT_LEAD_SUBMISSION_TIMEOUT_MS, submitLead } from '../lib/leads-api.ts';
 import { WA_PROMPT_CHIPS } from '../app/contact/components/WhatsAppTab.tsx';
 import { HURDLE_OPTIONS } from '../app/contact/components/DiagnosticTab.tsx';
+import { trackContactEvent } from '../lib/contact-analytics.ts';
 
 test('Clean Code: Booking Domain Predicates & Options', () => {
   // Saturday after 1:00 PM (780 min) is non-operational
@@ -172,4 +173,39 @@ test('Clean Code: Component Domain Constants Integrity', () => {
 
   assert.ok(Array.isArray(HURDLE_OPTIONS));
   assert.ok(HURDLE_OPTIONS.length >= 6);
+});
+
+test('Clean Code: Contact Analytics GA4 Key Events (KDPA-safe)', () => {
+  const originalWindow = globalThis.window;
+  const calls = [];
+  globalThis.window = {
+    location: { pathname: '/mombasa' },
+    gtag: (...args) => calls.push(args),
+  };
+
+  try {
+    trackContactEvent('lead_request_accepted', 'diagnostic');
+    assert.strictEqual(calls.length, 2);
+    assert.deepStrictEqual(calls[0], [
+      'event',
+      'lead_request_accepted',
+      { contact_channel: 'diagnostic', page_path: '/mombasa' },
+    ]);
+    assert.deepStrictEqual(calls[1], [
+      'event',
+      'generate_lead',
+      { lead_source: 'diagnostic', page_path: '/mombasa' },
+    ]);
+
+    calls.length = 0;
+    trackContactEvent('contact_channel_click', 'whatsapp');
+    assert.strictEqual(calls.length, 2);
+    assert.deepStrictEqual(calls[1], ['event', 'whatsapp_click', { page_path: '/mombasa' }]);
+
+    calls.length = 0;
+    trackContactEvent('contact_channel_click', 'invalid_channel');
+    assert.strictEqual(calls.length, 0);
+  } finally {
+    globalThis.window = originalWindow;
+  }
 });

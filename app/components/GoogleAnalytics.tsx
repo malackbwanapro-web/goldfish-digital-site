@@ -14,8 +14,14 @@ export default function GoogleAnalytics({ gaId }: GoogleAnalyticsProps) {
     const onClick = (event: MouseEvent) => {
       const target = event.target instanceof Element ? event.target.closest('a[href]') : null;
       if (!target) return;
-      const url = new URL(target.getAttribute('href') || '', window.location.origin);
-      const channel = url.hostname === 'wa.me' ? 'whatsapp' : url.protocol === 'tel:' ? 'phone' : url.protocol === 'mailto:' ? 'email' : '';
+      let url: URL;
+      try {
+        url = new URL(target.getAttribute('href') || '', window.location.origin);
+      } catch {
+        return;
+      }
+      const isWhatsApp = url.hostname === 'wa.me' || url.hostname === 'api.whatsapp.com';
+      const channel = isWhatsApp ? 'whatsapp' : url.protocol === 'tel:' ? 'phone' : url.protocol === 'mailto:' ? 'email' : '';
       if (channel) trackContactEvent('contact_channel_click', channel);
     };
     document.addEventListener('click', onClick);
