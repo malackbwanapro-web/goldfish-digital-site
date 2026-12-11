@@ -44,6 +44,16 @@ const CATEGORY_TO_SERVICE_PATH: Record<string, { href: string; label: string }> 
   },
 };
 
+function getGeoHubForArticle(slug: string): { href: string; label: string } {
+  if (slug.includes('mombasa') || slug.includes('coast')) {
+    return { href: '/mombasa', label: 'Mombasa SEO & Web Design' };
+  }
+  if (slug.includes('diani')) {
+    return { href: '/diani', label: 'Diani & Ukunda Hub' };
+  }
+  return { href: '/kenya', label: 'Kenya SEO & AI Growth Hub' };
+}
+
 export function generateStaticParams() {
   return INSIGHT_ARTICLES.map((article) => ({
     slug: article.slug,
@@ -95,6 +105,7 @@ export default function InsightArticlePage({ params }: PageProps) {
     href: '/services',
     label: 'Our Services',
   };
+  const geoHub = getGeoHubForArticle(article.slug);
   const articleSchema = {
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: article.title, description: article.excerpt,
@@ -249,6 +260,12 @@ export default function InsightArticlePage({ params }: PageProps) {
                 className="font-semibold text-[var(--accent-gold-ink)] hover:underline"
               >
                 {matchingService.label} →
+              </Link>
+              <Link
+                href={geoHub.href}
+                className="font-semibold text-[var(--text-core)] hover:text-[var(--accent-gold-ink)] hover:underline"
+              >
+                {geoHub.label} →
               </Link>
               <Link
                 href="/portfolio"
