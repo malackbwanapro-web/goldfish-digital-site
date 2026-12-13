@@ -27,10 +27,10 @@ export default function InsightsPage() {
       <section className="section-padding px-6 lg:px-10">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-h1 font-black tracking-tight text-[var(--text-core)] mb-6 leading-tight">
-            Technical Insights for Data-Driven Operators.
+            Practical Guides, Pricing &amp; Diagnostics for Kenyan Businesses.
           </h1>
           <p className="text-body-lg text-[var(--text-muted)] leading-relaxed max-w-2xl mx-auto font-light">
-            Technical briefings across conversion architecture, AI visibility, automation, and analytics.
+            Clear breakdowns on website costs, SEO, paid ads, hospitality bookings, content production, and tracking—written to help you make confident decisions.
           </p>
         </div>
       </section>

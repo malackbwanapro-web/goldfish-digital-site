@@ -323,20 +323,20 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     technicalSuperiority: "We bridge the gap between human storytelling and advanced technology. We define your brand’s voice, visual system, and psychological positioning to ensure you resonate with your ideal high-ticket client. We deploy elite filmmaking teams with cinema-grade cameras, sound, and lighting to capture your brand’s reality, and use hybrid AI-assisted workflows to create hyper-realistic, brand-aligned visual assets that standard agencies cannot replicate.",
     proofSection: {
-      title: "The Proof: By the Numbers",
-      subheading: "Strategic branding and high-quality production don't just feel good—they drive bottom-line results:",
+      title: "Two Distinct Tracks: Brand Identity & Commercial Production",
+      subheading: "We separate visual identity systems from commercial photo and video production so you only commission what your business needs:",
       points: [
         {
-          title: "Perceived Value",
-          text: "Brands with a cohesive, premium identity can command 20%–50% higher price points compared to competitors with inconsistent visuals."
+          title: "Clear Positioning & Brand Systems",
+          text: "Logos, typography, colour rules, and messaging guidelines designed so customers immediately understand your quality and positioning."
         },
         {
-          title: "Engagement Dominance",
-          text: "Properly produced video content—whether shot traditionally or enhanced via AI-hybrid workflows—yields up to 5x higher shares and retention than static, non-strategic content."
+          title: "Planned Content Library (KShs 50k–100k)",
+          text: "Commercial photo and video packages for hospitality, dining, and SMEs—planned to support approximately 8–12 weeks of publishing (distinct from personal/wedding shoots)."
         },
         {
-          title: "Conversion Velocity",
-          text: "When visual authority matches your service quality, sales cycles shorten as trust is established before the first conversation."
+          title: "Clean Asset Handover",
+          text: "Agreed custom deliverables transfer upon full payment with organised source files, while third-party fonts and stock remain under vendor licence terms."
         }
       ]
     },
@@ -447,20 +447,20 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     technicalSuperiority: "We shift your digital presence from \"noisy\" to \"profitable\" through three core disciplines: high-conversion social strategy, paid growth engineering (Meta & Google), and community architecture. We don't post to fill space; we treat paid media as a scientific experiment, constantly testing ad creative, audience targeting, and landing page friction to lower CAC and maximize ROAS.",
     proofSection: {
-      title: "The Proof: By the Numbers",
-      subheading: "Strategic paid growth delivers results that manual efforts simply cannot touch:",
+      title: "Two Distinct Tracks: Social Management & Paid Advertising",
+      subheading: "We keep ongoing social management separate from paid media spend so your costs and results stay transparent:",
       points: [
         {
-          title: "Targeted Scale",
-          text: "By optimizing ad funnels and technical tracking, we typically see a 20% to 30% reduction in acquisition costs within the first 60 days of management."
+          title: "Social Management (KShs 15k–25k/mo)",
+          text: "Consistent publishing calendar, community/DM workflow, and monthly reporting. Dedicated photo/video shoots and ad spend are scoped separately."
         },
         {
-          title: "Predictable ROI",
-          text: "Our clients treat their ad spend as a calculated investment, knowing exactly what revenue to expect for every dollar put into the machine."
+          title: "Client-Controlled Ad Spend",
+          text: "For Google and Meta Ads, your media budget is paid directly to the platform in your own account; Goldfish fees cover setup, creative, tracking, and management."
         },
         {
-          title: "Authority Positioning",
-          text: "A refined social presence increases lead quality by pre-qualifying prospects before they ever talk to your sales team."
+          title: "Enquiry-Focused Measurement",
+          text: "We track qualified conversations, form submissions, and acquisition costs—and recommend scaling spend only when performance supports it."
         }
       ]
     },

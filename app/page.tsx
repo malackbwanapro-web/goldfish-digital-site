@@ -81,7 +81,7 @@ export default function Home() {
             </div>
 
             <h1 className="text-h1 font-black leading-[1.12] tracking-tight mb-6">
-              Technology that solves problems and delivers real business outcomes.
+              Websites, Paid Advertising, SEO &amp; Content Systems Built to Win Qualified Enquiries.
             </h1>
 
             <p className="text-body-lg text-[var(--text-muted)] mb-4 leading-relaxed font-light max-w-2xl">
@@ -214,14 +214,14 @@ export default function Home() {
         <ScrollReveal className="max-w-2xl mx-auto text-center">
           <div className="inline-block w-12 h-1 bg-[var(--accent-gold)] rounded mb-8" aria-hidden="true" />
           <h2 className="text-h2 font-black tracking-tight mb-8 leading-snug">
-            Legacy Digital Infrastructure Cannot Keep Pace With Modern Market Demands.
+            Why Businesses Lose Enquiries Online—And How We Fix It.
           </h2>
           <div className="space-y-6 text-body text-[var(--text-muted)] text-left leading-relaxed">
             <p>
-              Most businesses are leaking visibility and profitability through fragmented digital platforms, manual bottlenecks, and underperforming marketing campaigns. Teams waste critical hours building fragile solutions or managing inefficient ad spends, scaling overhead instead of throughput.
+              Most growing businesses lose enquiries through unclear websites, untracked ad spend, inconsistent content, and slow follow-up on WhatsApp or email. Visitors arrive, cannot quickly see what you offer or how to take the next step, and leave without making contact.
             </p>
             <p>
-              We engineer the antidote. By deploying custom, high-performance web systems, advanced visibility (SEO/GEO/CRO) protocols, and deterministic AI automation pipelines, we eliminate friction at the source. We don&apos;t offer generic software wrappers or abstract consulting templates; we deliver high-fidelity digital infrastructure that converts operational bottlenecks into absolute competitive advantages.
+              We fix the practical bottlenecks first. Whether you need a clear business website, disciplined Google and Meta advertising, stronger search visibility, or commercial photo and video production, we build around how your customers actually enquire and buy.
             </p>
           </div>
         </ScrollReveal>
@@ -237,7 +237,7 @@ export default function Home() {
               Our Six Foundational Pillars
             </h2>
             <p className="text-caption text-[var(--text-muted)] mt-4">
-              Integrated service capability matrices engineered to scale your digital presence and operations.
+              Six focused services—available standalone or combined around your commercial goals.
             </p>
           </div>
 

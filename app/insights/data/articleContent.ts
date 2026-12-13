@@ -95,6 +95,14 @@ export const ARTICLE_CONTENT: Record<string, string> = {
   <p><strong>Do I need a local Kenyan web developer or can I use a UK/European one?</strong><br/>M-Pesa integration requires knowledge of the Safaricom Daraja API and Kenyan payment gateway providers (Pesapal, Flutterwave KE, iPay Africa). A developer without local knowledge will typically subcontract this component or leave it out entirely. Prioritise developers with verified M-Pesa integration experience.</p>
   <p><strong>How long does a new Diani hotel website take to rank on Google?</strong><br/>A technically sound website with optimised landing pages typically begins appearing for long-tail search terms within 3–6 months. Competitive generic terms like "Diani Beach hotel" may take 12–18 months of consistent SEO work to crack the first page.</p>
 
+  <h2>Enquiry Form vs. Embedded Booking Engine vs. Custom Direct-Booking Stack</h2>
+  <p>Not every accommodation property needs a full custom reservation engine on Day 1. Choose the setup that matches your booking volume and team workflow:</p>
+  <ul>
+    <li><strong>Enquiry Website (WhatsApp + Form):</strong> Best for boutique villas and guesthouses where staff confirm availability and rates directly.</li>
+    <li><strong>Embedded Booking Engine:</strong> Connects your website to an existing channel manager (such as Beds24) so guests can check live dates without manual back-and-forth.</li>
+    <li><strong>Custom Direct-Booking Stack:</strong> Built for multi-property groups needing tailored rate rules, local M-Pesa/card checkout, and CRM sync—as deployed for <a href="/portfolio/diani-ocean-view-residences">Diani Ocean View Residences</a> (helping avoid 15%–20% OTA booking commissions on direct reservations) and <a href="/portfolio/beakim-hospitality-group">Beakim Hospitality Group</a>.</li>
+  </ul>
+
   <div class="article-cta">
     <p>Ready to stop paying OTA commissions and start converting direct bookings? <a href="/contact">Book a free website audit</a> with Goldfish Digital and we will identify exactly what is preventing your Diani property from converting at full capacity.</p>
   </div>
@@ -1022,6 +1030,17 @@ export const ARTICLE_CONTENT: Record<string, string> = {
     <li><strong>How did this month compare to the same month last year?</strong> (Seasonality normalisation)</li>
   </ol>
 
+  <h2>Why Clicks &amp; Visits Don't Become Enquiries (5-Point Diagnostic)</h2>
+  <p>If your website or ads are generating traffic without qualified WhatsApp conversations or form submissions, check these five bottlenecks first:</p>
+  <ol>
+    <li><strong>Unclear offer or pricing context:</strong> Visitors cannot tell who the service is for, what is included, or what the next step costs.</li>
+    <li><strong>Slow mobile load or buried CTAs:</strong> On 4G connections, heavy pages or hidden contact buttons cause prospects to leave before reading.</li>
+    <li><strong>Untracked or misconfigured key events:</strong> Counting page views or raw button clicks as "leads" hides whether real enquiries are arriving.</li>
+    <li><strong>Ad-to-page mismatch:</strong> Sending paid clicks to a generic homepage instead of the specific service or offer promised in the ad.</li>
+    <li><strong>Slow enquiry follow-up:</strong> Delayed WhatsApp or email responses let high-intent prospects book a faster competitor.</li>
+  </ol>
+  <p>Need help fixing the gap between traffic and enquiries? Explore our <a href="/services/digital-presence-paid-growth-management">Social Media &amp; Paid Growth</a> and <a href="/services/strategic-analytics-audits">Strategic Analytics &amp; Audits</a> services.</p>
+
   <div class="article-cta">
     <p>Operating without clear marketing attribution data means making budget decisions blind. <a href="/contact">Book a free analytics audit with Goldfish Digital</a> and we will set up proper GA4 tracking, WhatsApp attribution, and OTA commission monitoring so every marketing decision is data-driven.</p>
   </div>
@@ -1370,6 +1389,14 @@ export const ARTICLE_CONTENT: Record<string, string> = {
   </ol>
   <p>If your monthly report only shows follower count and post likes, you are receiving a vanity metrics report — not a business performance report. The distinction is critical.</p>
 
+  <h2>Goldfish Marketing Scope &amp; Pricing Breakdown</h2>
+  <p>To keep costs transparent, we separate ongoing management, content production, and ad spend:</p>
+  <ul>
+    <li><strong>Social Media Management (KShs 15,000–25,000/month):</strong> Consistent publishing calendar, community/DM workflow, and monthly reporting. Dedicated photography and video shoots are excluded.</li>
+    <li><strong>Commercial Photo &amp; Video Production (KShs 50,000–100,000/package):</strong> Planned shoot supporting approximately 8–12 weeks of content depending on your publishing schedule.</li>
+    <li><strong>Google &amp; Meta Paid Advertising:</strong> You control your media budget and pay Google or Meta directly in your own account; Goldfish fees cover setup, creative, tracking, and management.</li>
+  </ul>
+
   <div class="article-cta">
     <p>Not sure if your current social media investment is delivering what it should? <a href="/contact">Book a free social media performance audit with Goldfish Digital</a> — we will review your current presence, identify exactly what is and isn't working, and give you a clear cost-per-enquiry benchmark against your current spend.</p>
   </div>
@@ -1518,7 +1545,7 @@ ARTICLE_CONTENT['website-design-cost-kenya-pricing-guide'] = `
 <p>Your quote depends on scope. A simple online presence, a business website and a custom application need different amounts of design, content and development work.</p>
 <table><thead><tr><th>Project</th><th>Planning range</th><th>Scope</th></tr></thead><tbody>
 <tr><td>Limited-scope website</td><td>KShs 15,000–20,000</td><td>A smaller starting point; confirm pages and requirements before quoting.</td></tr>
-<tr><td>Business website</td><td>KShs 50,000–100,000</td><td>A typical website project for an established business, based on agreed requirements.</td></tr>
+<tr><td>Business website</td><td>KShs 50,000–100,000</td><td>Up to 20 agreed pages at the top end (smaller scopes priced lower), 3 consolidated revision rounds, 30 days post-launch defect correction, plus search, GSC/Bing, and GA4/Clarity foundations. Custom deliverables transfer upon full payment.</td></tr>
 <tr><td>Custom application or integrations</td><td>Quoted after discovery</td><td>Booking, payments and bespoke workflows need a specific technical scope.</td></tr>
 </tbody></table>
 <h2>What to clarify before approving a proposal</h2><ul>
