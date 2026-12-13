@@ -59,7 +59,7 @@ export const PUBLISHED_PROJECTS: readonly PublishedProject[] = [
     context:
       'Prior to our engagement, Sizzlers relied on an outdated, slow legacy website that produced zero online reservations, had no conversion tracking, and left late-night diners guessing kitchen hours. Goldfish Marketing engineered an autonomous direct-booking ecosystem, eliminated third-party aggregator commissions, and created an in-venue review flywheel that propelled the venue to top search rankings across coastal Kenya.',
     evidence:
-      'Live in production at sizzlerssteakhousediani.co.ke with GA4 telemetry (G-FM29F5EBMR). Client-confirmed records show 50+ WhatsApp table reservations over approximately four months; separate GA4 reporting recorded 123 Google organic key events (33.1% reported organic conversion rate), 296 direct sessions, 204 total funnel events, and a verified 4.8/5-star rating across 200+ Google reviews.',
+      'Live in production at sizzlerssteakhousediani.co.ke with GA4 telemetry (G-FM29F5EBMR). Client-confirmed records show 50+ WhatsApp table reservations over approximately four months; separate GA4 reporting recorded 123 Google organic key events (33.1% reported organic conversion rate over 6 months), 296 direct sessions, 204 total funnel events, and a verified 4.8/5-star rating across 200+ Google reviews.',
     tags: [
       'WhatsApp Booking Engine',
       'In-Venue Review Accelerator',
@@ -72,7 +72,7 @@ export const PUBLISHED_PROJECTS: readonly PublishedProject[] = [
     ],
     metrics: [
       { value: '50+', label: 'Client-Confirmed WhatsApp Reservations (~4 mo)' },
-      { value: '33.1%', label: 'Google Organic Conv. Rate (GA4)' },
+      { value: '33.1%', label: 'Google Organic Conv. Rate (6-mo GA4)' },
       { value: '4.8 / 5', label: 'Google Rating (200+ Reviews)' },
       { value: 'Sub-1s', label: 'Mobile Menu Load Speed' },
     ],

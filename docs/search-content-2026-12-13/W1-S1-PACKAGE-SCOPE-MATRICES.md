@@ -39,8 +39,8 @@ Reference: `ANTIGRAVITY-SEARCH-CONTENT-HANDOVER-2026-12-13.md` (Tickets W1 & S1)
 | Offer | Owner-Selected Price | Proposed Planning Period | Bounded Deliverable Allocation (For Workload Costing) |
 |---|---|---|---|
 | **SEO Audit & Action Plan** | **KShs 10,000** once | One-off | Up to **5** priority pages; indexing/technical review, available GSC/GA4 review, buyer-intent map, sample of 3 competitors, 1 eligible profile review, prioritised 90-day actions + 30-min walkthrough. *Fixes excluded.* |
-| **Local SEO Improvement** | **KShs 10,000–20,000 / month** | Initial **3-month** work plan (KShs 30k–60k if all 3 months commissioned) | **10k/mo:** Up to 2 existing priority-page improvements, GBP accuracy, indexing/tracking checks, concise reporting.<br>**20k/mo:** Up to 4 existing page improvements (or 2 + 1 substantial guide refresh), profile/check/reporting work. |
-| **SEO Growth** | **KShs 25,000–35,000 / month** | Proposed **6-month** roadmap (KShs 150k–210k if all 6 months commissioned) | **25k/mo:** Up to 2 existing page improvements + 1 researched article/substantive refresh, internal links, checks, 30-min monthly review.<br>**35k/mo:** Up to 3 existing page improvements + 2 researched articles/refreshes, internal links, checks, 30-min monthly review. |
+| **Local SEO Improvement** | **KShs 10,000–20,000 / month** | Initial **3-month** work plan (KShs 30k–60k if all 3 months commissioned) | **3–4 pages/month** (existing priority-page improvements, GBP accuracy, indexing/tracking checks, concise reporting). |
+| **SEO Growth** | **KShs 25,000–35,000 / month** | Proposed **6-month** roadmap (KShs 150k–210k if all 6 months commissioned) | **6–8 pages/month** (priority-page improvements, researched articles/refreshes, internal links, indexing/measurement checks, 30-min monthly review). |
 
 ### S1 Guardrails & Reporting Format
 - **Directory Allowance:** Up to **3** owner-approved relevant listing submissions/corrections over the initial 3 months (tracked by directory name, URL, ownership, and status). No bulk backlink sites.

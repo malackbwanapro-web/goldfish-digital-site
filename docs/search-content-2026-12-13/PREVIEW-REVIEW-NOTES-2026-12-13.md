@@ -23,7 +23,7 @@ Branch: `preview/search-content-batch-1` (NOT pushed to `origin/main`)
 
 ---
 
-## B. Items Still Awaiting Final Sign-Off Before Production Push
-1. **S1 Monthly Deliverable Quantities:** Exact page/article counts per SEO tier (`W1-S1-PACKAGE-SCOPE-MATRICES.md`).
-2. **AI Quality Paragraph:** Final sign-off on the exact customer-facing AI quality & safeguards wording in `servicesData.ts`.
-3. **Sizzlers GA4 Date Window:** Confirm/attach the exact GA4 measurement window for the `33.1%` organic conversion rate if you want it date-stamped.
+## B. Final Sign-Offs Recorded (13 December 2026)
+1. **S1 Monthly Deliverable Quantities (Approved):** **3–4 pages/month** for the 3-month Local SEO tier and **6–8 pages/month** for the 6-month SEO Growth tier.
+2. **AI Quality Paragraph (Approved as is):** Grounded QA, fallback, human-escalation, and 20-year senior reviewer wording approved.
+3. **Sizzlers GA4 Date Window (Confirmed):** **6-month** measurement window for the `33.1%` Google organic conversion rate.

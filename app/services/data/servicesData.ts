@@ -294,7 +294,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       "Stop playing by the rules of 2015. It’s time to engineer your brand for the reality of today’s AI-first search landscape.",
     footerCtaButton: "Book Your Free Strategy Consultation",
     heroAuditCta: "Request a Free Visibility Audit",
-      geoSummary: "Advanced Visibility Engineering by Goldfish Marketing: we work to improve your visibility for searches that matter to your business, with the aim of earning first-page positions on relevant target searches. Our work combines research, website improvements and useful content, with progress measured through search visibility and qualified enquiries. Results depend on competition, your starting position and search-engine decisions, so specific rankings and timelines cannot be guaranteed. Packages: SEO Audit & Action Plan (KShs 10,000 once), Local SEO Improvement (KShs 10,000–20,000/month), and SEO Growth (KShs 25,000–35,000/month).",
+      geoSummary: "Advanced Visibility Engineering by Goldfish Marketing: we work to improve your visibility for searches that matter to your business, with the aim of earning first-page positions on relevant target searches. Our work combines research, website improvements and useful content, with progress measured through search visibility and qualified enquiries. Results depend on competition, your starting position and search-engine decisions, so specific rankings and timelines cannot be guaranteed. Packages: SEO Audit & Action Plan (KShs 10,000 once), Local SEO Improvement (KShs 10,000–20,000/month, 3–4 pages/month over an initial 3-month plan), and SEO Growth (KShs 25,000–35,000/month, 6–8 pages/month over a 6-month roadmap).",
   },
 
   "brand-identity-content-creation": {
