@@ -33,7 +33,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const pageUrl = `${baseUrl}/services/${service.slug}`;
 
   return {
-    title: service.metaTitle ? { absolute: `${service.metaTitle} | Goldfish Marketing` } : `${service.title} | Kenya Digital Systems`,
+    title: service.metaTitle
+      ? {
+          absolute: service.metaTitle.includes('Goldfish Marketing')
+            ? service.metaTitle
+            : `${service.metaTitle} | Goldfish Marketing`,
+        }
+      : `${service.title} | Kenya Digital Systems`,
     description: service.metaDescription,
     alternates: {
       canonical: pageUrl,

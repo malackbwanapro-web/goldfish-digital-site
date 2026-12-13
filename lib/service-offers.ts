@@ -2,10 +2,10 @@
 export const SERVICE_OFFERS = [
   {
     id: 'website', title: 'Websites for growing businesses',
-    price: 'KShs 50,000–80,000', period: 'Typical business website project',
-    description: 'For accommodation groups, tour operators, restaurants and service businesses that need a clearer path from visitor to enquiry.',
-    scope: 'We agree the pages, content, enquiry journey and technical requirements before quoting.',
-    exclusions: 'Custom applications, booking or payment integrations, photography, hosting and ongoing support are scoped separately.',
+    price: 'KShs 50,000–100,000', period: 'Typical business website project',
+    description: 'A business website planned around your customers, built for clear enquiries, and launched with the search, measurement and handover foundations agreed in your proposal.',
+    scope: 'Up to 20 agreed pages at the KShs 100,000 end (smaller scopes priced lower), 3 consolidated revision rounds, and 30 days of post-launch defect correction on the agreed work.',
+    exclusions: 'Custom applications, booking or payment integrations, photography, hosting/domains, ad spend and ongoing maintenance are scoped separately.',
     message: 'Hi Malack, I would like to discuss a business website. My main goal is to attract and qualify more enquiries. Please help me define the scope and budget.',
   },
   {

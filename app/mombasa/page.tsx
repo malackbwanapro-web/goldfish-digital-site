@@ -34,7 +34,7 @@ const mombasaFaqs = [
   },
   {
     q: 'How much does professional web design cost in Mombasa?',
-    a: 'Typical business websites range from KShs 50,000 to 80,000 depending on page count and scope. Custom booking engines, M-Pesa/Pesapal integrations, and AI automation workflows are scoped transparently before work begins.',
+    a: 'Typical business websites range from KShs 50,000 to 100,000 depending on page count and scope. Custom booking engines, M-Pesa/Pesapal integrations, and AI automation workflows are scoped transparently before work begins.',
   },
   {
     q: 'Can you meet in person in Mombasa, Nyali, or Bamburi?',
@@ -193,7 +193,7 @@ export default function MombasaPage() {
                   Website Design &amp; Development
                 </h3>
                 <p className="text-xs font-bold text-emerald-500 mb-4">
-                  Typically KShs 50,000 to 80,000
+                  Typically KShs 50,000 to 100,000
                 </p>
                 <p className="text-caption text-[var(--text-muted)] leading-relaxed mb-6">
                   Custom Next.js websites built for fast mobile loading across Mombasa and the Coast—no bloated WordPress templates. Clear service positioning, WhatsApp intake, and conversion-focused architecture.
@@ -328,7 +328,7 @@ export default function MombasaPage() {
               <div>
                 <span className="text-xs font-semibold text-[var(--accent-gold-ink)] block mb-1">Luxury Villas</span>
                 <h3 className="text-lg font-bold text-[var(--text-core)] mb-2">Diani Ocean View Residences</h3>
-                <p className="text-caption text-[var(--text-muted)]">15%–20% net margin reclaimed from OTAs via PesaPal v3 direct booking &amp; Beds24 2-way sync.</p>
+                <p className="text-caption text-[var(--text-muted)]">15%–20% OTA booking commission avoided from OTAs via PesaPal v3 direct booking &amp; Beds24 2-way sync.</p>
               </div>
               <span className="text-xs font-bold text-[var(--accent-gold-ink)]">Explore case study →</span>
             </Link>

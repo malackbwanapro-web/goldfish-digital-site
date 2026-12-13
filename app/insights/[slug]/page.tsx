@@ -68,7 +68,11 @@ export function generateMetadata({ params }: PageProps): Metadata {
       robots: { index: false, follow: false },
     };
   }
-  const metaTitle = article.seoTitle ?? `${article.title} | Goldfish Marketing`;
+  const metaTitle =
+    article.seoTitle ??
+    (article.title.includes('Goldfish Marketing')
+      ? article.title
+      : `${article.title} | Goldfish Marketing`);
   const metaDescription = article.seoDescription ?? article.excerpt;
   return {
     title: {

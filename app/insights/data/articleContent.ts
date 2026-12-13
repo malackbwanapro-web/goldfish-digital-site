@@ -1518,7 +1518,7 @@ ARTICLE_CONTENT['website-design-cost-kenya-pricing-guide'] = `
 <p>Your quote depends on scope. A simple online presence, a business website and a custom application need different amounts of design, content and development work.</p>
 <table><thead><tr><th>Project</th><th>Planning range</th><th>Scope</th></tr></thead><tbody>
 <tr><td>Limited-scope website</td><td>KShs 15,000–20,000</td><td>A smaller starting point; confirm pages and requirements before quoting.</td></tr>
-<tr><td>Business website</td><td>KShs 50,000–80,000</td><td>A typical website project for an established business, based on agreed requirements.</td></tr>
+<tr><td>Business website</td><td>KShs 50,000–100,000</td><td>A typical website project for an established business, based on agreed requirements.</td></tr>
 <tr><td>Custom application or integrations</td><td>Quoted after discovery</td><td>Booking, payments and bespoke workflows need a specific technical scope.</td></tr>
 </tbody></table>
 <h2>What to clarify before approving a proposal</h2><ul>

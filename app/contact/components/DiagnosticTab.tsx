@@ -17,8 +17,7 @@ export const HURDLE_OPTIONS = [
 
 const BUDGET_TIERS_KES = [
   'KShs 15,000 to 25,000',
-  'KShs 50,000 to 80,000',
-  'KShs 80,000 to 100,000',
+  'KShs 50,000 to 100,000',
   'KShs 100,000+',
   'I need guidance',
 ];

@@ -94,7 +94,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     category: 'Smart Web & App Ecosystems',
     categorySlug: 'smart-web-app-ecosystems',
     title: 'Website Design Prices at Goldfish Marketing: Scope and Costs in Kenya',
-    excerpt: 'Plan a website with Goldfish Marketing: KShs 50,000–80,000 for typical business projects, smaller scopes and custom applications quoted to fit.',
+    excerpt: 'Plan a website with Goldfish Marketing: KShs 50,000–100,000 for typical business projects, smaller scopes and custom applications quoted to fit.',
     readTime: '11 Min Read',
     isFeatured: false,
     tags: ['Kenya Web Pricing', 'SME Budgets', 'M-Pesa Daraja', 'ROI'],

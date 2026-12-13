@@ -138,7 +138,7 @@ export default function DianiPage() {
                   Website design and development
                 </h3>
                 <p className="text-xs font-bold text-emerald-500 mb-4">
-                  Typically KShs 50,000 to 80,000 per business website
+                  Typically KShs 50,000 to 100,000 per business website
                 </p>
                 <p className="text-caption text-[var(--text-muted)] leading-relaxed mb-6">
                   Present your business clearly on mobile and desktop, explain your services and help visitors contact you. Pages, content and technical requirements are agreed before quoting. Custom apps, booking/payment integrations, photography, hosting and ongoing support are scoped separately.

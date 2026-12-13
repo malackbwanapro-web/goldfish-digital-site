@@ -88,7 +88,7 @@ export default function Home() {
               Website development, AI systems and automation, branding, content creation, and SEO for accommodation groups, tour operators, and growing SMEs across Kenya.
             </p>
             <p className="text-body text-[var(--text-muted)] mb-6 leading-relaxed max-w-2xl">
-              Typical business website projects: <strong>KShs 50,000 to 80,000</strong>, depending on scope. Content, social management and ads are available separately.
+              Typical business website projects: <strong>KShs 50,000 to 100,000</strong>, depending on scope. Content, social management and ads are available separately.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-3">

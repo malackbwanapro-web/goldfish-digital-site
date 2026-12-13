@@ -57,8 +57,8 @@ export const servicesData: Record<string, ServiceDetail> = {
     title: "Website Design & Development",
     titleH1: "Website design and development for businesses across Kenya",
     metaTitle: "Website Development & Design in Kenya | Goldfish Marketing",
-    metaDescription: "Website design for businesses across Kenya. Based in Diani, Goldfish works directly with you on scope, content and enquiries. Typical projects KShs 50,000–80,000.",
-    hookLine: "Typical business website projects: KShs 50,000–80,000, depending on scope.",
+    metaDescription: "Website design for businesses across Kenya. Based in Diani, Goldfish works directly with you on scope, content and enquiries. Typical projects KShs 50,000–100,000.",
+    hookLine: "Typical business website projects: KShs 50,000–100,000, depending on scope.",
     description: "Help customers understand your business and take the next step. Goldfish Marketing builds websites for accommodation groups, tour operators, restaurants and service businesses, with clear information and straightforward enquiry journeys.\n\nBased in Diani, we work with clients across Kenya through remote collaboration and agreed on-site arrangements.\n\nWork directly with Malack to agree what your website needs to do, what is included and how delivery will work.",
     hookTitle: "A website built around your customers",
     hookText: "For accommodation businesses, guests need to understand your properties and how to enquire. For tour operators, visitors need clear information about your experiences. For restaurants and service businesses, people need to see what you offer and how to get in touch. We start with those needs, then agree the pages, content and features that support them.",
@@ -76,7 +76,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         description: "Customers need to quickly see menus, opening hours, location and direct contact routes on both mobile and desktop."
       }
     ],
-    technicalSuperiority: "Most of our larger business website projects fall within KShs 50,000–80,000. Limited-scope projects may fall within KShs 15,000–20,000; we will explain whether that scope fits your needs. Custom applications, booking systems, payment integrations, photography/video, hosting and ongoing support are scoped separately. The proposal confirms fees, applicable taxes and ongoing costs before you commit.",
+    technicalSuperiority: "Typical business website projects fall within KShs 50,000–100,000 (up to 20 agreed pages at the KShs 100,000 end, with smaller scopes priced lower). Projects include 3 consolidated revision rounds and 30 days of post-launch defect correction on the agreed work. Limited-scope projects may fall within KShs 15,000–20,000. Custom deliverables transfer to you upon full payment while domains and platform accounts remain under your control (third-party licences remain subject to vendor terms). Custom applications, booking systems, payment integrations, photography/video, hosting and ongoing maintenance are scoped separately.",
     proofSection: {
       title: "What we scope together",
       subheading: "These are planning areas, not an unlimited package. Your proposal lists the exact deliverables and responsibilities.",
@@ -294,7 +294,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       "Stop playing by the rules of 2015. It’s time to engineer your brand for the reality of today’s AI-first search landscape.",
     footerCtaButton: "Book Your Free Strategy Consultation",
     heroAuditCta: "Request a Free Visibility Audit",
-    geoSummary: "Advanced Visibility Engineering by Goldfish Marketing is a specialized Technical SEO and Generative Engine Optimization (GEO) service. It constructs structured entity knowledge graphs, schema markup, and topical maps to dominate Google organic search rankings and secure primary citations across AI search engines including ChatGPT Search, Perplexity, Gemini, and Claude.",
+      geoSummary: "Advanced Visibility Engineering by Goldfish Marketing: we work to improve your visibility for searches that matter to your business, with the aim of earning first-page positions on relevant target searches. Our work combines research, website improvements and useful content, with progress measured through search visibility and qualified enquiries. Results depend on competition, your starting position and search-engine decisions, so specific rankings and timelines cannot be guaranteed. Packages: SEO Audit & Action Plan (KShs 10,000 once), Local SEO Improvement (KShs 10,000–20,000/month), and SEO Growth (KShs 25,000–35,000/month).",
   },
 
   "brand-identity-content-creation": {
@@ -410,7 +410,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       {
         question: "Do we own the raw footage, or will you hold source files hostage? Will this look dated in 18 months?",
         answer:
-          "You own 100% of your digital property unconditionally. Upon project settlement, we hand over the Master Asset Vault: editable Figma/Illustrator vectors, commercial font licenses, and uncompressed 4K raw B-roll footage. No watermarks or licensing tolls. Furthermore, we reject TikTok fads; our visual systems use disciplined Swiss typography and natural architectural palettes engineered to compound brand equity over 5 to 7 years.",
+          "Clients receive ownership of agreed custom deliverables upon full payment, while domains and platform accounts remain under client control. Third-party fonts, stock assets, software and services retain their applicable vendor licence terms. Your written agreement specifies the exact deliverables, source files and any reusable components.",
       },
     ],
     footerCtaHeadline: "Build Your Legacy",
@@ -512,9 +512,9 @@ export const servicesData: Record<string, ServiceDetail> = {
     },
     faqs: [
       {
-        question: "Why insist on a minimum ad budget of KShs 150k–350k ($1.2k–$2.8k)? Can't we test with KShs 25,000?",
+        question: "How much do we need to budget for Google or Meta Ads?",
         answer:
-          "Meta and Google bidding models are machine-learning algorithms that require a mathematical minimum of 50 conversion events within a 7-day rolling window to exit the volatile 'Learning Phase'. If your cost per conversion is KShs 1,500, reaching 50 events requires ~KShs 75,000 weekly (KShs 300,000/month). Spending only KShs 25,000/month traps campaigns in 'Learning Limited', causing the algorithm to bid blindly and inflating CPMs by 30%–50%. Testing with KShs 25,000 is like trying to boil a 10-liter pot of water with a single matchstick—it guarantees capital burn.",
+          "You control your advertising budget. Your media spend is paid directly to Google or Meta through your own advertising account. Goldfish's fees cover the setup, creative and campaign management agreed in your proposal. Your budget affects how much we can test and scale. When relevant demand is available, a larger budget can give us more opportunities to reach suitable customers and learn which messages produce enquiries. A small budget usually requires a narrower focus and may take longer to produce useful evidence. We recommend increasing spend when performance supports it. We measure enquiry quality and acquisition costs, improve the campaign and landing page, and recommend scaling where the economics make sense. Spending more does not guarantee more sales or a better return.",
       },
       {
         question: "Our last agency showed us 50,000 video views, but our phone never rang; how is Goldfish different?",
@@ -627,7 +627,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     caseStudy: {
       eyebrow: "Client Highlight: The 24/7 Sales Engine",
       text: "The Challenge: A professional service firm was losing 60% of their inquiries because they couldn't respond to leads outside of business hours. Their manual follow-up process was inconsistent, and their sales team was overwhelmed by administrative data entry.\n\nThe Solution: We deployed a custom AI WhatsApp assistant to handle 24/7 intake and built a backend automation layer that automatically qualified leads and pushed them directly into the CRM with a pre-set follow-up sequence.",
-      resultText: "The Result: Within 45 days, the firm achieved zero missed inquiries, reduced their lead response time to under 60 seconds, and saw a 25% increase in booked appointments without adding headcount.",
+      resultText: "During a 45-day monitoring period, no lost enquiries were identified. The system includes a fallback that sends enquiry details to email for capture in the CRM when the primary path is unavailable.",
       metrics: [
         "0 Missed Inquiries",
         "60s Lead Response Time",
@@ -638,7 +638,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       {
         question: "What if the AI hallucinates, quotes incorrect prices, or argues with a VIP client on WhatsApp?",
         answer:
-          "We do not deploy open-ended creative chatbots. Our assistants use deterministic RAG (Retrieval-Augmented Generation) constrained strictly to your verified knowledge base and live CRM data. If a specific rate or custom policy does not exist verbatim in the system, the AI is physically restricted from guessing—it responds that management has been notified. Furthermore, sentiment circuit-breakers instantly escalate frustrated inquiries to your human staff via WhatsApp/Slack, backed by 100+ pre-launch adversarial stress tests.",
+          "Our delivery process combines senior developer review (led by our senior reviewer with 20 years of coding experience) with functional, edge-case and performance testing appropriate to the agreed scope. For AI features, we validate behaviour against agreed business information and test fallback and human-escalation paths where implemented. These safeguards help reduce errors and improve reliability; they do not make software or AI error-free.",
       },
       {
         question: "Our clients value personal relationships; won't an automated bot feel cheap and insulting?",
