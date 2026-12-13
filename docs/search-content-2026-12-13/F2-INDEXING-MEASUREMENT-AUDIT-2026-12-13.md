@@ -31,3 +31,13 @@ Reference: `ANTIGRAVITY-SEARCH-CONTENT-HANDOVER-2026-12-13.md` (Ticket F2)
   8. `https://www.goldfishmarketing.co.ke/contact`
   9. `https://www.goldfishmarketing.co.ke/insights/website-design-cost-kenya-pricing-guide`
 - **Next Action:** Re-run `urlInspection.index.inspect` once `oauth2.googleapis.com` is reachable from the workstation.
+
+---
+
+## 3. Live `/contact` Browser Hydration & State Check (PASS — 13 December 2026)
+
+- **Desktop (1280×800):** HTTP 200, hydrated cleanly with zero console errors and zero failed network requests.
+- **All 3 Tabs:** WhatsApp Quick Chat, 15-Min Strategy Call, and Project Enquiry Diagnostic Form all switch and render cleanly.
+- **Query Prefill:** `?service=website` (`KShs 50,000–100,000`), `?service=social` (`KShs 15,000–25,000`), and `?service=content` (`KShs 50,000–100,000`) all display the updated pricing, exclusions, and prefilled WhatsApp messages.
+- **Mobile (390×844):** Zero horizontal overflow; tabs stack cleanly.
+- **Minor Polish Note:** In dark mode, the active `1-Tap WhatsApp` button uses `bg-emerald-700 text-[var(--text-inverse)]`, which renders dark text on dark green.

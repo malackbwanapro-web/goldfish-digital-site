@@ -710,6 +710,15 @@ export const ARTICLE_CONTENT: Record<string, string> = {
     </tbody>
   </table>
 
+  <h2>Goldfish Marketing SEO Packages &amp; Transparent Reporting</h2>
+  <p>We work to improve your visibility for searches that matter to your business, with the aim of earning first-page positions on relevant target searches. Our work combines research, website improvements and useful content, with progress measured through search visibility and qualified enquiries. Results depend on competition, your starting position and search-engine decisions, so specific rankings and timelines cannot be guaranteed.</p>
+  <ul>
+    <li><strong>SEO Audit &amp; Action Plan (KShs 10,000 once):</strong> Up to 5 priority pages, indexing/technical review, buyer-intent map, and a 30-minute walkthrough.</li>
+    <li><strong>Local SEO Improvement (KShs 10,000–20,000/month):</strong> 3–4 pages/month over an initial 3-month plan, Business Profile accuracy, and indexing/tracking checks.</li>
+    <li><strong>SEO Growth (KShs 25,000–35,000/month):</strong> 6–8 pages/month over a 6-month roadmap, researched articles/refreshes, internal linking, and monthly review.</li>
+  </ul>
+  <p>Every monthly report shows what changed (with links), why it was prioritised, what search and enquiry data shows, and the next actions.</p>
+
   <div class="article-cta">
     <p>Ready to rank for the coastal Kenya searches your ideal customers are making right now? <a href="/contact">Book a free SEO audit with Goldfish Digital</a> — we will show you your current rankings, your keyword gaps, and the exact roadmap to first-page visibility.</p>
   </div>
@@ -786,6 +795,9 @@ export const ARTICLE_CONTENT: Record<string, string> = {
     <li>Food photography → 8–12 individual Instagram posts</li>
   </ol>
   <p>From one production day, you have 4–6 weeks of multi-platform social content. The economics: KES 40,000 production day → KES 667/piece of content across 60 pieces. This is the repurposing model that makes consistent content affordable for coastal Kenya SMEs.</p>
+
+  <h2>Planning a Commercial Shoot with Goldfish Marketing</h2>
+  <p>Our commercial photography and video packages (<strong>KShs 50,000–100,000</strong>) are planned to support approximately <strong>8–12 weeks of publishing</strong> depending on your schedule. Before production, we agree the shot list, location access, guest/staff consent requirements, and final formats—keeping commercial hospitality/SME production distinct from personal or wedding shoots, and separate from ongoing monthly social media management.</p>
 
   <div class="article-cta">
     <p>Ready to build a content engine that attracts both international tourists and Nairobi weekenders to your coastal Kenya business? <a href="/contact">Book a free content strategy session with Goldfish Digital</a> — we will build your two-engine content plan and production calendar.</p>
@@ -1295,6 +1307,9 @@ export const ARTICLE_CONTENT: Record<string, string> = {
   <h3>Kenyan Market Understanding</h3>
   <p>For a Kenyan business, your branding partner should understand local colour psychology, cultural associations, the Swahili aesthetic tradition (if relevant), and how your brand will perform across digital platforms most used in Kenya. A Nairobi agency will almost always outperform an international agency on this dimension.</p>
 
+  <h2>Source Files, Ownership &amp; Handover Checklist</h2>
+  <p>Before signing with any branding agency, confirm in writing that agreed custom deliverables (logo vectors, brand guidelines, and custom assets) transfer to you upon full payment, and that your domains and platform accounts remain under your own control. Third-party fonts, stock assets, and software retain their applicable vendor licence terms.</p>
+
   <div class="article-cta">
     <p>Ready to invest in a brand identity that commands premium pricing and wins clients on sight? <a href="/contact">Book a free brand strategy consultation with Goldfish Digital</a> and we will assess your current visual identity, your competitors' positioning, and what a brand system built for your specific Kenyan market would look like.</p>
   </div>
@@ -1469,6 +1484,9 @@ export const ARTICLE_CONTENT: Record<string, string> = {
   <p><strong>Do I need a developer to build a WhatsApp AI chatbot?</strong><br/>Not necessarily. Modern no-code platforms (Make.com, ManyChat) allow the chatbot logic to be built without traditional programming. However, Safaricom Daraja API integration for M-Pesa STK Push does require developer knowledge of webhook configuration and API authentication. Most businesses hire a specialist for this component.</p>
   <p><strong>What is the difference between WhatsApp Business App and WhatsApp Business Platform (API)?</strong><br/>The free WhatsApp Business App supports one user on one phone, with manual chat handling and limited automation. The WhatsApp Business Platform (API) supports multi-agent access, AI automation, bulk broadcasting to thousands of contacts, and system integrations (M-Pesa, CRM, calendars). The API is required for any meaningful automation.</p>
   <p><strong>Is my data protected under Kenyan law?</strong><br/>Yes — any business collecting customer data through WhatsApp automation must comply with the Kenya Data Protection Act 2019 (DPA). This requires informing customers their data is being collected, stating the purpose, and maintaining data security. A brief disclosure at the start of the automation flow handles this compliance requirement.</p>
+
+  <h2>Reliability, Fallback &amp; Human-Handoff Safeguards</h2>
+  <p>Our delivery process combines senior developer review (led by our senior reviewer with 20 years of coding experience) with functional, edge-case, and performance testing appropriate to the agreed scope. During a 45-day monitoring period, no lost enquiries were identified, and the system includes a fallback that sends enquiry details to email for capture in the CRM when the primary path is unavailable. These safeguards help reduce errors and improve reliability; they do not make software or AI error-free.</p>
 
   <div class="article-cta">
     <p>Ready to automate your Kenyan business WhatsApp and never miss an enquiry again? <a href="/contact">Book a free WhatsApp automation consultation with Goldfish Digital</a> — we will design the exact stack for your business, give you a transparent KES quote, and show you the projected ROI calculation.</p>
@@ -1695,6 +1713,9 @@ ARTICLE_CONTENT['direct-bookings-vs-otas-kenya-hospitality-guide'] = `
     <li><strong>M-Pesa STK Push &amp; Global Card Gateways:</strong> Native Kenyan mobile payment flows paired with international multi-currency processing.</li>
     <li><strong>Hospitality SEO &amp; Google Maps Optimization:</strong> Ranking your property for high-intent search terms like <em>"luxury beachfront villa Diani"</em> or <em>"best boutique hotel Kenyan coast"</em>.</li>
   </ul>
+
+  <h2>Real Coastal Execution &amp; Balanced Commission Math</h2>
+  <p>In practice, we help properties pair OTA discovery with direct-booking infrastructure—as deployed for <a href="/portfolio/diani-ocean-view-residences">Diani Ocean View Residences</a> (helping avoid 15%–20% OTA booking commissions on direct reservations, while accounting for payment, booking-system, and acquisition costs separately) and <a href="/portfolio/beakim-hospitality-group">Beakim Hospitality Group</a>.</p>
 
   <div class="article-cta my-8 p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--accent-gold)]/40 text-center">
     <h3 class="text-2xl font-bold text-[var(--text-core)] mb-3">Ready to Maximize Your Property’s Direct Revenue?</h3>
