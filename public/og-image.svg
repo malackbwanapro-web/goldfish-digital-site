@@ -1,13 +1,1 @@
-<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="630" fill="#111318"/>
-  <rect x="50" y="50" width="1100" height="530" rx="24" fill="#1B1E26" stroke="#F25C19" stroke-width="2" stroke-opacity="0.35"/>
-  <circle cx="950" cy="150" r="250" fill="#F25C19" fill-opacity="0.12" filter="blur(80px)"/>
-  <circle cx="250" cy="450" r="200" fill="#F9A825" fill-opacity="0.10" filter="blur(80px)"/>
-  <rect x="100" y="120" width="220" height="36" rx="18" fill="#F25C19" fill-opacity="0.16" stroke="#F25C19" stroke-opacity="0.45"/>
-  <text x="120" y="143" font-family="sans-serif" font-size="12" font-weight="700" fill="#F9A825" letter-spacing="2">GOLDFISH MARKETING</text>
-  <text x="100" y="240" font-family="sans-serif" font-size="48" font-weight="900" fill="#FFFFFF" letter-spacing="-1">Enterprise AI Systems &amp;</text>
-  <text x="100" y="300" font-family="sans-serif" font-size="48" font-weight="900" fill="#F25C19" letter-spacing="-1">Automation Infrastructure</text>
-  <text x="100" y="370" font-family="sans-serif" font-size="20" font-weight="400" fill="#F4EAD9">Local Experts in Diani, Kenya. Global Technical Standards.</text>
-  <text x="100" y="490" font-family="sans-serif" font-size="16" font-weight="600" fill="#F4EAD9">Web Ecosystems • SEO/GEO Engineering • AI Workflows</text>
-  <text x="920" y="490" font-family="sans-serif" font-size="16" font-weight="700" fill="#F9A825">goldfishmarketing.co.ke</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" fill="none" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#111318"/><rect width="1100" height="530" x="50" y="50" fill="#1B1E26" stroke="#F25C19" stroke-opacity=".35" stroke-width="2" rx="24"/><circle cx="950" cy="150" r="250" fill="#F25C19" fill-opacity=".12" filter="blur(80px)"/><circle cx="250" cy="450" r="200" fill="#F9A825" fill-opacity=".1" filter="blur(80px)"/><rect width="220" height="36" x="100" y="120" fill="#F25C19" fill-opacity=".16" stroke="#F25C19" stroke-opacity=".45" rx="18"/><text x="120" y="143" fill="#F9A825" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="2">GOLDFISH MARKETING</text><text x="100" y="240" fill="#FFF" font-family="sans-serif" font-size="48" font-weight="900" letter-spacing="-1">Enterprise AI Systems &amp;</text><text x="100" y="300" fill="#F25C19" font-family="sans-serif" font-size="48" font-weight="900" letter-spacing="-1">Automation Infrastructure</text><text x="100" y="370" fill="#F4EAD9" font-family="sans-serif" font-size="20" font-weight="400">Local Experts in Diani, Kenya. Global Technical Standards.</text><text x="100" y="490" fill="#F4EAD9" font-family="sans-serif" font-size="16" font-weight="600">Web Ecosystems • SEO/GEO Engineering • AI Workflows</text><text x="920" y="490" fill="#F9A825" font-family="sans-serif" font-size="16" font-weight="700">goldfishmarketing.co.ke</text></svg>
