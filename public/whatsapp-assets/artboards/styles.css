@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Outfit:wght@700;800;900&display=swap');
+
+:root {
+  --bg-canvas: #111318;
+  --bg-surface: #1B1E26;
+  --bg-elevated: #232733;
+  --text-ivory: #F4EAD9;
+  --text-stone: #B8B3AA;
+  --accent-gold: #F25C19;
+  --accent-gold-bright: #F9A825;
+  --accent-gold-dark: #D94D10;
+  --border-subtle: rgba(224, 215, 208, 0.11);
+  --border-gold: rgba(242, 92, 25, 0.34);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-canvas);
+  color: var(--text-ivory);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Shared Architectural Canvas Layers */
+.artboard {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-canvas);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.swiss-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(224, 215, 208, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(224, 215, 208, 0.035) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: radial-gradient(ellipse 85% 80% at 50% 42%, #000 45%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 42%, #000 45%, transparent 100%);
+  pointer-events: none;
+}
+
+.ambient-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle 540px at 82% 18%, rgba(242, 92, 25, 0.14), transparent 70%),
+    radial-gradient(circle 420px at 14% 85%, rgba(242, 92, 25, 0.05), transparent 72%);
+  pointer-events: none;
+}
+
+/* Precision Architectural Outer Frame */
+.frame-border {
+  position: absolute;
+  inset: 38px;
+  border: 1px solid var(--border-subtle);
+  pointer-events: none;
+}
+
+.corner-tick {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: var(--accent-gold);
+  border-style: solid;
+  pointer-events: none;
+}
+.corner-tick.tl { top: 37px; left: 37px; border-width: 2px 0 0 2px; }
+.corner-tick.tr { top: 37px; right: 37px; border-width: 2px 2px 0 0; }
+.corner-tick.bl { bottom: 37px; left: 37px; border-width: 0 0 2px 2px; }
+.corner-tick.br { bottom: 37px; right: 37px; border-width: 0 2px 2px 0; }
+
+/* ──────────────────────────────────────────────────────────
+   COVER ARTBOARD (1211 x 681)
+   Bottom 28% (y > 490px) kept strictly dark/uncluttered for
+   WhatsApp's circular profile photo overlay.
+   ────────────────────────────────────────────────────────── */
+.cover-artboard {
+  width: 1211px;
+  height: 681px;
+}
+
+.cover-artboard .frame-border {
+  inset: 28px;
+  border-color: rgba(242, 92, 25, 0.14);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 66%, transparent 94%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 66%, transparent 94%);
+}
+
+.cover-artboard .corner-tick.tl { top: 27px; left: 27px; }
+.cover-artboard .corner-tick.tr { top: 27px; right: 27px; }
+.cover-artboard .corner-tick.bl,
+.cover-artboard .corner-tick.br { display: none; }
+
+.cover-safe-band {
+  position: relative;
+  z-index: 2;
+  padding: 54px 76px 0 76px;
+  height: 462px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cover-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.location-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+}
+
+.location-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  box-shadow: 0 0 12px rgba(242, 92, 25, 0.8);
+}
+
+.site-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--text-ivory);
+  background: rgba(30, 30, 30, 0.9);
+  border: 1px solid var(--border-gold);
+  padding: 8px 18px;
+  border-radius: 999px;
+}
+
+.cover-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 245px;
+  align-items: center;
+  gap: 32px;
+}
+
+.cover-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--text-stone);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.cover-eyebrow::before {
+  content: '';
+  display: block;
+  width: 44px;
+  height: 2px;
+  background: var(--accent-gold);
+}
+
+.cover-headline {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: 74px;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: var(--text-ivory);
+}
+
+.cover-headline .gold-line {
+  display: block;
+  margin-top: 6px;
+  background: linear-gradient(105deg, #F6E299 0%, #F25C19 52%, #B28D23 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cover-emblem-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 245px;
+  height: 245px;
+}
+
+.cover-pillars-bar {
+  padding-top: 18px;
+  border-top: 1px solid rgba(224, 215, 208, 0.12);
+  font-family: 'Inter', sans-serif;
+  font-size: 16.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--text-stone);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+}
+
+.cover-pillars-bar span.sep {
+  color: var(--accent-gold);
+  opacity: 0.8;
+}
+
+.cover-bottom-vignette {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 215px;
+  background: linear-gradient(to bottom, transparent 0%, rgba(18, 18, 18, 0.88) 45%, #111318 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ──────────────────────────────────────────────────────────
+   CATALOG PILLAR CARDS (1080 x 1080)
+   High-contrast Swiss Editorial for mobile thumbnail & zoom
+   ────────────────────────────────────────────────────────── */
+.card-artboard {
+  width: 1080px;
+  height: 1080px;
+  padding: 74px 78px 76px 78px;
+}
+
+.card-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pillar-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  background: rgba(30, 30, 30, 0.92);
+  border: 1px solid var(--border-gold);
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-crest {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid var(--accent-gold);
+  background: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: 17px;
+  color: var(--accent-gold);
+}
+
+.brand-name {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--text-stone);
+  text-transform: uppercase;
+}
+
+.visual-stage {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.visual-stage svg {
+  width: 560px;
+  height: 468px;
+  overflow: visible;
+  filter: drop-shadow(0 20px 44px rgba(0, 0, 0, 0.58));
+}
+
+.card-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.gold-rule {
+  width: 76px;
+  height: 5px;
+  background: linear-gradient(90deg, var(--accent-gold-bright), var(--accent-gold));
+  border-radius: 3px;
+  margin-bottom: 26px;
+}
+
+.card-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 70px;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--text-ivory);
+}
+
+.card-subtitle {
+  margin-top: 20px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 27px;
+  line-height: 1.35;
+  letter-spacing: 0.005em;
+  color: var(--text-stone);
+}

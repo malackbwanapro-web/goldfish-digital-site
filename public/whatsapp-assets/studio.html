@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goldfish Marketing — WhatsApp Business Asset Studio</title>
+  <link rel="stylesheet" href="./artboards/styles.css" />
+  <style>
+    html, body {
+      height: auto;
+      overflow: auto;
+      background: #0D0D0F;
+      padding: 48px 32px 80px;
+    }
+    .studio-shell {
+      max-width: 1260px;
+      margin: 0 auto;
+    }
+    .studio-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 28px;
+      margin-bottom: 40px;
+      border-bottom: 1px solid rgba(224, 215, 208, 0.12);
+    }
+    .studio-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      color: #F25C19;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .studio-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      color: #F4EAD9;
+      letter-spacing: -0.02em;
+    }
+    .studio-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: #F4EAD9;
+      background: #1B1E26;
+      border: 1px solid rgba(242, 92, 25, 0.35);
+      padding: 10px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .section-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      color: #B8B3AA;
+      text-transform: uppercase;
+      margin: 0 0 18px;
+    }
+    .cover-preview-card {
+      position: relative;
+      max-width: 960px;
+      margin-bottom: 56px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(224, 215, 208, 0.14);
+      background: #111318;
+    }
+    .cover-preview-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .avatar-overlay-mock {
+      display: none;
+      position: absolute;
+      left: 50%;
+      bottom: -8%;
+      transform: translateX(-50%);
+      width: 18%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #0D0D0D;
+      border: 3px solid #F25C19;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #F25C19;
+      text-align: center;
+    }
+    .show-safezone .avatar-overlay-mock {
+      display: flex;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 28px;
+    }
+    .card-item {
+      background: #17171A;
+      border: 1px solid rgba(224, 215, 208, 0.12);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card-item img {
+      width: 100%;
+      aspect-ratio: 1;
+      border-radius: 10px;
+      display: block;
+    }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card-meta strong {
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      color: #F4EAD9;
+    }
+    .card-meta a {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #F25C19;
+      text-decoration: none;
+      border: 1px solid rgba(242, 92, 25, 0.35);
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="studio-shell">
+    <header class="studio-header">
+      <div>
+        <div class="studio-kicker">Goldfish Marketing · Obsidian Dark Suite</div>
+        <h1 class="studio-title">WhatsApp Business Visual Assets</h1>
+      </div>
+      <button class="studio-toggle" type="button" onclick="document.body.classList.toggle('show-safezone')">
+        Toggle Avatar Safe-Zone Preview
+      </button>
+    </header>
+
+    <h2 class="section-label">00 · Business Profile Cover Image (1211 × 681 px)</h2>
+    <div class="cover-preview-card">
+      <img src="./00-whatsapp-cover-1211x681.png" alt="Goldfish Marketing WhatsApp Business Cover" />
+      <div class="avatar-overlay-mock">LOGO<br />SAFE ZONE</div>
+    </div>
+
+    <h2 class="section-label">01–06 · Six Service Pillars Catalog Cards (1080 × 1080 px)</h2>
+    <div class="cards-grid">
+      <article class="card-item">
+        <img src="./01-website-design-development.png" alt="Website Design &amp; Development" />
+        <div class="card-meta">
+          <strong>01 · Website Design &amp; Development</strong>
+          <a href="./01-website-design-development.png" download>Download PNG</a>
+        </div>
+      </article>
+      <article class="card-item">
+        <img src="./02-seo-ai-search-visibility.png" alt="SEO &amp; AI Search Visibility" />
+        <div class="card-meta">
+          <strong>02 · SEO &amp; AI Search Visibility</strong>
+          <a href="./02-seo-ai-search-visibility.png" download>Download PNG</a>
+        </div>
+      </article>
+      <article class="card-item">
+        <img src="./03-brand-identity-content.png" alt="Brand Identity &amp; Content" />
+        <div class="card-meta">
+          <strong>03 · Brand Identity &amp; Content</strong>
+          <a href="./03-brand-identity-content.png" download>Download PNG</a>
+        </div>
+      </article>
+      <article class="card-item">
+        <img src="./04-social-media-paid-ads.png" alt="Social Media &amp; Paid Ads" />
+        <div class="card-meta">
+          <strong>04 · Social Media &amp; Paid Ads</strong>
+          <a href="./04-social-media-paid-ads.png" download>Download PNG</a>
+        </div>
+      </article>
+      <article class="card-item">
+        <img src="./05-whatsapp-ai-sme-automation.png" alt="WhatsApp AI &amp; SME Automation" />
+        <div class="card-meta">
+          <strong>05 · WhatsApp AI &amp; SME Automation</strong>
+          <a href="./05-whatsapp-ai-sme-automation.png" download>Download PNG</a>
+        </div>
+      </article>
+      <article class="card-item">
+        <img src="./06-analytics-growth-audits.png" alt="Analytics &amp; Growth Audits" />
+        <div class="card-meta">
+          <strong>06 · Analytics &amp; Growth Audits</strong>
+          <a href="./06-analytics-growth-audits.png" download>Download PNG</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>

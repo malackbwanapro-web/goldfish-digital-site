@@ -245,7 +245,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {servicesList.map((service, idx) => (
               <ScrollReveal key={idx} delay={idx * 0.05} className="flex">
-                <div className="group relative rounded-2xl p-8 bg-[var(--bg-primary)]/40 border border-[var(--border-subtle)] hover:border-[var(--accent-gold)]/60 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 flex flex-col justify-between w-full">
+                <div className="group relative rounded-2xl p-8 bg-[var(--bg-primary)] border border-[var(--border-subtle)] shadow-sm hover:shadow-md hover:border-[var(--accent-gold)]/60 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 flex flex-col justify-between w-full">
                   {/* Top accent glow line */}
                   <div className="absolute top-0 left-8 right-8 h-0.5 bg-[var(--accent-gold)] opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" aria-hidden="true" />
 
@@ -270,7 +270,7 @@ export default function Home() {
                   <div className="mt-8 pt-4 border-t border-[var(--border-subtle)]/50">
                     <Link
                       href={`/services/${service.slug}`}
-                      className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent-gold-ink)] group-hover:translate-x-1 transition-transform duration-200 whitespace-nowrap"
+                      className="btn-primary text-xs py-2.5 px-5 w-fit"
                     >
                       <span>Explore Capability</span>
                       <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -314,7 +314,7 @@ export default function Home() {
               { tag: 'Content and tourism', title: 'Content Creation for Kenya Coast Tourism Businesses', excerpt: 'Plan photography, video and useful content around the questions your guests ask.', slug: 'content-creation-tourism-businesses-kenya-coast' },
             ].map((insight, idx) => (
               <ScrollReveal key={idx} delay={idx * 0.05} className="flex">
-                <article className="flex flex-col justify-between p-8 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/20 hover:border-[var(--accent-gold)] transition-colors duration-300 w-full">
+                <article className="flex flex-col justify-between p-8 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] shadow-sm hover:shadow-md hover:border-[var(--accent-gold)] transition-[border-color,box-shadow] duration-300 w-full">
                   <div>
                     <p className="text-xs font-medium text-[var(--accent-gold-ink)] mb-4">
                       {insight.tag}

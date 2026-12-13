@@ -215,8 +215,8 @@ export default function StyleGuidePage() {
               </h3>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>
                 <Swatch
-                  hex="#F6E0CA"
-                  name="Warm Peach/Cream"
+                  hex="#F4EAD9"
+                  name="Cream Sand"
                   usage="Primary background canvas"
                   textDark
                 />
@@ -227,14 +227,19 @@ export default function StyleGuidePage() {
                   textDark
                 />
                 <Swatch
-                  hex="#3A2F26"
-                  name="Deep Charcoal Espresso"
+                  hex="#111318"
+                  name="Obsidian"
                   usage="Primary text & headings"
                 />
                 <Swatch
-                  hex="#D4AF37"
-                  name="Lustrous Gold"
-                  usage="CTAs, accents, highlights"
+                  hex="#F25C19"
+                  name="Tangerine"
+                  usage="Primary CTAs, accents, highlights"
+                />
+                <Swatch
+                  hex="#F9A825"
+                  name="Amber Gold"
+                  usage="Secondary accents & highlights"
                   textDark
                 />
               </div>
@@ -253,25 +258,30 @@ export default function StyleGuidePage() {
               </h3>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>
                 <Swatch
-                  hex="#121212"
-                  name="True Dark Slate"
+                  hex="#111318"
+                  name="Obsidian"
                   usage="Primary background canvas"
                 />
                 <Swatch
-                  hex="#1E1E1E"
-                  name="Elevated Charcoal"
+                  hex="#1B1E26"
+                  name="Elevated Obsidian"
                   usage="Cards, surfaces, nav containers"
                 />
                 <Swatch
-                  hex="#E0D7D0"
-                  name="Soft Cream White"
-                  usage="Body copy & headers"
+                  hex="#FFFFFF"
+                  name="Pure White"
+                  usage="Primary text & headers"
                   textDark
                 />
                 <Swatch
-                  hex="#D4AF37"
-                  name="Lustrous Gold"
-                  usage="CTAs, borders, premium accents"
+                  hex="#F25C19"
+                  name="Tangerine"
+                  usage="Primary CTAs & brand highlights"
+                />
+                <Swatch
+                  hex="#F9A825"
+                  name="Amber Gold"
+                  usage="Accessible accent text & borders"
                   textDark
                 />
               </div>
@@ -491,7 +501,7 @@ export default function StyleGuidePage() {
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
                     <span className="inline-block w-2.5 h-2.5 rounded-full bg-green-500 flex-shrink-0" />
                     <p className="text-body">
-                      <strong>Default:</strong> Gold fill, espresso text
+                      <strong>Default:</strong> Tangerine fill (#F25C19), Pure White text
                     </p>
                   </div>
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
@@ -506,7 +516,7 @@ export default function StyleGuidePage() {
                       }}
                     />
                     <p className="text-body">
-                      <strong>Hover:</strong> Darker gold (#B8962D), translateY(-2px), gold shadow glow
+                      <strong>Hover:</strong> Deeper Tangerine (#D94D10), translateY(-1px), sheen sweep
                     </p>
                   </div>
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
@@ -578,7 +588,7 @@ export default function StyleGuidePage() {
                   style={{ width: '140px', height: '140px', objectFit: 'contain', borderRadius: '50%' }}
                 />
                 <p className="text-caption" style={{ color: 'var(--text-core)', opacity: 0.6 }}>
-                  Warm Peach background variant
+                  Obsidian badge on Cream Sand
                 </p>
               </div>
 
@@ -609,7 +619,37 @@ export default function StyleGuidePage() {
                   style={{ width: '140px', height: '140px', objectFit: 'contain', borderRadius: '50%' }}
                 />
                 <p className="text-caption" style={{ color: 'var(--text-core)', opacity: 0.6 }}>
-                  Dark Slate background variant
+                  Cream Sand badge on Obsidian
+                </p>
+              </div>
+
+              {/* Transparent standalone mark */}
+              <div
+                className="card-brand"
+                style={{
+                  flex: '1 1 280px',
+                  padding: '48px',
+                  background: 'var(--bg-surface)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  gap: '20px',
+                }}
+              >
+                <p
+                  className="text-eyebrow"
+                  style={{ color: 'var(--text-core)', opacity: 0.6, alignSelf: 'flex-start' }}
+                >
+                  Transparent Mark
+                </p>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/logo-mark.png"
+                  alt="Goldfish Marketing standalone transparent mark"
+                  style={{ width: '140px', height: '140px', objectFit: 'contain' }}
+                />
+                <p className="text-caption" style={{ color: 'var(--text-core)', opacity: 0.6 }}>
+                  Favicons, app icons &amp; open placements
                 </p>
               </div>
             </div>

@@ -81,8 +81,9 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between relative z-50">
         {/* Brand Logo - Design Spell: Crest Gyroscopic Micro-Gleam */}
         <Link href="/" onClick={() => setIsOpen(false)} className="flex items-center gap-3 group text-decoration-none">
-          <div className="w-10 h-10 rounded-full border-2 border-[var(--accent-gold)] flex items-center justify-center bg-[var(--bg-surface)] overflow-hidden shadow-sm group-hover:scale-110 group-hover:rotate-6 group-hover:border-[var(--accent-gold)] transition-[transform,border-color] duration-300">
-            <span className="text-[var(--accent-gold-ink)] font-black text-lg tracking-tighter group-hover:scale-105 transition-transform duration-200">G</span>
+          <div className="w-11 h-11 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo-mark.png" alt="Goldfish Marketing logo" className="w-full h-full object-contain" />
           </div>
           <span className="font-extrabold text-lg text-[var(--text-core)] group-hover:text-[var(--accent-gold-ink)] transition-colors duration-200">
             Goldfish Marketing
@@ -259,7 +260,7 @@ export default function Header() {
       {/* Design Spell: The Horizon Glow reading progress bar */}
       <motion.div
         style={{ scaleX }}
-        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[var(--accent-gold)] via-[var(--accent-gold-light)] to-[var(--accent-gold)] origin-left z-50 pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[var(--brand-tangerine)] via-[var(--brand-amber)] to-[var(--brand-tangerine)] origin-left z-50 pointer-events-none"
       />
     </header>
   );

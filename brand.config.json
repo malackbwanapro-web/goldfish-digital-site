@@ -33,21 +33,24 @@
   "usp": "Local Experts. Global Standards. Combining deep cultural insight with high-level marketing strategy, advanced technical optimization (SEO, GEO, and CRO), and strict compliance (Kenyan Data Protection Act, GDPR, CCPA).",
   "colors": {
     "light": {
-      "background": "#F6E0CA",
+      "background": "#F4EAD9",
       "surface": "#FFFFFF",
-      "text": "#3A2F26",
-      "accent": "#D4AF37"
+      "text": "#111318",
+      "accent": "#F25C19",
+      "secondaryAccent": "#F9A825"
     },
     "dark": {
-      "background": "#121212",
-      "surface": "#1E1E1E",
-      "text": "#E0D7D0",
-      "accent": "#D4AF37"
+      "background": "#111318",
+      "surface": "#1B1E26",
+      "text": "#FFFFFF",
+      "accent": "#F25C19",
+      "secondaryAccent": "#F9A825"
     }
   },
   "logo": {
-    "lightPath": "/logo-light.svg",
-    "darkPath": "/logo-dark.svg",
+    "lightPath": "/logo-light.png",
+    "darkPath": "/logo-dark.png",
+    "markPath": "/logo-mark.png",
     "aspectRatio": "1:1"
   },
   "goals": {

@@ -6,7 +6,7 @@ export default function ServiceOffers() {
     <section
       id="investment"
       aria-labelledby="investment-heading"
-      className="section-padding px-6 lg:px-10 border-y border-[var(--border-subtle)] bg-[var(--bg-surface)]"
+      className="section-padding px-6 lg:px-10 border-y border-[var(--border-subtle)] bg-[var(--bg-primary)]"
     >
       <div className="max-w-7xl mx-auto">
         <h2 id="investment-heading" className="text-h2 mb-4">
@@ -17,7 +17,7 @@ export default function ServiceOffers() {
         </p>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {SERVICE_OFFERS.map((offer) => (
-            <article key={offer.id} className="card-brand p-6 flex flex-col min-w-0">
+            <article key={offer.id} className="card-brand bg-[var(--bg-surface)] p-6 flex flex-col min-w-0 shadow-sm">
               <h3 className="text-xl font-bold mb-3">{offer.title}</h3>
               <p className="text-xl font-bold mb-1">{offer.price}</p>
               <p className="text-sm text-[var(--text-muted)] mb-5">{offer.period}</p>

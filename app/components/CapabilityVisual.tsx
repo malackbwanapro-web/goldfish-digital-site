@@ -45,8 +45,8 @@ interface IllustrationConfig {
 
 const ILLUSTRATION_MAP: Record<string, IllustrationConfig[]> = {
   'brand-identity-content-creation': [
-    { icon: 'calendar', gradient: 'from-amber-900/30 to-orange-900/20', accentColor: '#D4AF37' }, // placeholder, uses image
-    { icon: 'calendar', gradient: 'from-amber-900/30 to-orange-900/20', accentColor: '#D4AF37' },
+    { icon: 'calendar', gradient: 'from-amber-900/30 to-orange-900/20', accentColor: '#F25C19' }, // placeholder, uses image
+    { icon: 'calendar', gradient: 'from-amber-900/30 to-orange-900/20', accentColor: '#F9A825' },
     { icon: 'video', gradient: 'from-rose-900/30 to-purple-900/20', accentColor: '#E8A87C' },
   ],
   'digital-presence-paid-growth-management': [

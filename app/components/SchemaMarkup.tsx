@@ -11,7 +11,7 @@ export default function SchemaMarkup() {
         'name': SITE_CONFIG.BRAND_NAME,
         'alternateName': ['Goldfish Digital', 'Goldfish Marketing Agency Kenya'],
         'url': SITE_CONFIG.SITE_URL,
-        'logo': `${SITE_CONFIG.SITE_URL}/logo-light.svg`,
+        'logo': `${SITE_CONFIG.SITE_URL}/logo-light.png`,
         'image': `${SITE_CONFIG.SITE_URL}/og-image.png`,
         'description': 'Based in Diani, Kwale County. Using technology to solve problems and deliver desired outcomes for SMEs through website development, AI systems and automation, branding, content creation, and SEO across Kenya.',
         'telephone': `+${SITE_CONFIG.WHATSAPP_NUMBER}`,

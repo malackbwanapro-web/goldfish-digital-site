@@ -16,7 +16,7 @@ export default function PortfolioPage() {
   return (
     <main className="w-full flex flex-col min-h-screen">
       {/* ═══ HERO SECTION ═══ */}
-      <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
+      <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
         <div className="max-w-7xl mx-auto">
           <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[var(--text-muted)] mb-4">
             <Link href="/" className="hover:text-[var(--accent-gold-ink)] transition-colors">Home</Link>
@@ -48,7 +48,7 @@ export default function PortfolioPage() {
       </section>
 
       {/* ═══ FEATURED CASE STUDIES & PROJECTS ═══ */}
-      <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
+      <section className="section-padding px-6 lg:px-10 bg-[var(--bg-primary)] border-b border-[var(--border-subtle)]">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div>
@@ -69,8 +69,8 @@ export default function PortfolioPage() {
                 className={project.isFlagship ? 'md:col-span-2 flex' : 'flex'}
               >
                 <article
-                  className={`card-brand p-8 bg-[var(--bg-primary)] flex flex-col justify-between w-full ${
-                    project.isFlagship ? 'border-[var(--accent-gold)]/50' : ''
+                  className={`card-brand p-8 bg-[var(--bg-surface)] shadow-md flex flex-col justify-between w-full ${
+                    project.isFlagship ? 'border-t-4 border-t-[var(--brand-tangerine)]' : ''
                   }`}
                 >
                   <div>
@@ -109,13 +109,13 @@ export default function PortfolioPage() {
 
                     {/* Metrics strip for flagship */}
                     {project.metrics && (
-                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-y border-[var(--border-subtle)] mb-6">
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-xl bg-[#111318] text-white mb-6">
                         {project.metrics.map((metric, metricIndex) => (
                           <div key={metricIndex} className="flex flex-col">
-                            <span className="text-lg lg:text-xl font-black font-mono text-[var(--accent-gold-ink)]">
+                            <span className="text-lg lg:text-xl font-black font-mono text-[#F9A825]">
                               {metric.value}
                             </span>
-                            <span className="text-xs text-[var(--text-muted)] mt-0.5">
+                            <span className="text-xs text-[#D8CEBE] mt-0.5">
                               {metric.label}
                             </span>
                           </div>
@@ -165,9 +165,13 @@ export default function PortfolioPage() {
               </ScrollReveal>
             ))}
           </div>
+        </div>
+      </section>
 
-          {/* More Client Platforms Grid */}
-          <div className="pt-12 border-t border-[var(--border-subtle)]">
+      {/* ═══ MORE LIVE CLIENT PLATFORMS ═══ */}
+      <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
+        <div className="max-w-7xl mx-auto">
+          <div>
             <div className="mb-8">
               <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
                 More Live Client Platforms
@@ -181,7 +185,7 @@ export default function PortfolioPage() {
               {ACTUAL_CLIENTS.map((client) => (
                 <article
                   key={client.id}
-                  className="card-brand p-6 bg-[var(--bg-primary)] flex flex-col justify-between hover:border-[var(--accent-gold)]/50 transition-colors duration-300"
+                  className="card-brand p-6 bg-[var(--bg-primary)] shadow-sm flex flex-col justify-between hover:border-[var(--accent-gold)]/50 transition-colors duration-300"
                 >
                   <div>
                     <span className="text-xs text-[var(--accent-gold-ink)] block mb-2 font-semibold">
@@ -227,19 +231,19 @@ export default function PortfolioPage() {
       </section>
 
       {/* ═══ CLOSING CTA ═══ */}
-      <section className="section-padding-sm px-6 lg:px-10 bg-[var(--bg-primary)]">
+      <section className="section-padding-sm px-6 lg:px-10 bg-[#111318] text-white">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
+          <h2 className="text-h2 font-black tracking-tight text-white mb-4">
             Planning a custom digital ecosystem for your brand?
           </h2>
-          <p className="text-sm text-[var(--text-muted)] font-light max-w-xl mx-auto mb-8 leading-relaxed">
+          <p className="text-sm text-[#D8CEBE] font-light max-w-xl mx-auto mb-8 leading-relaxed">
             Whether you run a luxury resort looking to slash OTA commissions or an established Kenyan SME needing measurable search dominance, work directly with Malack to agree on a practical scope.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link className="btn-primary text-xs py-3 px-8 w-full sm:w-auto whitespace-nowrap" href="/contact?service=website">
               Discuss your project
             </Link>
-            <Link className="btn-outline text-xs py-3 px-8 w-full sm:w-auto whitespace-nowrap" href="/diani">
+            <Link className="btn-outline !text-[#F9A825] !border-[#F9A825] hover:!bg-[#F9A825] hover:!text-[#111318] text-xs py-3 px-8 w-full sm:w-auto whitespace-nowrap" href="/diani">
               Explore Diani local hub
             </Link>
           </div>

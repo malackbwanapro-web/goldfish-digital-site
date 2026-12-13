@@ -156,7 +156,7 @@ export default function PortfolioClient() {
 
           {/* Sub-Filter Pills */}
           {filterMode === 'capability' ? (
-            <div className="flex items-center gap-2 overflow-x-auto whitespace-nowrap pb-1 scrollbar-hide">
+            <div className="flex flex-wrap items-center gap-2">
               {capabilityFilters.map((filter) => (
                 <button
                   key={filter.slug}
@@ -173,7 +173,7 @@ export default function PortfolioClient() {
               ))}
             </div>
           ) : (
-            <div className="flex items-center gap-2 overflow-x-auto whitespace-nowrap pb-1 scrollbar-hide">
+            <div className="flex flex-wrap items-center gap-2">
               {BUSINESS_OBJECTIVES.map((obj) => (
                 <button
                   key={obj.slug}

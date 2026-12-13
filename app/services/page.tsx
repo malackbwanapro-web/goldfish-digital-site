@@ -163,12 +163,12 @@ export default function ServicesHub() {
       </section>
 
       {/* SECTION 2: THE INTERACTIVE GROWTH VECTOR RECOMMENDER */}
-      <section className="px-6 pb-6">
+      <section className="py-12 px-6 bg-[var(--bg-surface)] border-y border-[var(--border-subtle)]">
         <ServiceRecommender />
       </section>
 
       {/* SECTION 3: THE 6 CORE SERVICE ENGINES (WITH CAPABILITY VISUALS) */}
-      <section className="py-16 px-6 bg-[var(--bg-surface)] border-y border-[var(--border-subtle)]">
+      <section className="py-16 px-6 bg-[var(--bg-primary)]">
         <div className="max-w-7xl mx-auto flex flex-col gap-16">
           <div className="text-center max-w-2xl mx-auto mb-4">
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
@@ -183,7 +183,7 @@ export default function ServicesHub() {
             <div
               key={idx}
               id={service.slug}
-              className="card-brand p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center scroll-mt-24"
+              className="card-brand bg-[var(--bg-surface)] p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center scroll-mt-24 shadow-md border-t-4 border-t-[var(--brand-tangerine)]"
             >
               {/* Left Column: Details & Capabilities (7 cols) */}
               <div className="lg:col-span-7 flex flex-col justify-between h-full">
@@ -252,7 +252,7 @@ export default function ServicesHub() {
       </section>
 
       {/* SECTION 4: THE DELIVERABLE TRANSPARENCY MATRIX */}
-      <section className="section-padding px-6 bg-[var(--bg-primary)]">
+      <section className="section-padding px-6 bg-[var(--bg-surface)] border-y border-[var(--border-subtle)]">
         <div className="max-w-5xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)] mb-4">
@@ -298,7 +298,7 @@ export default function ServicesHub() {
       <ServiceOffers />
 
       {/* SECTION 6: SPRINT & SCALE PROCESS */}
-      <section className="section-padding px-6 bg-[var(--bg-primary)]">
+      <section className="section-padding px-6 bg-[var(--bg-surface)] border-y border-[var(--border-subtle)]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-h2 font-black tracking-tight text-[var(--text-core)]">
@@ -311,7 +311,7 @@ export default function ServicesHub() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {sprintPhases.map((phase, idx) => (
-              <div key={idx} className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
+              <div key={idx} className="p-6 rounded-2xl bg-[var(--bg-primary)] border border-[var(--border-subtle)] shadow-sm flex flex-col justify-between">
                 <div>
                   <span className="text-3xl font-black font-mono text-[var(--accent-gold-ink)] mb-3 block">
                     {phase.num}
@@ -330,12 +330,12 @@ export default function ServicesHub() {
       </section>
 
       {/* SECTION 7: DUAL-TRACK FRICTIONLESS CONVERSION CLOSER */}
-      <section className="py-20 px-6 bg-[var(--bg-surface)] border-t border-[var(--border-subtle)] relative overflow-hidden">
+      <section className="py-20 px-6 bg-[#111318] text-white border-t border-[#F4EAD9]/15 relative overflow-hidden">
         <div className="max-w-4xl mx-auto text-center relative z-10">
-          <h2 className="text-h2 font-black tracking-tight mb-4 text-[var(--text-core)]">
+          <h2 className="text-h2 font-black tracking-tight mb-4 text-white">
             Ready to Turn Your Digital Presence into a High-Yield Revenue Asset?
           </h2>
-          <p className="text-caption text-[var(--text-muted)] max-w-lg mx-auto mb-10 leading-relaxed">
+          <p className="text-sm text-[#D8CEBE] max-w-lg mx-auto mb-10 leading-relaxed">
             Whether you need a 14-day direct booking sprint or an ongoing growth partner, we operate with complete commercial transparency.
           </p>
 
@@ -344,36 +344,36 @@ export default function ServicesHub() {
               href={buildWhatsAppUrl("Hi Goldfish! I'd like to discuss our growth requirements.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-6 rounded-2xl border border-emerald-600/40 bg-[var(--bg-primary)]/40 hover:bg-emerald-500/10 transition-colors flex flex-col items-center justify-center text-center group"
+              className="p-6 rounded-2xl border border-emerald-500/40 bg-[#1B1E26] hover:bg-emerald-500/15 transition-colors flex flex-col items-center justify-center text-center group"
             >
-              <svg aria-hidden="true" className="w-7 h-7 text-emerald-700 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+              <svg aria-hidden="true" className="w-7 h-7 text-emerald-400 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
               </svg>
-              <span className="font-bold text-sm text-[var(--text-core)] group-hover:text-emerald-700 transition-colors">
+              <span className="font-bold text-sm text-white group-hover:text-emerald-300 transition-colors">
                 Direct WhatsApp Channel
               </span>
-              <span className="text-xs text-[var(--text-muted)] mt-1">
+              <span className="text-xs text-[#D8CEBE] mt-1">
                 Instant chat with Lead Strategist. No form required.
               </span>
             </a>
 
             <Link
               href="/contact"
-              className="p-6 rounded-2xl border border-[var(--accent-gold)]/50 bg-[var(--bg-primary)]/40 hover:bg-[var(--accent-gold)]/10 transition-colors flex flex-col items-center justify-center text-center group"
+              className="p-6 rounded-2xl border border-[#F9A825]/45 bg-[#1B1E26] hover:bg-[#F25C19]/15 transition-colors flex flex-col items-center justify-center text-center group"
             >
-              <svg aria-hidden="true" className="w-7 h-7 text-[var(--accent-gold-ink)] mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+              <svg aria-hidden="true" className="w-7 h-7 text-[#F9A825] mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
               </svg>
-              <span className="font-bold text-sm text-[var(--text-core)] group-hover:text-[var(--accent-gold-ink)] transition-colors">
+              <span className="font-bold text-sm text-white group-hover:text-[#F9A825] transition-colors">
                 Request a Growth &amp; SEO Audit
               </span>
-              <span className="text-xs text-[var(--text-muted)] mt-1">
+              <span className="text-xs text-[#D8CEBE] mt-1">
                 12-point diagnostic of your site speed, SEO &amp; booking funnel.
               </span>
             </Link>
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-6 mt-8 text-xs text-[var(--text-muted)]">
+          <div className="flex flex-wrap items-center justify-center gap-6 mt-8 text-xs text-[#D8CEBE]">
             <span>Strict mutual NDA</span>
             <span>Response within 24 hours</span>
             <span>Diani HQ, Coast and Nairobi</span>

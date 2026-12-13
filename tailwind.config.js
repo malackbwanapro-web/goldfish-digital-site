@@ -14,7 +14,12 @@ module.exports = {
           surface: "var(--bg-surface)",
           text: "var(--text-core)",
           accent: "var(--accent-gold)",
-          accentDark: "#B8962D", // slightly darker gold for high contrast on light backgrounds
+          accentDark: "#C94308",
+          tangerine: "#F25C19",
+          amber: "#F9A825",
+          obsidian: "#111318",
+          cream: "#F4EAD9",
+          white: "#FFFFFF",
         },
       },
       fontFamily: {
