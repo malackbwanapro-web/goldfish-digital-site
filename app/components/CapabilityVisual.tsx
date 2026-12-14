@@ -30,9 +30,30 @@ const IMAGE_MAP: Record<string, (string | null)[]> = {
     null, // Workflow Automation — quota hit, CSS fallback
   ],
   'strategic-analytics-audits': [
-    null, // Analytics Infrastructure — quota hit, CSS fallback
-    null, // Performance Audits — quota hit, CSS fallback
-    null, // Data Reporting — quota hit, CSS fallback
+    '/images/services/strategic-analytics.png',
+    null, // Performance Audits — CSS fallback
+    null, // Data Reporting — CSS fallback
+  ],
+};
+
+const ALT_MAP: Record<string, string[]> = {
+  'smart-web-app-ecosystems': [
+    'Responsive desktop and mobile website design with conversion flow by Goldfish Marketing',
+  ],
+  'advanced-visibility-engineering': [
+    'Technical SEO growth curve, entity node graph, and Core Web Vitals telemetry by Goldfish Marketing',
+  ],
+  'brand-identity-content-creation': [
+    'Brand identity stationery, Goldfish Marketing color swatches, and commercial cinema lens flatlay',
+  ],
+  'digital-presence-paid-growth-management': [
+    'Social media content studio and paid advertising performance trend dashboard by Goldfish Marketing',
+  ],
+  'ai-automation-sme': [
+    'AI orchestration hub connecting WhatsApp chat, email fallback, CRM, and calendar workflows',
+  ],
+  'strategic-analytics-audits': [
+    'Strategic analytics, conversion funnel telemetry, and marketing audit dashboard by Goldfish Marketing',
   ],
 };
 
@@ -416,6 +437,7 @@ function getIllustration(slug: string, idx: number) {
 export default function CapabilityVisual({ slug, index }: { slug: string; index: number }) {
   const images = IMAGE_MAP[slug];
   const imagePath = images?.[index];
+  const altText = ALT_MAP[slug]?.[index] || `${slug.replace(/-/g, ' ')} — Goldfish Marketing`;
 
   // If we have a real image, render it
   if (imagePath) {
@@ -423,7 +445,7 @@ export default function CapabilityVisual({ slug, index }: { slug: string; index:
       <div className="flex-1 w-full aspect-video rounded-xl overflow-hidden relative shadow-inner border border-[var(--border-subtle)]">
         <Image
           src={imagePath}
-          alt=""
+          alt={altText}
           fill
           className="object-cover"
           sizes="(max-width: 1024px) 100vw, 50vw"

@@ -63,12 +63,29 @@ export default function ServicesHub() {
         name: 'Goldfish Marketing Core Engineering & Growth Services',
         description:
           'Six specialized web architecture, generative engine optimization, paid advertising, and AI automation practices for Kenyan businesses.',
-        itemListElement: servicesList.map((service, idx) => ({
-          '@type': 'ListItem',
-          position: idx + 1,
-          name: service.title,
-          url: `https://www.goldfishmarketing.co.ke/services/${service.slug}`,
-        })),
+        itemListElement: servicesList.map((service, idx) => {
+          const imageMap: Record<string, string> = {
+            'smart-web-app-ecosystems': '/images/services/web-conversion.png',
+            'advanced-visibility-engineering': '/images/services/technical-seo.png',
+            'brand-identity-content-creation': '/images/services/brand-identity.png',
+            'digital-presence-paid-growth-management': '/images/services/social-media-management.png',
+            'ai-automation-sme': '/images/services/whatsapp-ai-assistant.png',
+            'strategic-analytics-audits': '/images/services/strategic-analytics.png',
+          };
+          return {
+            '@type': 'ListItem',
+            position: idx + 1,
+            name: service.title,
+            url: `https://www.goldfishmarketing.co.ke/services/${service.slug}`,
+            image: {
+              '@type': 'ImageObject',
+              url: `https://www.goldfishmarketing.co.ke${imageMap[service.slug] || '/og-image.png'}`,
+              caption: `${service.title} — Goldfish Marketing`,
+              creator: { '@type': 'Organization', name: 'Goldfish Marketing' },
+              copyrightNotice: '© 2026 Goldfish Marketing',
+            },
+          };
+        }),
       },
     ],
   };
