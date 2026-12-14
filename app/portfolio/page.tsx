@@ -4,17 +4,28 @@ import { ACTUAL_CLIENTS } from './data/actualClientsData';
 import { PUBLISHED_PROJECTS } from './data/publishedProjects';
 import FooterCloser from '../components/FooterCloser';
 import ScrollReveal from '../components/ScrollReveal';
+import { buildBreadcrumbSchema, buildPageMetadata, serializeJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: { absolute: 'Client Work & Hospitality Case Studies | Goldfish Marketing' },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Client Work & Hospitality Case Studies | Goldfish Marketing',
   description:
-    'Explore empirical client work and case studies across luxury hospitality, tourism, dining, and digital growth in Kenya.',
-  alternates: { canonical: 'https://www.goldfishmarketing.co.ke/portfolio' },
-};
+    'Explore verified client work and ROI case studies across luxury hospitality, tourism, dining, and SME digital growth in Kenya.',
+  path: '/portfolio',
+  imageAlt: 'Goldfish Marketing Client Work & Case Studies',
+});
 
 export default function PortfolioPage() {
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'Work', path: '/portfolio' },
+  ]);
+
   return (
     <main className="w-full flex flex-col min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbSchema) }}
+      />
       {/* ═══ HERO SECTION ═══ */}
       <section className="section-padding px-6 lg:px-10 bg-[var(--bg-surface)] border-b border-[var(--border-subtle)]">
         <div className="max-w-7xl mx-auto">

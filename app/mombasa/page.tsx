@@ -2,30 +2,15 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import FooterCloser from '../components/FooterCloser';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Mombasa SEO & Web Design Agency | Goldfish Marketing',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Mombasa SEO & Web Design Agency | Goldfish Marketing',
   description:
     'Professional web design, affordable SEO services & WhatsApp AI automation in Mombasa, Nyali, Bamburi & South Coast. Websites from KShs 50,000.',
-  alternates: { canonical: 'https://www.goldfishmarketing.co.ke/mombasa' },
-  openGraph: {
-    title: 'Mombasa SEO & Web Design Agency | Goldfish Marketing',
-    description:
-      'Professional web design, affordable SEO services & WhatsApp AI automation in Mombasa, Nyali, Bamburi & South Coast.',
-    url: 'https://www.goldfishmarketing.co.ke/mombasa',
-    locale: 'en_KE',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Goldfish Marketing Mombasa SEO & Web Design' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Mombasa SEO & Web Design Agency | Goldfish Marketing',
-    description:
-      'Professional web design, affordable SEO services & WhatsApp AI automation in Mombasa, Nyali, Bamburi & South Coast.',
-    images: ['/og-image.png'],
-  },
-};
+  path: '/mombasa',
+  imageAlt: 'Goldfish Marketing Mombasa SEO & Web Design',
+});
 
 const mombasaFaqs = [
   {

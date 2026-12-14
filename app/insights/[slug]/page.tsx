@@ -9,6 +9,7 @@ import {
   getCategoryBySlug,
 } from '../data/insightsData';
 import { ARTICLE_CONTENT } from '../data/articleContent';
+import { buildBreadcrumbSchema, buildCanonicalUrl, buildPageMetadata, serializeJsonLd } from '@/lib/seo';
 import FooterCloser from '../../components/FooterCloser';
 import ReadingProgressBar from '../components/ReadingProgressBar';
 import ExecutiveSummary from '../components/ExecutiveSummary';
@@ -68,27 +69,14 @@ export function generateMetadata({ params }: PageProps): Metadata {
       robots: { index: false, follow: false },
     };
   }
-  const metaTitle =
-    article.seoTitle ??
-    (article.title.includes('Goldfish Marketing')
-      ? article.title
-      : `${article.title} | Goldfish Marketing`);
-  const metaDescription = article.seoDescription ?? article.excerpt;
-  return {
-    title: {
-      absolute: metaTitle,
-    },
-    description: metaDescription,
-    alternates: {
-      canonical: `https://www.goldfishmarketing.co.ke/insights/${params.slug}`,
-    },
-    openGraph: {
-      title: metaTitle,
-      description: metaDescription,
-      url: `https://www.goldfishmarketing.co.ke/insights/${params.slug}`,
-      locale: 'en_KE',
-    },
-  };
+  return buildPageMetadata({
+    title: article.seoTitle ?? article.title,
+    description: article.seoDescription ?? article.excerpt,
+    path: `/insights/${params.slug}`,
+    type: 'article',
+    image: article.coverImage || '/og-image.png',
+    fit: true,
+  });
 }
 
 export default function InsightArticlePage({ params }: PageProps) {
@@ -111,19 +99,33 @@ export default function InsightArticlePage({ params }: PageProps) {
   };
   const geoHub = getGeoHubForArticle(article.slug);
   const articleSchema = {
-    '@context': 'https://schema.org', '@type': 'BlogPosting',
-    headline: article.title, description: article.excerpt,
-    datePublished: '2026-09-12',
-    dateModified: '2026-12-11',
-    mainEntityOfPage: `https://www.goldfishmarketing.co.ke/insights/${article.slug}`,
-    author: { '@type': 'Organization', name: 'Goldfish Marketing', url: 'https://www.goldfishmarketing.co.ke/about' },
-    publisher: { '@id': 'https://www.goldfishmarketing.co.ke/#organization' },
-    ...(article.coverImage ? { image: new URL(article.coverImage, 'https://www.goldfishmarketing.co.ke').href } : {}),
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        headline: article.title,
+        description: article.excerpt,
+        datePublished: '2026-09-12',
+        dateModified: '2026-12-14',
+        mainEntityOfPage: buildCanonicalUrl(`/insights/${article.slug}`),
+        author: { '@type': 'Organization', name: 'Goldfish Marketing', url: buildCanonicalUrl('/about') },
+        publisher: { '@id': buildCanonicalUrl('/#organization') },
+        ...(article.coverImage ? { image: new URL(article.coverImage, buildCanonicalUrl('/')).href } : {}),
+      },
+      buildBreadcrumbSchema(
+        [
+          { name: 'Home', path: '/' },
+          { name: 'Insights', path: '/insights' },
+          { name: article.title, path: `/insights/${article.slug}` },
+        ],
+        { includeContext: false }
+      ),
+    ],
   };
 
   return (
     <main className="w-full flex flex-col min-h-screen relative">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(articleSchema) }} />
       {/* ═══ READING PROGRESS BAR ═══ */}
       <ReadingProgressBar />
 

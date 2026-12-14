@@ -240,8 +240,7 @@ export default function InsightsClient() {
                   <Link
                     key={article.slug}
                     href={`/insights/${article.slug}`}
-                    className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between hover:border-[var(--accent-gold)]/50 transition-colors duration-300"
-                    style={{ textDecoration: 'none' }}
+                    className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col justify-between hover:border-[var(--accent-gold)]/50 transition-colors duration-300 no-underline"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-3">
@@ -350,8 +349,7 @@ export default function InsightsClient() {
 
                       <Link
                         href={`/insights/${featured.slug}`}
-                        className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold)] font-semibold hover:opacity-80 transition-opacity duration-300"
-                        style={{ textDecoration: 'none' }}
+                        className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold)] font-semibold hover:opacity-80 transition-opacity duration-300 no-underline"
                       >
                         <span>Read Full Technical Briefing</span>
                         <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
@@ -399,8 +397,7 @@ export default function InsightsClient() {
                       <Link
                         key={art.slug}
                         href={`/insights/${art.slug}`}
-                        className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)]/60 backdrop-blur-sm flex flex-col justify-between hover:border-[var(--accent-gold)]/40 transition-colors duration-300"
-                        style={{ textDecoration: 'none' }}
+                        className="card-brand p-6 border border-[var(--border-subtle)] bg-[var(--bg-surface)]/60 backdrop-blur-sm flex flex-col justify-between hover:border-[var(--accent-gold)]/40 transition-colors duration-300 no-underline"
                       >
                         <div>
                           <div className="flex items-center justify-between gap-2 mb-3">

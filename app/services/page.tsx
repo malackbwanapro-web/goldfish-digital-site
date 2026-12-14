@@ -6,32 +6,15 @@ import CapabilityVisual from '../components/CapabilityVisual';
 import ServiceRecommender from './components/ServiceRecommender';
 import { servicesData } from './data/servicesData';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
+import { buildBreadcrumbSchema, buildCanonicalUrl, buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Our Services: Web Systems, SEO/GEO, Paid Growth & AI Automation | Goldfish Marketing',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Services: Web Design, SEO, Ads & AI | Goldfish Marketing',
   description:
     'Explore our six core capability engines engineered for growing SMEs, boutique hospitality, and regional market leaders across Kenya and East Africa.',
-  alternates: {
-    canonical: 'https://www.goldfishmarketing.co.ke/services',
-  },
-  openGraph: {
-    title: 'Our Services: Web Systems, SEO/GEO, Paid Growth & AI Automation | Goldfish Marketing',
-    description:
-      'Explore our six core capability engines engineered for growing SMEs, boutique hospitality, and regional market leaders across Kenya and East Africa.',
-    url: 'https://www.goldfishmarketing.co.ke/services',
-    locale: 'en_KE',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Goldfish Marketing Capabilities & Services' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Our Services: Web Systems, SEO/GEO, Paid Growth & AI Automation | Goldfish Marketing',
-    description:
-      'Explore our six core capability engines engineered for growing SMEs, boutique hospitality, and regional market leaders across Kenya and East Africa.',
-    images: ['/og-image.png'],
-  },
-};
+  path: '/services',
+  imageAlt: 'Goldfish Marketing Capabilities & Services',
+});
 
 export default function ServicesHub() {
   const servicesList = Object.values(servicesData);
@@ -39,24 +22,13 @@ export default function ServicesHub() {
   const servicesHubSchema = {
     '@context': 'https://schema.org',
     '@graph': [
-      {
-        '@type': 'BreadcrumbList',
-        '@id': 'https://www.goldfishmarketing.co.ke/services/#breadcrumb',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Home',
-            item: 'https://www.goldfishmarketing.co.ke',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Services',
-            item: 'https://www.goldfishmarketing.co.ke/services',
-          },
+      buildBreadcrumbSchema(
+        [
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
         ],
-      },
+        { id: buildCanonicalUrl('/services/#breadcrumb'), includeContext: false }
+      ),
       {
         '@type': 'ItemList',
         '@id': 'https://www.goldfishmarketing.co.ke/services/#itemlist',

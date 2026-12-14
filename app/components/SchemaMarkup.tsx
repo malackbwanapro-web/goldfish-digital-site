@@ -1,5 +1,6 @@
 import React from 'react';
 import { SITE_CONFIG } from '@/lib/constants';
+import { buildCanonicalUrl, serializeJsonLd } from '@/lib/seo';
 
 export default function SchemaMarkup() {
   const schemaData = {
@@ -49,9 +50,9 @@ export default function SchemaMarkup() {
           }
         ],
         'sameAs': [
-          'https://www.facebook.com/goldfishmarketingKE',
-          'https://www.instagram.com/goldfishmarketingke/',
-          'https://www.tiktok.com/@goldfishmarketingke'
+          SITE_CONFIG.SOCIAL_LINKS.FACEBOOK,
+          SITE_CONFIG.SOCIAL_LINKS.INSTAGRAM,
+          SITE_CONFIG.SOCIAL_LINKS.TIKTOK,
         ],
         'hasOfferCatalog': {
           '@type': 'OfferCatalog',
@@ -62,7 +63,7 @@ export default function SchemaMarkup() {
               'itemOffered': {
                 '@type': 'Service',
                 'name': 'Website Design & Development',
-                'url': 'https://www.goldfishmarketing.co.ke/services/smart-web-app-ecosystems'
+                'url': buildCanonicalUrl('/services/smart-web-app-ecosystems')
               }
             },
             {
@@ -70,7 +71,7 @@ export default function SchemaMarkup() {
               'itemOffered': {
                 '@type': 'Service',
                 'name': 'SEO & Search Visibility Engineering',
-                'url': 'https://www.goldfishmarketing.co.ke/services/advanced-visibility-engineering'
+                'url': buildCanonicalUrl('/services/advanced-visibility-engineering')
               }
             },
             {
@@ -78,7 +79,7 @@ export default function SchemaMarkup() {
               'itemOffered': {
                 '@type': 'Service',
                 'name': 'AI Systems & Automation for SMEs',
-                'url': 'https://www.goldfishmarketing.co.ke/services/ai-automation-sme'
+                'url': buildCanonicalUrl('/services/ai-automation-sme')
               }
             },
             {
@@ -86,7 +87,7 @@ export default function SchemaMarkup() {
               'itemOffered': {
                 '@type': 'Service',
                 'name': 'Branding & Content Creation',
-                'url': 'https://www.goldfishmarketing.co.ke/services/brand-identity-content-creation'
+                'url': buildCanonicalUrl('/services/brand-identity-content-creation')
               }
             },
             {
@@ -94,7 +95,7 @@ export default function SchemaMarkup() {
               'itemOffered': {
                 '@type': 'Service',
                 'name': 'Social Media & Paid Growth Management',
-                'url': 'https://www.goldfishmarketing.co.ke/services/digital-presence-paid-growth-management'
+                'url': buildCanonicalUrl('/services/digital-presence-paid-growth-management')
               }
             },
             {
@@ -102,7 +103,7 @@ export default function SchemaMarkup() {
               'itemOffered': {
                 '@type': 'Service',
                 'name': 'Strategic Analytics & Audits',
-                'url': 'https://www.goldfishmarketing.co.ke/services/strategic-analytics-audits'
+                'url': buildCanonicalUrl('/services/strategic-analytics-audits')
               }
             }
           ]
@@ -129,6 +130,19 @@ export default function SchemaMarkup() {
           '@id': 'https://www.goldfishmarketing.co.ke/#organization'
         },
         'inLanguage': 'en-KE'
+      },
+      {
+        '@type': 'ItemList',
+        '@id': `${SITE_CONFIG.SITE_URL}/#navigation`,
+        'name': 'Primary Navigation',
+        'itemListElement': [
+          { '@type': 'SiteNavigationElement', 'position': 1, 'name': 'Services', 'url': `${SITE_CONFIG.SITE_URL}/services` },
+          { '@type': 'SiteNavigationElement', 'position': 2, 'name': 'Work & Case Studies', 'url': `${SITE_CONFIG.SITE_URL}/portfolio` },
+          { '@type': 'SiteNavigationElement', 'position': 3, 'name': 'Insights & Guides', 'url': `${SITE_CONFIG.SITE_URL}/insights` },
+          { '@type': 'SiteNavigationElement', 'position': 4, 'name': 'About Goldfish Marketing', 'url': `${SITE_CONFIG.SITE_URL}/about` },
+          { '@type': 'SiteNavigationElement', 'position': 5, 'name': 'Contact & Free Audit', 'url': `${SITE_CONFIG.SITE_URL}/contact` },
+          { '@type': 'SiteNavigationElement', 'position': 6, 'name': 'Diani & Ukunda Digital Marketing', 'url': `${SITE_CONFIG.SITE_URL}/diani` }
+        ]
       }
     ]
   };
@@ -136,7 +150,7 @@ export default function SchemaMarkup() {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+      dangerouslySetInnerHTML={{ __html: serializeJsonLd(schemaData) }}
     />
   );
 }

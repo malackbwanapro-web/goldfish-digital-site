@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Style Guide | Goldfish Marketing',
+  title: { absolute: 'Style Guide | Goldfish Marketing' },
   robots: {
     index: false,
     follow: false,

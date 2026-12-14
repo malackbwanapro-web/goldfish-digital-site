@@ -3,30 +3,15 @@ import Link from 'next/link';
 import FooterCloser from '../components/FooterCloser';
 import { SITE_CONFIG } from '@/lib/constants';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Malack Bwana & Goldfish Marketing | Web, SEO & AI Kenya',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Malack Bwana & Goldfish Marketing | Web, SEO & AI Kenya',
   description:
     'Meet Malack Bwana, founder of Goldfish Marketing in Diani Beach. We build high-converting websites, local SEO & WhatsApp AI systems for Kenyan SMEs.',
-  alternates: { canonical: 'https://www.goldfishmarketing.co.ke/about' },
-  openGraph: {
-    title: 'Malack Bwana & Goldfish Marketing | Web, SEO & AI Kenya',
-    description:
-      'Meet Malack Bwana, founder of Goldfish Marketing in Diani Beach. We build high-converting websites, local SEO & WhatsApp AI systems for Kenyan SMEs.',
-    url: 'https://www.goldfishmarketing.co.ke/about',
-    locale: 'en_KE',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Malack Bwana - Goldfish Marketing Diani Beach' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Malack Bwana & Goldfish Marketing | Web, SEO & AI Kenya',
-    description:
-      'Meet Malack Bwana, founder of Goldfish Marketing in Diani Beach. We build high-converting websites, local SEO & WhatsApp AI systems for Kenyan SMEs.',
-    images: ['/og-image.png'],
-  },
-};
+  path: '/about',
+  imageAlt: 'Malack Bwana - Goldfish Marketing Diani Beach',
+});
 
 const values = [
   {

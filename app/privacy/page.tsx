@@ -2,17 +2,14 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import FooterCloser from '../components/FooterCloser';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Privacy Policy | Goldfish Marketing',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Privacy Policy | Goldfish Marketing',
   description:
     'Our commitment to data privacy, transparency, and compliance with the Kenyan Data Protection Act (KDPA 2019), GDPR, and CCPA.',
-  alternates: {
-    canonical: 'https://www.goldfishmarketing.co.ke/privacy',
-  },
-};
+  path: '/privacy',
+});
 
 export default function PrivacyPolicyPage() {
   return (

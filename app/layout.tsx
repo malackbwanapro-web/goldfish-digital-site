@@ -40,7 +40,7 @@ const siteUrl = SITE_CONFIG.SITE_URL;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing',
+    default: 'Web Design, AI Automation & Branding Kenya | Goldfish',
     template: '%s | Goldfish Marketing',
   },
   description:
@@ -58,14 +58,14 @@ export const metadata: Metadata = {
     'WhatsApp automation SMEs',
     'solving problems delivering outcomes',
   ],
-  authors: [{ name: 'Goldfish Marketing', url: 'https://www.goldfishmarketing.co.ke' }],
-  creator: 'Goldfish Marketing',
+  authors: [{ name: SITE_CONFIG.BRAND_NAME, url: SITE_CONFIG.SITE_URL }],
+  creator: SITE_CONFIG.BRAND_NAME,
   openGraph: {
     type: 'website',
     locale: 'en_KE',
     url: siteUrl,
     siteName: 'Goldfish Marketing',
-    title: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing',
+    title: 'Web Design, AI Automation & Branding Kenya | Goldfish',
     description:
       'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
     images: [
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing',
+    title: 'Web Design, AI Automation & Branding Kenya | Goldfish',
     description:
       'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
     images: ['/og-image.png'],

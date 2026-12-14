@@ -64,7 +64,7 @@ export default function FooterCloser({
             {/* Social Icons - 48px Min Touch Target */}
             <div className="flex items-center gap-3 mt-2">
               <a
-                href="https://www.facebook.com/goldfishmarketingKE"
+                href={SITE_CONFIG.SOCIAL_LINKS.FACEBOOK}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Goldfish Marketing on Facebook"
@@ -75,7 +75,7 @@ export default function FooterCloser({
                 </svg>
               </a>
               <a
-                href="https://www.instagram.com/goldfishmarketingke/"
+                href={SITE_CONFIG.SOCIAL_LINKS.INSTAGRAM}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Goldfish Marketing on Instagram"
@@ -88,7 +88,7 @@ export default function FooterCloser({
                 </svg>
               </a>
               <a
-                href="https://www.tiktok.com/@goldfishmarketingke"
+                href={SITE_CONFIG.SOCIAL_LINKS.TIKTOK}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Goldfish Marketing on TikTok"
@@ -215,10 +215,10 @@ export default function FooterCloser({
           <div className="flex items-center gap-6 flex-wrap justify-center sm:justify-end">
             <span className="text-sm text-[#D8CEBE]">{SITE_CONFIG.LOCATION_LINE}</span>
             <div className="flex items-center gap-3">
-              <a href="https://www.facebook.com/goldfishmarketing" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-[#D8CEBE] hover:text-[#F9A825] transition-colors duration-200">
+              <a href={SITE_CONFIG.SOCIAL_LINKS.FACEBOOK} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-[#D8CEBE] hover:text-[#F9A825] transition-colors duration-200">
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" /></svg>
               </a>
-              <a href="https://www.instagram.com/goldfishmarketing" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-[#D8CEBE] hover:text-[#F9A825] transition-colors duration-200">
+              <a href={SITE_CONFIG.SOCIAL_LINKS.INSTAGRAM} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-[#D8CEBE] hover:text-[#F9A825] transition-colors duration-200">
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg>
               </a>
             </div>

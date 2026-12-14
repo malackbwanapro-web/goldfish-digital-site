@@ -1,30 +1,15 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import FooterCloser from '../components/FooterCloser';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'SEO, Web Design & AI Marketing Agency Kenya | Goldfish',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'SEO, Web Design & AI Marketing Agency Kenya | Goldfish',
   description:
     'Data-driven SEO, digital marketing audits, custom websites & WhatsApp AI automation for SMEs across Nairobi, Mombasa & Kenya. Book a free audit.',
-  alternates: { canonical: 'https://www.goldfishmarketing.co.ke/kenya' },
-  openGraph: {
-    title: 'SEO, Web Design & AI Marketing Agency Kenya | Goldfish',
-    description:
-      'Data-driven SEO, digital marketing audits, custom websites & WhatsApp AI automation for SMEs across Nairobi, Mombasa & Kenya.',
-    url: 'https://www.goldfishmarketing.co.ke/kenya',
-    locale: 'en_KE',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Goldfish Marketing Kenya SEO & AI Agency' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'SEO, Web Design & AI Marketing Agency Kenya | Goldfish',
-    description:
-      'Data-driven SEO, digital marketing audits, custom websites & WhatsApp AI automation for SMEs across Nairobi, Mombasa & Kenya.',
-    images: ['/og-image.png'],
-  },
-};
+  path: '/kenya',
+  imageAlt: 'Goldfish Marketing Kenya SEO & AI Agency',
+});
 
 const kenyaFaqs = [
   {

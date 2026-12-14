@@ -278,8 +278,7 @@ export default function PortfolioClient() {
 
                         <Link
                           href={`/portfolio/${heroProject.slug}`}
-                          className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold-ink)] font-bold hover:gap-3 transition-[color,transform] duration-300"
-                          style={{ textDecoration: 'none' }}
+                          className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold-ink)] font-bold hover:gap-3 transition-[color,transform] duration-300 no-underline"
                         >
                           <span>Read Architecture Teardown</span>
                           <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -374,8 +373,7 @@ export default function PortfolioClient() {
 
                           <Link
                             href={`/portfolio/${secondaryProject.slug}`}
-                            className="inline-flex items-center gap-1.5 text-xs text-[var(--accent-gold-ink)] hover:text-[var(--accent-gold-hover)] transition-colors duration-200 font-bold whitespace-nowrap"
-                            style={{ textDecoration: 'none' }}
+                            className="inline-flex items-center gap-1.5 text-xs text-[var(--accent-gold-ink)] hover:text-[var(--accent-gold-hover)] transition-colors duration-200 font-bold whitespace-nowrap no-underline"
                           >
                             <span>Teardown Blueprint</span>
                             <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -446,8 +444,7 @@ export default function PortfolioClient() {
 
                   <Link
                     href={`/portfolio/${project.slug}`}
-                    className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold-ink)] font-bold hover:gap-3 transition-[color,transform]"
-                    style={{ textDecoration: 'none' }}
+                    className="inline-flex items-center gap-2 text-xs text-[var(--accent-gold-ink)] font-bold hover:gap-3 transition-[color,transform] no-underline"
                   >
                     <span>View Architecture Blueprint</span>
                     <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

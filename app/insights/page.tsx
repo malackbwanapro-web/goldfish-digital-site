@@ -1,28 +1,28 @@
 import type { Metadata } from 'next';
 import InsightsClient from './InsightsClient';
 import FooterCloser from '../components/FooterCloser';
+import { buildBreadcrumbSchema, buildPageMetadata, serializeJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Technical Briefings, AI Architecture, & Automation Strategy | Goldfish Marketing',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Digital Growth, SEO & AI Guides Kenya | Goldfish Marketing',
   description:
     'High-substance technical analysis and architectural playbooks written directly for enterprise technology operators and business leadership.',
-  alternates: {
-    canonical: 'https://www.goldfishmarketing.co.ke/insights',
-  },
-  openGraph: {
-    title: 'Technical Briefings & Strategic Architecture | Goldfish Marketing',
-    description:
-      'High-substance technical analysis and architectural playbooks for growing Kenyan businesses.',
-    url: 'https://www.goldfishmarketing.co.ke/insights',
-    locale: 'en_KE',
-  },
-};
+  path: '/insights',
+  imageAlt: 'Goldfish Marketing Insights & Guides',
+});
 
 export default function InsightsPage() {
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'Insights', path: '/insights' },
+  ]);
+
   return (
     <main className="w-full flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbSchema) }}
+      />
       {/* SECTION 1: HERO */}
       <section className="section-padding px-6 lg:px-10">
         <div className="max-w-4xl mx-auto text-center">

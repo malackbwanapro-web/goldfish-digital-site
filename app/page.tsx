@@ -5,15 +5,15 @@ import ServiceOffers from './components/ServiceOffers';
 import FooterCloser from './components/FooterCloser';
 import ScrollReveal from './components/ScrollReveal';
 import { servicesData } from './services/data/servicesData';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: { absolute: 'Website Development, AI Automation & Branding Kenya | Goldfish Marketing' },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Web Design, AI Automation & Branding Kenya | Goldfish',
   description:
     'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
-  alternates: {
-    canonical: 'https://www.goldfishmarketing.co.ke',
-  },
-};
+  path: '/',
+  imageAlt: 'Goldfish Marketing Digital Growth & AI Agency Kenya',
+});
 
 export default function Home() {
   const serviceIcons: Record<string, React.ReactNode> = {
@@ -272,8 +272,8 @@ export default function Home() {
                       href={`/services/${service.slug}`}
                       className="btn-primary text-xs py-2.5 px-5 w-fit"
                     >
-                      <span>Explore Capability</span>
-                      <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                      <span>Explore {service.title}</span>
+                      <svg aria-hidden="true" className="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                       </svg>
                     </Link>
@@ -328,9 +328,9 @@ export default function Home() {
                   </div>
                   <Link
                     href={`/insights/${insight.slug}`}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--text-core)] hover:text-[var(--accent-gold-ink)] transition-colors duration-200 mt-6 whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--text-core)] hover:text-[var(--accent-gold-ink)] transition-colors duration-200 mt-6"
                   >
-                    Read Briefing
+                    Read: {insight.title}
                   </Link>
                 </article>
               </ScrollReveal>

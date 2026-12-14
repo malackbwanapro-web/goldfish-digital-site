@@ -1,11 +1,12 @@
 import type { MetadataRoute } from 'next';
+import { SITE_CONFIG } from '@/lib/constants';
 import { servicesData } from './services/data/servicesData';
 import { PUBLISHED_PROJECTS } from './portfolio/data/publishedProjects';
 import { INSIGHT_ARTICLES } from './insights/data/insightsData';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.goldfishmarketing.co.ke';
-  const lastModified = new Date('2026-12-11');
+  const baseUrl = SITE_CONFIG.SITE_URL;
+  const lastModified = new Date('2026-12-14');
 
   // Static core routes
   const staticRoutes: MetadataRoute.Sitemap = [

@@ -16,6 +16,13 @@ export const SITE_CONFIG = {
   PRIMARY_NOTIFICATION_EMAIL: 'goldfishprojex@gmail.com',
   OFFICIAL_INFO_EMAIL: 'info@goldfishmarketing.co.ke',
 
+  // Social Profiles (Single Source of Truth)
+  SOCIAL_LINKS: {
+    FACEBOOK: 'https://www.facebook.com/goldfishmarketingKE',
+    INSTAGRAM: 'https://www.instagram.com/goldfishmarketingke/',
+    TIKTOK: 'https://www.tiktok.com/@goldfishmarketingke',
+  },
+
   // Operating Base & Physical Location
   BASE_CITY: 'Diani Beach',
   BASE_REGION: 'Kwale County',

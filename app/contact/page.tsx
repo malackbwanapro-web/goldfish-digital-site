@@ -4,32 +4,15 @@ import { Suspense } from 'react';
 import ContactClient from './ContactClient';
 import FooterCloser from '../components/FooterCloser';
 import { SITE_CONFIG } from '@/lib/constants';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Contact Engineering & Growth Desk | Goldfish Marketing',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Contact Engineering & Growth Desk | Goldfish Marketing',
   description:
     'Connect directly with Malack Bwana. Based in Diani, Kwale County, working with businesses across Kenya. Remote collaboration and meetings by appointment.',
-  alternates: {
-    canonical: 'https://www.goldfishmarketing.co.ke/contact',
-  },
-  openGraph: {
-    title: 'Contact Engineering & Growth Desk | Goldfish Marketing',
-    description:
-      'Connect directly with Malack Bwana. Based in Diani, Kwale County, working with businesses across Kenya. Remote collaboration and meetings by appointment.',
-    url: 'https://www.goldfishmarketing.co.ke/contact',
-    locale: 'en_KE',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Contact Goldfish Marketing' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Contact Engineering & Growth Desk | Goldfish Marketing',
-    description:
-      'Connect directly with Malack Bwana. Based in Diani, Kwale County, working with businesses across Kenya. Remote collaboration and meetings by appointment.',
-    images: ['/og-image.png'],
-  },
-};
+  path: '/contact',
+  imageAlt: 'Contact Goldfish Marketing',
+});
 
 export default function ContactPage() {
   const contactSchema = {

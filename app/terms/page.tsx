@@ -2,17 +2,14 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import FooterCloser from '../components/FooterCloser';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Terms of Service | Goldfish Marketing',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Terms of Service | Goldfish Marketing',
   description:
     'Terms of Service and client engagement agreements for Goldfish Marketing web, SEO, and AI automation consulting services.',
-  alternates: {
-    canonical: 'https://www.goldfishmarketing.co.ke/terms',
-  },
-};
+  path: '/terms',
+});
 
 export default function TermsOfServicePage() {
   return (

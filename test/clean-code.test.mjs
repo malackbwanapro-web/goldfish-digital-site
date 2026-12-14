@@ -209,3 +209,57 @@ test('Clean Code: Contact Analytics GA4 Key Events (KDPA-safe)', () => {
     globalThis.window = originalWindow;
   }
 });
+
+import {
+  fitMetaTitle,
+  fitMetaDescription,
+  buildCanonicalUrl,
+  buildBreadcrumbSchema,
+  buildPageMetadata,
+  serializeJsonLd,
+} from '../lib/seo.ts';
+
+test('Clean Code: SITE_CONFIG.SOCIAL_LINKS & SEO Builders', () => {
+  assert.strictEqual(SITE_CONFIG.SOCIAL_LINKS.FACEBOOK, 'https://www.facebook.com/goldfishmarketingKE');
+  assert.strictEqual(SITE_CONFIG.SOCIAL_LINKS.INSTAGRAM, 'https://www.instagram.com/goldfishmarketingke/');
+  assert.strictEqual(SITE_CONFIG.SOCIAL_LINKS.TIKTOK, 'https://www.tiktok.com/@goldfishmarketingke');
+
+  assert.strictEqual(fitMetaTitle('Short Title'), 'Short Title');
+  assert.strictEqual(
+    fitMetaTitle('SEO & Search Visibility Engineering Kenya | Goldfish Marketing'),
+    'SEO & Search Visibility Engineering Kenya'
+  );
+  const longTitle = fitMetaTitle('A Very Long Case Study Title That Exceeds Sixty Characters Easily Without Stopping', 60);
+  assert.ok(longTitle.length <= 60 && longTitle.endsWith('…'));
+
+  const longDesc = fitMetaDescription('Word '.repeat(45), 155);
+  assert.ok(longDesc.length <= 155 && longDesc.endsWith('…'));
+
+  assert.strictEqual(buildCanonicalUrl(''), SITE_CONFIG.SITE_URL);
+  assert.strictEqual(buildCanonicalUrl('/'), SITE_CONFIG.SITE_URL);
+  assert.strictEqual(buildCanonicalUrl('diani'), `${SITE_CONFIG.SITE_URL}/diani`);
+  assert.strictEqual(buildCanonicalUrl('/services'), `${SITE_CONFIG.SITE_URL}/services`);
+
+  const bc = buildBreadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'Work', path: '/portfolio' },
+  ]);
+  assert.strictEqual(bc['@context'], 'https://schema.org');
+  assert.strictEqual(bc['@type'], 'BreadcrumbList');
+  assert.strictEqual(bc.itemListElement[0].position, 1);
+  assert.strictEqual(bc.itemListElement[1].item, `${SITE_CONFIG.SITE_URL}/portfolio`);
+
+  const bcGraph = buildBreadcrumbSchema([{ name: 'Home', path: '/' }], { includeContext: false });
+  assert.strictEqual('@context' in bcGraph, false);
+
+  const meta = buildPageMetadata({
+    title: 'Long Service Title That Needs Fitting | Goldfish Marketing',
+    description: 'Short description for service.',
+    path: '/services',
+    fit: true,
+  });
+  assert.strictEqual(meta.openGraph?.siteName, SITE_CONFIG.BRAND_NAME);
+  assert.strictEqual(meta.alternates?.canonical, `${SITE_CONFIG.SITE_URL}/services`);
+
+  assert.strictEqual(serializeJsonLd({ html: '<script>' }), '{"html":"\\u003cscript>"}');
+});

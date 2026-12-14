@@ -8,6 +8,7 @@ import NodeSchema from '../../components/NodeSchema';
 import CapabilityVisual from '../../components/CapabilityVisual';
 import { servicesData } from '../data/servicesData';
 import FaqAccordion from './FaqAccordion';
+import { buildPageMetadata } from '@/lib/seo';
 
 interface Props {
   params: {
@@ -29,44 +30,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const baseUrl = SITE_CONFIG.SITE_URL;
-  const pageUrl = `${baseUrl}/services/${service.slug}`;
+  const title = service.metaTitle
+    ? service.metaTitle.includes(SITE_CONFIG.BRAND_NAME)
+      ? service.metaTitle
+      : `${service.metaTitle} | ${SITE_CONFIG.BRAND_NAME}`
+    : `${service.title} | Kenya Digital Systems`;
 
-  return {
-    title: service.metaTitle
-      ? {
-          absolute: service.metaTitle.includes('Goldfish Marketing')
-            ? service.metaTitle
-            : `${service.metaTitle} | Goldfish Marketing`,
-        }
-      : `${service.title} | Kenya Digital Systems`,
+  return buildPageMetadata({
+    title,
     description: service.metaDescription,
-    alternates: {
-      canonical: pageUrl,
-    },
-    openGraph: {
-      type: 'website',
-      url: pageUrl,
-      title: service.metaTitle || `${service.title} | Goldfish Marketing`,
-      description: service.metaDescription,
-      siteName: 'Goldfish Marketing',
-      locale: 'en_KE',
-      images: [
-        {
-          url: '/og-image.png',
-          width: 1200,
-          height: 630,
-          alt: `${service.title} - Goldfish Marketing Kenya`,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: service.metaTitle || `${service.title} | Goldfish Marketing`,
-      description: service.metaDescription,
-      images: ['/og-image.png'],
-    },
-  };
+    path: `/services/${service.slug}`,
+    imageAlt: `${service.title} - ${SITE_CONFIG.BRAND_NAME} Kenya`,
+  });
 }
 
 export default function ServicePage({ params }: Props) {

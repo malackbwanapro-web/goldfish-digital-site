@@ -2,30 +2,15 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import FooterCloser from '../components/FooterCloser';
 import { SITE_CONFIG } from '@/lib/constants';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'Digital Marketing in Diani & Ukunda | Goldfish Marketing',
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Digital Marketing in Diani & Ukunda | Goldfish Marketing',
   description:
     'Websites, social media management and business photography in Diani and Ukunda. Work directly with Malack on a practical scope for your business.',
-  alternates: { canonical: 'https://www.goldfishmarketing.co.ke/diani' },
-  openGraph: {
-    title: 'Digital Marketing in Diani & Ukunda | Goldfish Marketing',
-    description:
-      'Websites, social media management and business photography in Diani and Ukunda. Work directly with Malack on a practical scope for your business.',
-    url: 'https://www.goldfishmarketing.co.ke/diani',
-    locale: 'en_KE',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Goldfish Marketing Diani & Ukunda' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Digital Marketing in Diani & Ukunda | Goldfish Marketing',
-    description:
-      'Websites, social media management and business photography in Diani and Ukunda. Work directly with Malack on a practical scope for your business.',
-    images: ['/og-image.png'],
-  },
-};
+  path: '/diani',
+  imageAlt: 'Goldfish Marketing Diani & Ukunda',
+});
 
 const dianiFaqs = [
   {
