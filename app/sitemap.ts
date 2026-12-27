@@ -6,7 +6,7 @@ import { INSIGHT_ARTICLES } from './insights/data/insightsData';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.SITE_URL;
-  const lastModified = new Date('2026-12-14');
+  const lastModified = new Date('2026-12-27');
 
   // Static core routes
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -54,6 +54,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/kenya`,
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/international`,
       lastModified,
       changeFrequency: 'weekly',
       priority: 0.9,

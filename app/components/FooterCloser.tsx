@@ -193,6 +193,7 @@ export default function FooterCloser({
                 <Link href="/diani" className="hover:text-[#F9A825] underline">Diani</Link>
                 <Link href="/mombasa" className="hover:text-[#F9A825] underline">Mombasa</Link>
                 <Link href="/kenya" className="hover:text-[#F9A825] underline">Kenya</Link>
+                <Link href="/international" className="hover:text-[#F9A825] underline">International</Link>
               </div>
             </div>
             <div className="text-sm flex flex-col gap-0.5 mt-2">

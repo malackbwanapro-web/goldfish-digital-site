@@ -181,10 +181,10 @@ export const servicesData: Record<string, ServiceDetail> = {
     slug: "advanced-visibility-engineering",
     title: "SEO & Search Visibility Engineering",
     titleH1: "SEO, Search Architecture & Generative Engine Optimization (GEO)",
-    metaTitle: "SEO & Search Visibility Kenya | Goldfish Marketing",
-    metaDescription: "We engineer structured entity graphs, schema architecture, and technical SEO so your brand is cited by Google AI, Perplexity, and high-intent buyers.",
+    metaTitle: "SEO, GEO & AI Search Visibility Kenya | Goldfish Marketing",
+    metaDescription: "Technical SEO, Schema.org entity graphs & GEO in Kenya so ChatGPT, Google AI Overviews, Gemini, Copilot, Claude & Perplexity cite your brand.",
     hookLine: "Search has evolved. Your visibility architecture must command both human searches and AI engine citations.",
-    description: "Traditional keyword stuffing and generic directory links no longer move the needle. Search engines and Large Language Models (ChatGPT, Gemini, Perplexity) rely on structured knowledge graphs, entity relationships, and digital provenance to determine who gets cited. We engineer your brand as the definitive authority in your vertical.",
+    description: "Traditional keyword stuffing and generic directory links no longer move the needle. Search engines and AI assistants—including ChatGPT Search, Google Gemini, Google AI Overviews & AI Mode, Microsoft Copilot, Anthropic Claude, Perplexity, and Grok—rely on crawlable architecture, structured knowledge graphs, entity consistency, and independent third-party consensus to decide which businesses to cite. Serving Diani, Mombasa, Nairobi, East Africa, and international clients, we engineer your brand as a verifiable authority.",
     hookTitle: "The High Cost of Organic Invisibility",
     hookText: "Most businesses assume a lack of leads is a traffic problem. In reality, it is an authority and entity recognition problem. When search engines cannot unambiguously verify your services, location, and credentials, your competitors capture the high-intent inquiries. We build the semantic schema architecture and technical topical authority that makes your business the verified answer.",
     whoIsThisFor: [
@@ -232,9 +232,9 @@ export const servicesData: Record<string, ServiceDetail> = {
       {
         title: "Generative Engine Optimisation (GEO)",
         deepDive:
-          "When a potential client asks ChatGPT, Perplexity, or Google's AI Overview 'who is the best digital agency in [your city]?', your brand needs to be the answer. We engineer your content architecture, structured data, and authority signals to be explicitly cited and recommended by large language model search engines — a discipline that most agencies haven't even heard of yet.",
+          "When a potential client asks ChatGPT Search, Google Gemini, Google AI Overviews & AI Mode, Microsoft Copilot, Claude, Perplexity, or Grok 'who is the best agency or resort in [your market]?', your brand needs to be verifiable and easy to cite. We align AI crawler policies (distinguishing search-retrieval bots from model-training bots), answer-first content structure, Schema.org entity graphs, business registries (Google Business Profile, Bing Places, Apple Business, ChatGPT Business Hub), and authentic off-site citations across Kenya and international markets.",
         impact:
-          "Positions your brand as the authoritative answer in AI-powered search results, capturing a high-intent discovery channel that your competitors are completely ignoring.",
+          "Improves discoverability and factual accuracy across AI-powered search and recommendation platforms without resorting to manipulative spam or keyword stuffing.",
       },
       {
         title: "Entity & Authority Architecture",
@@ -246,11 +246,11 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     techStack: [
       "Google Search Console",
-      "Ahrefs",
-      "Screaming Frog",
+      "Bing Webmaster Tools",
       "Schema.org",
-      "Perplexity",
       "GA4",
+      "Perplexity",
+      "Ahrefs",
     ],
     caseStudy: {
       eyebrow: "Client Highlight: The Visibility Transformation",
@@ -287,6 +287,11 @@ export const servicesData: Record<string, ServiceDetail> = {
         question: "How do you prove that AI citations and Knowledge Graph rankings actually generate revenue?",
         answer:
           "We deploy a 4-Tier Triangulated Attribution Stack: Tier 1 tracks direct HTTP referrers from chatgpt.com, perplexity.ai, and claude.ai; Tier 2 captures high-intent self-reported attribution ('How did you find us?'); Tier 3 measures organic branded search surges in Google Search Console; Tier 4 programmatically audits 50+ commercial buyer prompts monthly across GPT-4o, Perplexity, and Gemini to benchmark your Share of Model against competitors. Ultimately, we hold our work accountable to Qualified Inbound Pipeline Velocity and reduction in blended CAC.",
+      },
+      {
+        question: "What does a Goldfish Marketing AI Visibility & GEO Audit cover and cost in Kenya?",
+        answer:
+          "Our 6-module AI Visibility & GEO Audit evaluates: (1) benchmark visibility across AI search platforms, (2) technical crawlability and AI bot policies (separating search-retrieval crawlers from model-training bots), (3) business registration and NAP consistency (Google Business Profile, Bing Places, Apple Business, ChatGPT Business Hub, and B2B directories), (4) answer-first content and entity clarity, (5) ethical brand authority and review signals, and (6) direct competitor benchmarking. You receive a diagnostic Readiness Score out of 100 and a prioritized implementation roadmap. Existing starting packages are SEO Audit & Action Plan (KShs 10,000 once), Local SEO Improvement (KShs 10,000–20,000/month), and SEO Growth (KShs 25,000–35,000/month), with multi-market or international scopes quoted transparently.",
       },
     ],
     footerCtaHeadline: "Engineer Your Dominance",
@@ -552,7 +557,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     metaTitle: "AI Systems & Automation for SMEs Kenya | Goldfish Marketing",
     metaDescription: "Stop trading your time for tasks. We deploy custom AI automations to qualify, nurture, and close leads on autopilot. See how we scale SMEs today.",
     hookLine: "Enterprise-level automation is no longer reserved for businesses with enterprise-level budgets.",
-    description: "If your leadership team is trapped manually chasing leads, answering repetitive WhatsApp inquiries, or managing data entry between disconnected tools, operational drag is capping your growth. Modern AI automation allows you to operate with the precision and responsiveness of an enterprise organization without bloated payroll overhead.",
+    description: "If your leadership team is trapped manually chasing leads, answering repetitive WhatsApp inquiries, or managing data entry between disconnected tools, operational drag is capping your growth. Serving SMEs and hospitality operators across Diani, Mombasa, Nairobi, East Africa, and international markets, we deploy official Meta WhatsApp Business Cloud API assistants and CRM automations with clear scope-based KES or USD pricing.",
     hookTitle: "The \"Manual Trap\"",
     hookText: "Most SME owners are trapped in a cycle of \"doing\" rather than \"leading.\" Every minute you spend manually moving a lead from your inbox to your CRM or answering the same FAQ on WhatsApp is a minute you aren't closing deals. This isn't just an inefficiency; it’s a direct hit to your bottom line. Automation isn't about replacing your team—it’s about giving them the leverage to move twice as fast.",
     whoIsThisFor: [
@@ -666,7 +671,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       "Stop working in your business and start working on it. Let’s identify the bottlenecks draining your productivity and automate them out of existence.",
     footerCtaButton: "Book Your Free Automation Strategy Session",
     heroAuditCta: "Request a Free Automation Demo",
-    geoSummary: "AI Automation for SMEs by Goldfish Marketing deploys autonomous AI agents, WhatsApp Business API workflows, and automated lead nurture engines. It allows small and medium enterprises to handle 24/7 lead intake, automated qualification, and CRM syncing without hiring extra staff.",
+    geoSummary: "AI Automation for SMEs by Goldfish Marketing deploys official Meta WhatsApp Business Cloud API assistants, automated lead nurture, and CRM workflow integrations for businesses in Diani, Mombasa, Nairobi, East Africa, and international hospitality markets. Pricing is scoped transparently in KES or USD based on conversation volume and integrations; see /insights/whatsapp-ai-chatbot-pricing-kenya for typical Kenya setup costs and ROI.",
   },
 
   "strategic-analytics-audits": {

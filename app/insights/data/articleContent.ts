@@ -1735,3 +1735,70 @@ ARTICLE_CONTENT['direct-bookings-vs-otas-kenya-hospitality-guide'] = `
 </div>
 `;
 
+/* ═══════════════════════════════════════════════════════════════════
+ * ARTICLE 19 — GEO & AI Visibility in Kenya
+ * ═══════════════════════════════════════════════════════════════════ */
+ARTICLE_CONTENT['geo-ai-visibility-kenya-business-guide'] = `
+<div class="article-prose">
+
+  <div class="article-hook">
+    <p><strong>Short answer:</strong> To get your Kenyan business cited and recommended by ChatGPT Search, Google AI Overviews, Google AI Mode, Gemini, Microsoft Copilot, Perplexity, Claude, and Grok, you need four verifiable foundations working together: (1) crawlable HTML that allows search-retrieval AI bots without exposing private routes, (2) verified business identities across Google Business Profile, Bing Places, Apple Business, ChatGPT Business Hub, and B2B directories, (3) answer-first pages backed by accurate Schema.org entity markup, and (4) authentic third-party mentions and reviews.</p>
+  </div>
+
+  <h2>Traditional SEO vs. Generative Engine Optimization (GEO)</h2>
+  <table>
+    <thead><tr><th>Dimension</th><th>Traditional SEO</th><th>Generative Engine Optimization (GEO)</th></tr></thead>
+    <tbody>
+      <tr><td>Primary Goal</td><td>Rank blue links on Google SERPs</td><td>Be cited, summarized &amp; recommended inside AI answers</td></tr>
+      <tr><td>Content Format</td><td>Topic depth &amp; target queries</td><td>Answer-first passages, verifiable stats, clear entity facts</td></tr>
+      <tr><td>Technical Controls</td><td><code>Googlebot</code>, sitemap, canonicals</td><td>Search-retrieval bots (<code>OAI-SearchBot</code>, <code>Claude-SearchBot</code>, <code>PerplexityBot</code>, <code>bingbot</code>) separated from training bots</td></tr>
+      <tr><td>Authority Signals</td><td>Backlinks &amp; domain ratings</td><td>Unlinked brand mentions, verified directories (Clutch, GBP, TripAdvisor) &amp; authentic reviews</td></tr>
+      <tr><td>Measurement</td><td>Rankings, organic clicks</td><td>GSC AI impressions, Bing Webmaster AI Performance, GA4 AI Assistant channel &amp; benchmark prompts</td></tr>
+    </tbody>
+  </table>
+
+  <h2>1. How Major AI Platforms Discover Kenyan &amp; International Businesses</h2>
+  <ul>
+    <li><strong>Google AI Overviews, AI Mode &amp; Gemini:</strong> Pull from the core Google Search index using Retrieval-Augmented Generation (RAG) and query fan-out. Standard <code>Googlebot</code> eligibility, accurate structured data, and a verified Google Business Profile matter most.</li>
+    <li><strong>ChatGPT Search (OpenAI):</strong> Uses <code>OAI-SearchBot</code> for search indexing separately from <code>GPTBot</code> (model training). Eligible businesses can also check verification options in ChatGPT Business Hub via DNS TXT, email, or Shopify.</li>
+    <li><strong>Microsoft Copilot:</strong> Grounded directly in the Bing Search index. Ensure <code>bingbot</code> is allowed, avoid accidental <code>NOARCHIVE</code> tags, push updates via IndexNow, sync Bing Places from Google Business Profile, and monitor Bing Webmaster Tools AI Performance.</li>
+    <li><strong>Perplexity &amp; Claude:</strong> Cite live web pages retrieved via <code>PerplexityBot</code> / <code>Perplexity-User</code> and <code>Claude-SearchBot</code> / <code>Claude-User</code> (separate from <code>ClaudeBot</code> training).</li>
+    <li><strong>xAI Grok:</strong> Combines live web retrieval with real-time posts from X (Twitter). Active, factual brand posts on X strengthen discovery.</li>
+  </ul>
+
+  <h2>2. AI Crawler Hygiene (And the RFC 9309 Trap Most Sites Miss)</h2>
+  <p>Under RFC 9309, when a website adds an explicit <code>User-agent:</code> group in <code>robots.txt</code> (for example allowing <code>PerplexityBot</code> or <code>GPTBot</code>), that group does <strong>not</strong> inherit <code>Disallow: /api/</code> rules from <code>User-agent: *</code>. Always repeat private path disallows in every explicit crawler group—and separate search-retrieval bots from model-training bots according to your privacy policy.</p>
+
+  <h2>3. Business Registration &amp; Verification Checklist for Kenya</h2>
+  <ul>
+    <li><strong>Google Business Profile (GBP):</strong> Fully available in Kenya for physical and service-area businesses. Prioritize video or phone verification.</li>
+    <li><strong>Bing Places for Business:</strong> Fully available in Kenya and supports direct import/sync from a verified GBP.</li>
+    <li><strong>Apple Business (<code>business.apple.com</code>):</strong> Active in 200+ countries including Kenya for Apple Maps and Siri discovery.</li>
+    <li><strong>ChatGPT Business Hub:</strong> Check domain/email verification availability at <code>chatgpt.com/business-hub</code> (note that online/service domains generally have broader international access than local brick-and-mortar storefront claims).</li>
+    <li><strong>Industry &amp; B2B Directories:</strong> Profiles on Clutch, TechBehemoths, GoodFirms, Sortlist (for B2B agencies) or TripAdvisor and regional travel directories (for hospitality) provide the independent consensus that AI systems cross-check before recommending providers.</li>
+  </ul>
+
+  <h2>4. What Research Actually Says About Content &amp; Authority</h2>
+  <p>Empirical GEO research (Aggarwal et al., Princeton &amp; IIT Delhi, KDD 2024) found that adding verifiable statistics, direct quotations, and authoritative external citations improved visibility by roughly 30–40% in generative outputs, whereas keyword stuffing yielded little to no lift. Avoid fake reviews, bought forum accounts, or low-quality mention spam—sustainable visibility comes from clear, accurate facts paired with genuine client outcomes.</p>
+
+  <h2>5. Measuring AI Visibility Without Guesswork</h2>
+  <ul>
+    <li><strong>GA4 Custom AI Channel:</strong> Track referrals using a custom channel group placed above Referral matching <code>chatgpt\\.com|perplexity\\.ai|gemini\\.google\\.com|copilot\\.microsoft\\.com|claude\\.ai</code>.</li>
+    <li><strong>Google Search Console &amp; Bing Webmaster Tools:</strong> Review AI feature impressions in GSC and Total Citations / Grounding Queries in Bing’s AI Performance report.</li>
+    <li><strong>Quarterly Benchmark Prompts:</strong> Re-test the same branded, local, national, and international buyer prompts consistently, accounting for session-to-session variance.</li>
+  </ul>
+
+  <div class="article-cta my-8 p-8 rounded-2xl bg-[var(--bg-primary)] border border-[var(--accent-gold)]/40 text-center">
+    <h3 class="text-2xl font-bold text-[var(--text-core)] mb-3">Want a Diagnostic AI Visibility Audit for Your Business?</h3>
+    <p class="text-sm text-[var(--text-muted)] max-w-xl mx-auto mb-6">
+      Our 6-module audit scores your readiness out of 100 across AI platform visibility, crawler hygiene, business registries, content clarity, authority signals, and competitors—with a prioritized implementation roadmap. Explore our <a href="/services/advanced-visibility-engineering" class="underline">SEO &amp; GEO engineering service</a>, <a href="/services/ai-automation-sme" class="underline">AI Automation for SMEs</a>, <a href="/kenya" class="underline">Kenya hub</a>, or <a href="/international" class="underline">International hospitality page</a>.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="/contact" class="btn-primary text-xs py-3.5 px-8">Request an AI Visibility &amp; SEO Audit →</a>
+    </div>
+  </div>
+
+</div>
+`;
+
+

@@ -11,6 +11,7 @@ export default function SchemaMarkup() {
         '@id': `${SITE_CONFIG.SITE_URL}/#organization`,
         'name': SITE_CONFIG.BRAND_NAME,
         'alternateName': ['Goldfish Digital', 'Goldfish Marketing Agency Kenya'],
+        'founder': { '@id': `${SITE_CONFIG.SITE_URL}/about/#founder` },
         'url': SITE_CONFIG.SITE_URL,
         'logo': `${SITE_CONFIG.SITE_URL}/logo-light.png`,
         'image': `${SITE_CONFIG.SITE_URL}/og-image.png`,
@@ -33,7 +34,11 @@ export default function SchemaMarkup() {
           { '@type': 'City', 'name': 'Mombasa' },
           { '@type': 'City', 'name': 'Nairobi' },
           { '@type': 'Country', 'name': 'Kenya' },
-          { '@type': 'AdministrativeArea', 'name': 'East Africa' }
+          { '@type': 'AdministrativeArea', 'name': 'East Africa' },
+          { '@type': 'Place', 'name': 'International' },
+          { '@type': 'Country', 'name': 'United Kingdom' },
+          { '@type': 'Country', 'name': 'United States' },
+          { '@type': 'AdministrativeArea', 'name': 'Europe' }
         ],
         'openingHoursSpecification': [
           {
@@ -115,7 +120,11 @@ export default function SchemaMarkup() {
           'Branding and Visual Identity',
           'Search Engine Optimization (SEO)',
           'Generative Engine Optimization (GEO)',
+          'Answer Engine Optimization (AEO)',
+          'AI Visibility Audits',
           'Hospitality Booking Engine Development',
+          'International Hospitality & Tourism Marketing',
+          'Direct Booking Conversion Funnels',
           'M-Pesa Payment Gateways',
           'WhatsApp AI Workflows'
         ]
@@ -141,7 +150,8 @@ export default function SchemaMarkup() {
           { '@type': 'SiteNavigationElement', 'position': 3, 'name': 'Insights & Guides', 'url': `${SITE_CONFIG.SITE_URL}/insights` },
           { '@type': 'SiteNavigationElement', 'position': 4, 'name': 'About Goldfish Marketing', 'url': `${SITE_CONFIG.SITE_URL}/about` },
           { '@type': 'SiteNavigationElement', 'position': 5, 'name': 'Contact & Free Audit', 'url': `${SITE_CONFIG.SITE_URL}/contact` },
-          { '@type': 'SiteNavigationElement', 'position': 6, 'name': 'Diani & Ukunda Digital Marketing', 'url': `${SITE_CONFIG.SITE_URL}/diani` }
+          { '@type': 'SiteNavigationElement', 'position': 6, 'name': 'Diani & Ukunda Digital Marketing', 'url': `${SITE_CONFIG.SITE_URL}/diani` },
+          { '@type': 'SiteNavigationElement', 'position': 7, 'name': 'International Hospitality & Export Clients', 'url': `${SITE_CONFIG.SITE_URL}/international` }
         ]
       }
     ]

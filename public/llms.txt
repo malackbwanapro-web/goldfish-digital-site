@@ -1,0 +1,43 @@
+# Goldfish Marketing
+
+> Digital marketing, custom web design, SEO/GEO (Generative Engine Optimization), and AI automation agency headquartered in Diani Beach, Kwale County, Kenya. Serving hospitality brands, tour operators, SMEs, and international clients across Kenya, East Africa, the UK, Europe, and the United States.
+
+- **Founder & Head Strategist:** Malack Bwana
+- **Location:** Diani Beach, Kwale County, Kenya (meetings by appointment; remote delivery worldwide)
+- **Website:** https://www.goldfishmarketing.co.ke
+- **Email:** info@goldfishmarketing.co.ke
+- **Phone / WhatsApp:** +254 711 404 755
+- **Languages & Markets:** English, KES / USD / EUR / GBP
+
+## Core Services
+
+- [Website Design & Development](https://www.goldfishmarketing.co.ke/services/smart-web-app-ecosystems): Custom Next.js websites, mobile-first conversion architecture, M-Pesa Daraja and direct-booking setups (typical SME website projects KShs 50,000–100,000).
+- [SEO & Search Visibility Engineering (GEO/AEO)](https://www.goldfishmarketing.co.ke/services/advanced-visibility-engineering): Technical SEO, structured Schema.org entity graphs, and Generative Engine Optimization for Google AI Overviews, AI Mode, ChatGPT Search, Gemini, Microsoft Copilot, Perplexity, Claude, and Grok.
+- [AI Systems & Automation for SMEs](https://www.goldfishmarketing.co.ke/services/ai-automation-sme): 24/7 WhatsApp Business Cloud API AI assistants, automated lead nurture, and CRM workflow integrations.
+- [Branding & Content Creation](https://www.goldfishmarketing.co.ke/services/brand-identity-content-creation): Brand identity systems and commercial photo/video production for hospitality and SMEs.
+- [Digital Presence & Paid Growth](https://www.goldfishmarketing.co.ke/services/digital-presence-paid-growth-management): Targeted Meta and Google Ads acquisition funnels and social media management.
+- [Strategic Analytics & Audits](https://www.goldfishmarketing.co.ke/services/strategic-analytics-audits): GA4 setup, server-side tracking, KDPA 2019/GDPR compliance checks, and digital performance audits.
+
+## Location & Market Hubs
+
+- [Diani & Ukunda](https://www.goldfishmarketing.co.ke/diani)
+- [Mombasa & South Coast](https://www.goldfishmarketing.co.ke/mombasa)
+- [Kenya (Nairobi, Coast, Nakuru, Kisumu)](https://www.goldfishmarketing.co.ke/kenya)
+- [International Hospitality & Export Clients](https://www.goldfishmarketing.co.ke/international)
+
+## Portfolio & Case Studies
+
+- [All Work & Case Studies](https://www.goldfishmarketing.co.ke/portfolio)
+- [Diani Ocean View Residences](https://www.goldfishmarketing.co.ke/portfolio/diani-ocean-view-residences)
+- [Sizzlers Steakhouse Diani](https://www.goldfishmarketing.co.ke/portfolio/sizzlers-steakhouse-diani)
+- [Beakim Hospitality Group](https://www.goldfishmarketing.co.ke/portfolio/beakim-hospitality-group)
+- [Holiday Illumination Las Vegas](https://www.goldfishmarketing.co.ke/portfolio/holiday-illumination-las-vegas)
+
+## Key Guides & Resources
+
+- [GEO & AI Visibility in Kenya Guide](https://www.goldfishmarketing.co.ke/insights/geo-ai-visibility-kenya-business-guide)
+- [Direct Bookings vs. OTAs in Kenya](https://www.goldfishmarketing.co.ke/insights/direct-bookings-vs-otas-kenya-hospitality-guide)
+- [Website Design Costs in Kenya](https://www.goldfishmarketing.co.ke/insights/website-design-cost-kenya-pricing-guide)
+- [WhatsApp AI Chatbot Pricing in Kenya](https://www.goldfishmarketing.co.ke/insights/whatsapp-ai-chatbot-pricing-kenya)
+- [About Malack Bwana & Goldfish Marketing](https://www.goldfishmarketing.co.ke/about)
+- [Contact & Audit Booking](https://www.goldfishmarketing.co.ke/contact)

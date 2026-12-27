@@ -32,6 +32,11 @@ const kenyaFaqs = [
 
 const kenyaGuides = [
   {
+    href: '/insights/geo-ai-visibility-kenya-business-guide',
+    title: 'GEO & AI Visibility in Kenya: How Businesses Get Cited by ChatGPT & Google AI Overviews',
+    tag: 'GEO & AI Visibility',
+  },
+  {
     href: '/insights/how-to-rank-first-on-google-in-kenya',
     title: 'How to Rank First on Google in Kenya: The Technical Blueprint for Growing Businesses',
     tag: 'Kenya SEO',
@@ -91,6 +96,7 @@ export default function KenyaPage() {
           { '@type': 'City', name: 'Nakuru' },
           { '@type': 'City', name: 'Kisumu' },
           { '@type': 'AdministrativeArea', name: 'East Africa' },
+          { '@type': 'Place', name: 'International' },
         ],
       },
       {
@@ -146,6 +152,9 @@ export default function KenyaPage() {
             </Link>
             <Link href="/services" className="btn-outline w-full sm:w-auto">
               View Service Capabilities
+            </Link>
+            <Link href="/international" className="text-xs font-semibold text-[var(--accent-gold-ink)] hover:underline whitespace-nowrap">
+              International Hospitality &amp; Export →
             </Link>
           </div>
         </div>

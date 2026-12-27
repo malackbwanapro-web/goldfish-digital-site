@@ -73,7 +73,8 @@ export default function ServicePage({ params }: Props) {
       { '@type': 'City', 'name': 'Diani Beach' },
       { '@type': 'City', 'name': 'Mombasa' },
       { '@type': 'City', 'name': 'Nairobi' },
-      { '@type': 'AdministrativeArea', 'name': 'East Africa' }
+      { '@type': 'AdministrativeArea', 'name': 'East Africa' },
+      { '@type': 'Place', 'name': 'International' }
     ],
     'hasOfferCatalog': {
       '@type': 'OfferCatalog',

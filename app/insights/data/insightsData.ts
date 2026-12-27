@@ -158,6 +158,21 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     tags: ['Kenya SEO', 'Search Rankings', 'Schema JSON-LD', 'AI Overviews'],
     coverImage: '/images/services/geo-ai.png',
   },
+  {
+    slug: 'geo-ai-visibility-kenya-business-guide',
+    category: 'Advanced Visibility Engineering',
+    categorySlug: 'advanced-visibility-engineering',
+    title:
+      'GEO & AI Visibility in Kenya: How Businesses Get Cited by ChatGPT & Google AI Overviews',
+    excerpt:
+      'A practical guide to Generative Engine Optimization (GEO) for Kenyan SMEs and hospitality brands—covering AI crawlers, business registries, structured data, and ethical authority signals across ChatGPT Search, Gemini, AI Mode, Copilot, Perplexity, Claude, and Grok.',
+    seoTitle: 'GEO & AI Visibility in Kenya (ChatGPT & AI Overviews)',
+    seoDescription: 'How Kenyan businesses get cited by ChatGPT Search, Google AI Overviews, Copilot, Perplexity & Claude using crawlers, registries & structured data.',
+    readTime: '10 Min Read',
+    isFeatured: true,
+    tags: ['GEO Kenya', 'AI Visibility', 'ChatGPT Search', 'AI Overviews', 'Entity SEO'],
+    coverImage: '/images/services/geo-ai.png',
+  },
 
   // ───────────────────────────────────────────────
   // 3. Brand Identity & Content Creation

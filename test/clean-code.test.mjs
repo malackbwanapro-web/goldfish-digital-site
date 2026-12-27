@@ -263,3 +263,27 @@ test('Clean Code: SITE_CONFIG.SOCIAL_LINKS & SEO Builders', () => {
 
   assert.strictEqual(serializeJsonLd({ html: '<script>' }), '{"html":"\\u003cscript>"}');
 });
+
+import robotsModule from '../app/robots.ts';
+
+test('Clean Code: robots.txt AI crawler separation & RFC 9309 disallow parity', () => {
+  const robots = typeof robotsModule === 'function' ? robotsModule : robotsModule.default;
+  const config = robots();
+  assert.ok(Array.isArray(config.rules) && config.rules.length >= 3);
+
+  const allAgents = new Set();
+  for (const rule of config.rules) {
+    const agents = Array.isArray(rule.userAgent) ? rule.userAgent : [rule.userAgent];
+    agents.forEach((a) => allAgents.add(a));
+    const disallows = Array.isArray(rule.disallow) ? rule.disallow : [rule.disallow];
+    assert.ok(
+      disallows.includes('/api/') && disallows.includes('/style-guide'),
+      `Rule for ${agents.join(', ')} must repeat /api/ and /style-guide disallows (RFC 9309)`
+    );
+  }
+
+  for (const requiredBot of ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Meta-WebIndexer', 'Applebot']) {
+    assert.ok(allAgents.has(requiredBot), `Missing explicit AI crawler rule for ${requiredBot}`);
+  }
+  assert.strictEqual(config.sitemap, `${SITE_CONFIG.SITE_URL}/sitemap.xml`);
+});

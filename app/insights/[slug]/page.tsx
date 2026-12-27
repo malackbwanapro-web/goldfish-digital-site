@@ -106,7 +106,7 @@ export default function InsightArticlePage({ params }: PageProps) {
         headline: article.title,
         description: article.excerpt,
         datePublished: '2026-09-12',
-        dateModified: '2026-12-14',
+        dateModified: '2026-12-27',
         mainEntityOfPage: buildCanonicalUrl(`/insights/${article.slug}`),
         author: { '@type': 'Organization', name: 'Goldfish Marketing', url: buildCanonicalUrl('/about') },
         publisher: { '@id': buildCanonicalUrl('/#organization') },
