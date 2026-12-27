@@ -7,13 +7,18 @@ import ScrollReveal from './components/ScrollReveal';
 import { servicesData } from './services/data/servicesData';
 import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = buildPageMetadata({
-  title: 'Web Design, AI Automation & Branding Kenya | Goldfish',
-  description:
-    'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
-  path: '/',
-  imageAlt: 'Goldfish Marketing Digital Growth & AI Agency Kenya',
-});
+export const metadata: Metadata = {
+  ...buildPageMetadata({
+    title: 'Web Design, AI Automation & Branding Kenya | Goldfish',
+    description:
+      'Website development, AI systems & automation, branding, content creation, and SEO in Kenya—solving problems and delivering outcomes for SMEs.',
+    path: '/',
+    imageAlt: 'Goldfish Marketing Digital Growth & AI Agency Kenya',
+  }),
+  other: {
+    'business-profile-verification': 'H6gwteLApf0NJaHwAmqz0u9pVtE3DO6E96Q6DH9LN8g',
+  },
+};
 
 export default function Home() {
   const serviceIcons: Record<string, React.ReactNode> = {
